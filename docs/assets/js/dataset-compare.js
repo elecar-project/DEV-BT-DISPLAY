@@ -135,6 +135,7 @@
 
   async function loadText(file) {
     if (!file) return null;
+    if (window.DevBTDatasetData) return window.DevBTDatasetData.loadText(file);
     if (!state.textCache.has(file.url)) {
       const request = fetch(normalizeBase(file.url)).then((response) => {
         if (!response.ok) throw new Error(`無法載入 ${file.name}，請稍後重新選取。`);
@@ -507,9 +508,13 @@
 
     if (!els.leftSelect) return;
 
-    const response = await fetch(normalizeBase(`assets/datasets/manifest.json?v=${ASSET_VERSION}`));
-    if (!response.ok) throw new Error('無法載入資料集清單，請重新整理頁面。');
-    state.manifest = await response.json();
+    if (window.DevBTDatasetData) {
+      state.manifest = await window.DevBTDatasetData.loadManifest();
+    } else {
+      const response = await fetch(normalizeBase(`assets/datasets/manifest.json?v=${ASSET_VERSION}`));
+      if (!response.ok) throw new Error('無法載入資料集清單，請重新整理頁面。');
+      state.manifest = await response.json();
+    }
     renderDatasetOptions();
     refreshComparison();
 
@@ -541,11 +546,19 @@
     });
   }
 
-  init().catch((error) => {
-    const output = $("dataset-compare-output");
-    if (output) {
-      output.setAttribute('aria-busy', 'false');
-      output.innerHTML = `<p role="alert" class="error-text">${escapeHtml(error.message)}</p>`;
-    }
-  });
+  let started = false;
+  function start() {
+    if (started) return;
+    started = true;
+    init().catch((error) => {
+      const output = $("dataset-compare-output");
+      if (output) {
+        output.setAttribute('aria-busy', 'false');
+        output.innerHTML = `<p role="alert" class="error-text">${escapeHtml(error.message)}</p>`;
+      }
+    });
+  }
+  document.addEventListener('dataset-panel-change', (event) => { if (event.detail?.panel === 'compare') start(); });
+  const panel = document.querySelector('[data-dataset-panel="compare"]');
+  if (!panel || !panel.hidden) start();
 })();

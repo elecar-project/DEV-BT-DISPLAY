@@ -7,8 +7,13 @@
     <meta name="description" content="{{ page.description | default: site.description | escape }}">
     <meta name="site-baseurl" content="{{ site.baseurl }}">
     <meta name="theme-color" content="#12665b">
-    <link rel="stylesheet" href="{{ '/assets/css/style.css?v=20261113-r2' | relative_url }}">
-    <script defer src="{{ '/assets/js/site.js?v=20261113-r2' | relative_url }}"></script>
+    <link rel="stylesheet" href="{{ '/assets/css/style.css?v=20261113-internal' | relative_url }}">
+    {% if page.url == '/statistics.html' %}<link rel="stylesheet" href="{{ '/assets/css/iterations.css?v=20261113-reader' | relative_url }}"><link rel="stylesheet" href="{{ '/assets/css/statistics.css?v=20261114-media' | relative_url }}"><link rel="stylesheet" href="{{ '/assets/css/media-statistics.css?v=20261114' | relative_url }}">{% endif %}
+    {% if page.url == '/datasets.html' %}<link rel="stylesheet" href="{{ '/assets/css/datasets.css?v=20261114-exclusions' | relative_url }}">{% endif %}
+    {% if page.url == '/tools.html' %}<link rel="stylesheet" href="{{ '/assets/css/tools.css?v=20261114-parameters' | relative_url }}"><script defer src="{{ '/assets/js/tools.js?v=20261114-parameters' | relative_url }}"></script>{% endif %}
+    {% if page.url == '/results.html' %}<link rel="stylesheet" href="{{ '/assets/css/results.css?v=20261114-tabs' | relative_url }}"><script defer src="{{ '/assets/js/results.js?v=20261114-tabs' | relative_url }}"></script>{% endif %}
+    {% if page.url == '/method.html' %}<link rel="stylesheet" href="{{ '/assets/css/iterations.css?v=20261113-reader' | relative_url }}"><script defer src="{{ '/assets/js/iterations.js?v=20261113-reader' | relative_url }}"></script>{% endif %}
+    <script defer src="{{ '/assets/js/site.js?v=20261114-r6' | relative_url }}"></script>
   </head>
   <body>
     <a class="skip-link" href="#main-content">跳到主要內容</a>
@@ -17,17 +22,17 @@
         <span class="brand-mark">DB</span>
         <span>
           <strong>DEV-BT</strong>
-          <small>EV DISCOURSE · RESEARCH ARCHIVE</small>
+          <small>內部研究展示</small>
         </span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" hidden>開啟導覽 <span aria-hidden="true">☰</span></button>
       <nav id="site-navigation" class="site-nav" aria-label="主要導覽">
         <a href="{{ '/' | relative_url }}" {% if page.url == '/' %}aria-current="page"{% endif %}>總覽</a>
-        <a href="{{ '/method.html' | relative_url }}" {% if page.url == '/method.html' %}aria-current="page"{% endif %}>研究方法</a>
+        <a href="{{ '/statistics.html' | relative_url }}" {% if page.url == '/statistics.html' %}aria-current="page"{% endif %}>數據</a>
         <a href="{{ '/datasets.html' | relative_url }}" {% if page.url == '/datasets.html' %}aria-current="page"{% endif %}>資料集</a>
+        <a href="{{ '/tools.html' | relative_url }}" {% if page.url == '/tools.html' %}aria-current="page"{% endif %}>工具&amp;參數</a>
         <a href="{{ '/results.html' | relative_url }}" {% if page.url contains '/results' %}aria-current="page"{% endif %}>實驗結果</a>
-        <a href="{{ '/tools.html' | relative_url }}" {% if page.url == '/tools.html' %}aria-current="page"{% endif %}>工具</a>
-        <a href="{{ '/appendix.html' | relative_url }}" {% if page.url == '/appendix.html' or page.url == '/data-notes.html' %}aria-current="page"{% endif %}>附錄</a>
+        <a href="{{ '/method.html' | relative_url }}" {% if page.url == '/method.html' %}aria-current="page"{% endif %}>附錄</a>
       </nav>
     </header>
 
@@ -43,7 +48,7 @@
     </main>
 
     <footer class="site-footer">
-      <div><strong>DEV-BT</strong><span>電動車產業文本與主題模型研究</span></div>
+      <div><strong>DEV-BT</strong><span>內部研究資料與實驗索引</span></div>
       <nav aria-label="延伸資源">
         <a href="{{ '/data-notes.html' | relative_url }}">資料口徑與核對</a>
         <a href="https://github.com/elecar-project/DEV-BT-DISPLAY">網站原始碼</a>

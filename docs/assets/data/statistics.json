@@ -1,0 +1,786 @@
+{
+  "built_at": "2026-11-13T14:23:19.571750+00:00",
+  "source_commit": "725a37223e8a29f256e27fcb843ae59efe6b97e8",
+  "workbook": {
+    "path": "1113_DATA/廠商數與銷售量圖表.xlsx",
+    "sheet": "工作表1",
+    "sha256": "ed8a6ff14db5f029924818aad760c5745c35ea532622c597c02819f358194cc7",
+    "sales_axis_divisor": 1000,
+    "rows": [
+      {
+        "year": 1991,
+        "sales": 0,
+        "manufacturers": 2,
+        "hev": null,
+        "phev": null,
+        "ev": null,
+        "hybrid": null
+      },
+      {
+        "year": 1992,
+        "sales": 0,
+        "manufacturers": 3,
+        "hev": null,
+        "phev": null,
+        "ev": null,
+        "hybrid": null
+      },
+      {
+        "year": 1993,
+        "sales": 0,
+        "manufacturers": 3,
+        "hev": null,
+        "phev": null,
+        "ev": null,
+        "hybrid": null
+      },
+      {
+        "year": 1994,
+        "sales": 0,
+        "manufacturers": 3,
+        "hev": null,
+        "phev": null,
+        "ev": null,
+        "hybrid": null
+      },
+      {
+        "year": 1995,
+        "sales": 0,
+        "manufacturers": 4,
+        "hev": null,
+        "phev": null,
+        "ev": null,
+        "hybrid": null
+      },
+      {
+        "year": 1996,
+        "sales": 0,
+        "manufacturers": 4,
+        "hev": null,
+        "phev": null,
+        "ev": null,
+        "hybrid": null
+      },
+      {
+        "year": 1997,
+        "sales": 0,
+        "manufacturers": 6,
+        "hev": null,
+        "phev": null,
+        "ev": null,
+        "hybrid": null
+      },
+      {
+        "year": 1998,
+        "sales": 0,
+        "manufacturers": 8,
+        "hev": null,
+        "phev": null,
+        "ev": null,
+        "hybrid": null
+      },
+      {
+        "year": 1999,
+        "sales": 17,
+        "manufacturers": 12,
+        "hev": 17,
+        "phev": 0,
+        "ev": 0,
+        "hybrid": 17
+      },
+      {
+        "year": 2000,
+        "sales": 9350,
+        "manufacturers": 12,
+        "hev": 9350,
+        "phev": 0,
+        "ev": 0,
+        "hybrid": 9350
+      },
+      {
+        "year": 2001,
+        "sales": 20282,
+        "manufacturers": 12,
+        "hev": 20282,
+        "phev": 0,
+        "ev": 0,
+        "hybrid": 20282
+      },
+      {
+        "year": 2002,
+        "sales": 36042,
+        "manufacturers": 13,
+        "hev": 36042,
+        "phev": 0,
+        "ev": 0,
+        "hybrid": 36042
+      },
+      {
+        "year": 2003,
+        "sales": 47566,
+        "manufacturers": 15,
+        "hev": 47566,
+        "phev": 0,
+        "ev": 0,
+        "hybrid": 47566
+      },
+      {
+        "year": 2004,
+        "sales": 84233,
+        "manufacturers": 15,
+        "hev": 84233,
+        "phev": 0,
+        "ev": 0,
+        "hybrid": 84233
+      },
+      {
+        "year": 2005,
+        "sales": 205876,
+        "manufacturers": 15,
+        "hev": 205876,
+        "phev": 0,
+        "ev": 0,
+        "hybrid": 205876
+      },
+      {
+        "year": 2006,
+        "sales": 251864,
+        "manufacturers": 16,
+        "hev": 251864,
+        "phev": 0,
+        "ev": 0,
+        "hybrid": 251864
+      },
+      {
+        "year": 2007,
+        "sales": 351071,
+        "manufacturers": 19,
+        "hev": 351071,
+        "phev": 0,
+        "ev": 0,
+        "hybrid": 351071
+      },
+      {
+        "year": 2008,
+        "sales": 315763,
+        "manufacturers": 19,
+        "hev": 315763,
+        "phev": 0,
+        "ev": 0,
+        "hybrid": 315763
+      },
+      {
+        "year": 2009,
+        "sales": 290273,
+        "manufacturers": 24,
+        "hev": 290273,
+        "phev": 0,
+        "ev": 0,
+        "hybrid": 290273
+      },
+      {
+        "year": 2010,
+        "sales": 274993,
+        "manufacturers": 26,
+        "hev": 274648,
+        "phev": 326,
+        "ev": 19,
+        "hybrid": 274974
+      },
+      {
+        "year": 2011,
+        "sales": 286512,
+        "manufacturers": 30,
+        "hev": 268749,
+        "phev": 7671,
+        "ev": 10092,
+        "hybrid": 276420
+      },
+      {
+        "year": 2012,
+        "sales": 487819,
+        "manufacturers": 37,
+        "hev": 434648,
+        "phev": 38584,
+        "ev": 14587,
+        "hybrid": 473232
+      },
+      {
+        "year": 2013,
+        "sales": 592637,
+        "manufacturers": 42,
+        "hev": 495535,
+        "phev": 49008,
+        "ev": 48094,
+        "hybrid": 544543
+      },
+      {
+        "year": 2014,
+        "sales": 571054,
+        "manufacturers": 46,
+        "hev": 452172,
+        "phev": 55357,
+        "ev": 63525,
+        "hybrid": 507529
+      },
+      {
+        "year": 2015,
+        "sales": 498472,
+        "manufacturers": 46,
+        "hev": 384400,
+        "phev": 43008,
+        "ev": 71064,
+        "hybrid": 427408
+      },
+      {
+        "year": 2016,
+        "sales": 506565,
+        "manufacturers": 47,
+        "hev": 346949,
+        "phev": 72885,
+        "ev": 86731,
+        "hybrid": 419834
+      },
+      {
+        "year": 2017,
+        "sales": 566355,
+        "manufacturers": 49,
+        "hev": 370680,
+        "phev": 91188,
+        "ev": 104487,
+        "hybrid": 461868
+      },
+      {
+        "year": 2018,
+        "sales": 669094,
+        "manufacturers": 51,
+        "hev": 338149,
+        "phev": 123883,
+        "ev": 207062,
+        "hybrid": 462032
+      },
+      {
+        "year": 2019,
+        "sales": 719057,
+        "manufacturers": 51,
+        "hev": 399444,
+        "phev": 85791,
+        "ev": 233822,
+        "hybrid": 485235
+      },
+      {
+        "year": 2020,
+        "sales": 762656,
+        "manufacturers": 52,
+        "hev": 455067,
+        "phev": 69049,
+        "ev": 238540,
+        "hybrid": 524116
+      },
+      {
+        "year": 2021,
+        "sales": 1434637,
+        "manufacturers": 53,
+        "hev": 799046,
+        "phev": 176117,
+        "ev": 459474,
+        "hybrid": 975163
+      },
+      {
+        "year": 2022,
+        "sales": 1697805,
+        "manufacturers": 55,
+        "hev": 766412,
+        "phev": 183411,
+        "ev": 747982,
+        "hybrid": 949823
+      },
+      {
+        "year": 2023,
+        "sales": 2633672,
+        "manufacturers": 59,
+        "hev": 1175456,
+        "phev": 293578,
+        "ev": 1164638,
+        "hybrid": 1469034
+      },
+      {
+        "year": 2024,
+        "sales": 3178465,
+        "manufacturers": 63,
+        "hev": 1609035,
+        "phev": 321774,
+        "ev": 1247656,
+        "hybrid": 1930809
+      }
+    ],
+    "missing": [
+      {
+        "year": 2025,
+        "sales": null,
+        "manufacturers": null
+      }
+    ]
+  },
+  "sales_workbook": {
+    "path": "1113_DATA/銷售量_1999-2024.xlsx",
+    "sheet": "1-19",
+    "sha256": "e8e3443c8947e3421d707182bdaa93d8418ec6ba419d75afd6a1e9deeb0ebc06",
+    "rows": [
+      {
+        "year": 1999,
+        "hev": 17,
+        "phev": 0,
+        "ev": 0,
+        "sales": 17,
+        "hybrid": 17
+      },
+      {
+        "year": 2000,
+        "hev": 9350,
+        "phev": 0,
+        "ev": 0,
+        "sales": 9350,
+        "hybrid": 9350
+      },
+      {
+        "year": 2001,
+        "hev": 20282,
+        "phev": 0,
+        "ev": 0,
+        "sales": 20282,
+        "hybrid": 20282
+      },
+      {
+        "year": 2002,
+        "hev": 36042,
+        "phev": 0,
+        "ev": 0,
+        "sales": 36042,
+        "hybrid": 36042
+      },
+      {
+        "year": 2003,
+        "hev": 47566,
+        "phev": 0,
+        "ev": 0,
+        "sales": 47566,
+        "hybrid": 47566
+      },
+      {
+        "year": 2004,
+        "hev": 84233,
+        "phev": 0,
+        "ev": 0,
+        "sales": 84233,
+        "hybrid": 84233
+      },
+      {
+        "year": 2005,
+        "hev": 205876,
+        "phev": 0,
+        "ev": 0,
+        "sales": 205876,
+        "hybrid": 205876
+      },
+      {
+        "year": 2006,
+        "hev": 251864,
+        "phev": 0,
+        "ev": 0,
+        "sales": 251864,
+        "hybrid": 251864
+      },
+      {
+        "year": 2007,
+        "hev": 351071,
+        "phev": 0,
+        "ev": 0,
+        "sales": 351071,
+        "hybrid": 351071
+      },
+      {
+        "year": 2008,
+        "hev": 315763,
+        "phev": 0,
+        "ev": 0,
+        "sales": 315763,
+        "hybrid": 315763
+      },
+      {
+        "year": 2009,
+        "hev": 290273,
+        "phev": 0,
+        "ev": 0,
+        "sales": 290273,
+        "hybrid": 290273
+      },
+      {
+        "year": 2010,
+        "hev": 274648,
+        "phev": 326,
+        "ev": 19,
+        "sales": 274993,
+        "hybrid": 274974
+      },
+      {
+        "year": 2011,
+        "hev": 268749,
+        "phev": 7671,
+        "ev": 10092,
+        "sales": 286512,
+        "hybrid": 276420
+      },
+      {
+        "year": 2012,
+        "hev": 434648,
+        "phev": 38584,
+        "ev": 14587,
+        "sales": 487819,
+        "hybrid": 473232
+      },
+      {
+        "year": 2013,
+        "hev": 495535,
+        "phev": 49008,
+        "ev": 48094,
+        "sales": 592637,
+        "hybrid": 544543
+      },
+      {
+        "year": 2014,
+        "hev": 452172,
+        "phev": 55357,
+        "ev": 63525,
+        "sales": 571054,
+        "hybrid": 507529
+      },
+      {
+        "year": 2015,
+        "hev": 384400,
+        "phev": 43008,
+        "ev": 71064,
+        "sales": 498472,
+        "hybrid": 427408
+      },
+      {
+        "year": 2016,
+        "hev": 346949,
+        "phev": 72885,
+        "ev": 86731,
+        "sales": 506565,
+        "hybrid": 419834
+      },
+      {
+        "year": 2017,
+        "hev": 370680,
+        "phev": 91188,
+        "ev": 104487,
+        "sales": 566355,
+        "hybrid": 461868
+      },
+      {
+        "year": 2018,
+        "hev": 338149,
+        "phev": 123883,
+        "ev": 207062,
+        "sales": 669094,
+        "hybrid": 462032
+      },
+      {
+        "year": 2019,
+        "hev": 399444,
+        "phev": 85791,
+        "ev": 233822,
+        "sales": 719057,
+        "hybrid": 485235
+      },
+      {
+        "year": 2020,
+        "hev": 455067,
+        "phev": 69049,
+        "ev": 238540,
+        "sales": 762656,
+        "hybrid": 524116
+      },
+      {
+        "year": 2021,
+        "hev": 799046,
+        "phev": 176117,
+        "ev": 459474,
+        "sales": 1434637,
+        "hybrid": 975163
+      },
+      {
+        "year": 2022,
+        "hev": 766412,
+        "phev": 183411,
+        "ev": 747982,
+        "sales": 1697805,
+        "hybrid": 949823
+      },
+      {
+        "year": 2023,
+        "hev": 1175456,
+        "phev": 293578,
+        "ev": 1164638,
+        "sales": 2633672,
+        "hybrid": 1469034
+      },
+      {
+        "year": 2024,
+        "hev": 1609035,
+        "phev": 321774,
+        "ev": 1247656,
+        "sales": 3178465,
+        "hybrid": 1930809
+      }
+    ],
+    "revised_years": [
+      2023
+    ],
+    "hybrid_definition": "hev + phev",
+    "before_1999": "Category counts are unavailable (null), not zero."
+  },
+  "profiles": [
+    {
+      "scope": "全年",
+      "variant": "orig",
+      "source_texts": 434,
+      "sentence_rows": 31883,
+      "paragraph_rows": 11136,
+      "effective_texts": 434,
+      "sentence_path": "Result/06.03_A02/R06.03_A02-pre_LLM(orig)_tok_dataset",
+      "paragraph_path": "Result/06.03_A02/R06.03_A02-pre_LLM(orig)_tok(para12-80)_dataset"
+    },
+    {
+      "scope": "全年",
+      "variant": "del",
+      "source_texts": 434,
+      "sentence_rows": 31474,
+      "paragraph_rows": 10945,
+      "effective_texts": 434,
+      "sentence_path": "Result/06.03_A02/R06.03_A02-pre_LLM(del)_tok_dataset",
+      "paragraph_path": "Result/06.03_A02/R06.03_A02-pre_LLM(del)_tok(para12-80)_dataset"
+    },
+    {
+      "scope": "全年",
+      "variant": "repl",
+      "source_texts": 434,
+      "sentence_rows": 31503,
+      "paragraph_rows": 10978,
+      "effective_texts": 434,
+      "sentence_path": "Result/06.03_A02/R06.03_A02-pre_LLM(repl)_tok_dataset",
+      "paragraph_path": "Result/06.03_A02/R06.03_A02-pre_LLM(repl)_tok(para12-80)_dataset"
+    },
+    {
+      "scope": "600–2159 秒",
+      "variant": "orig",
+      "source_texts": 103,
+      "sentence_rows": 14461,
+      "paragraph_rows": 5016,
+      "effective_texts": 103,
+      "sentence_path": "Result/06.03_A02/R06.03_A02-pre_LLM(orig)-(103)_tok_dataset",
+      "paragraph_path": "Result/06.03_A02/R06.03_A02-pre_LLM(orig)-(103)_tok(para12-80)_dataset"
+    },
+    {
+      "scope": "600–2159 秒",
+      "variant": "del",
+      "source_texts": 103,
+      "sentence_rows": 14266,
+      "paragraph_rows": 4913,
+      "effective_texts": 103,
+      "sentence_path": "Result/06.03_A02/R06.03_A02-pre_LLM(del)-(103)_tok_dataset",
+      "paragraph_path": "Result/06.03_A02/R06.03_A02-pre_LLM(del)-(103)_tok(para12-80)_dataset"
+    },
+    {
+      "scope": "600–2159 秒",
+      "variant": "repl",
+      "source_texts": 103,
+      "sentence_rows": 14276,
+      "paragraph_rows": 4925,
+      "effective_texts": 103,
+      "sentence_path": "Result/06.03_A02/R06.03_A02-pre_LLM(repl)-(103)_tok_dataset",
+      "paragraph_path": "Result/06.03_A02/R06.03_A02-pre_LLM(repl)-(103)_tok(para12-80)_dataset"
+    },
+    {
+      "scope": "廠商去頭尾各 5 家",
+      "variant": "orig",
+      "source_texts": 237,
+      "sentence_rows": 18792,
+      "paragraph_rows": 6547,
+      "effective_texts": 237,
+      "sentence_path": "Result/06.03_A02/R06.03_A02-pre_LLM(orig)-(237)_tok_dataset",
+      "paragraph_path": "Result/06.03_A02/R06.03_A02-pre_LLM(orig)-(237)_tok(para12-80)_dataset"
+    },
+    {
+      "scope": "廠商去頭尾各 5 家",
+      "variant": "del",
+      "source_texts": 237,
+      "sentence_rows": 18538,
+      "paragraph_rows": 6411,
+      "effective_texts": 237,
+      "sentence_path": "Result/06.03_A02/R06.03_A02-pre_LLM(del)-(237)_tok_dataset",
+      "paragraph_path": "Result/06.03_A02/R06.03_A02-pre_LLM(del)-(237)_tok(para12-80)_dataset"
+    },
+    {
+      "scope": "廠商去頭尾各 5 家",
+      "variant": "repl",
+      "source_texts": 237,
+      "sentence_rows": 18554,
+      "paragraph_rows": 6428,
+      "effective_texts": 237,
+      "sentence_path": "Result/06.03_A02/R06.03_A02-pre_LLM(repl)-(237)_tok_dataset",
+      "paragraph_path": "Result/06.03_A02/R06.03_A02-pre_LLM(repl)-(237)_tok(para12-80)_dataset"
+    }
+  ],
+  "year_splits": [
+    {
+      "year": 2018,
+      "periods": [
+        "08-17",
+        "18-25"
+      ],
+      "raw": [
+        177,
+        257
+      ],
+      "sentences": [
+        12062,
+        19821
+      ],
+      "paragraphs": [
+        8193,
+        13647
+      ],
+      "effective_texts": [
+        176,
+        256
+      ],
+      "paragraph_paths": [
+        "Result/06.13_[B]tok/06.13_[B]02-pre_LLM(orig)_08-17(177)_tok(para12-80)_dataset",
+        "Result/06.13_[B]tok/06.13_[B]02-pre_LLM(orig)_18-25(257)_tok(para12-80)_dataset"
+      ],
+      "same_source_texts": true,
+      "same_sentence_content": true,
+      "paragraph_delta": 10704
+    },
+    {
+      "year": 2019,
+      "periods": [
+        "08-18",
+        "19-25"
+      ],
+      "raw": [
+        221,
+        213
+      ],
+      "sentences": [
+        15003,
+        16880
+      ],
+      "paragraphs": [
+        10208,
+        11632
+      ],
+      "effective_texts": [
+        220,
+        212
+      ],
+      "paragraph_paths": [
+        "Result/06.13_[B]tok/06.13_[B]03-pre_LLM(orig)_08-18(221)_tok(para12-80)_dataset",
+        "Result/06.13_[B]tok/06.13_[B]03-pre_LLM(orig)_19-25(213)_tok(para12-80)_dataset"
+      ],
+      "same_source_texts": true,
+      "same_sentence_content": true,
+      "paragraph_delta": 10704
+    },
+    {
+      "year": 2020,
+      "periods": [
+        "08-19",
+        "20-25"
+      ],
+      "raw": [
+        240,
+        194
+      ],
+      "sentences": [
+        16474,
+        15409
+      ],
+      "paragraphs": [
+        11160,
+        10680
+      ],
+      "effective_texts": [
+        239,
+        193
+      ],
+      "paragraph_paths": [
+        "Result/06.13_[B]tok/06.13_[B]01-pre_LLM(orig)_08-19(240)_tok(para12-80)_dataset",
+        "Result/06.13_[B]tok/06.13_[B]01-pre_LLM(orig)_20-25(194)_tok(para12-80)_dataset"
+      ],
+      "same_source_texts": true,
+      "same_sentence_content": true,
+      "paragraph_delta": 10704
+    },
+    {
+      "year": 2021,
+      "periods": [
+        "08-20",
+        "21-25"
+      ],
+      "raw": [
+        288,
+        146
+      ],
+      "sentences": [
+        21601,
+        10282
+      ],
+      "paragraphs": [
+        14566,
+        7274
+      ],
+      "effective_texts": [
+        287,
+        145
+      ],
+      "paragraph_paths": [
+        "Result/06.13_[B]tok/06.13_[B]04-pre_LLM(orig)_08-20(288)_tok(para12-80)_dataset",
+        "Result/06.13_[B]tok/06.13_[B]04-pre_LLM(orig)_21-25(146)_tok(para12-80)_dataset"
+      ],
+      "same_source_texts": true,
+      "same_sentence_content": true,
+      "paragraph_delta": 10704
+    }
+  ],
+  "paragraph_audit": {
+    "loose_rows": 11136,
+    "strict_rows": 21840,
+    "delta": 10704,
+    "loose_outside_range": 490,
+    "strict_outside_range": 0,
+    "word_count_difference": 960,
+    "effective_texts": [
+      434,
+      432
+    ],
+    "omitted_titles": [
+      "Mercedes Benz The All Electric EQE; This is for all senses (2160p 25fps AV1 128kbit AAC)",
+      "Mitsubishi Mitsubishi i MiEV electric car in Vancouver Part 7 (180p 30fps H264 96kbit AAC)"
+    ],
+    "loose_reproduced": true,
+    "strict_reproduced": true,
+    "tokenizer_source": "#B1-4【資料清理與切分】(v0.4.1-0.4.4)/#B4(v0.4.4.0)TXT-tok【切句子】_V0(exe)/tokenize_hf_dataset.py"
+  },
+  "corrections": [
+    {
+      "page": "t03-trimmed-manufacturers",
+      "previous_display": 6546,
+      "verified_rows": 6547,
+      "source": "Result/T03_Validation/06.24_T03-2(orig-237-new-tp-X)/06.24_T03-2(orig-237-new-tp-X)_run_log.json"
+    }
+  ]
+}

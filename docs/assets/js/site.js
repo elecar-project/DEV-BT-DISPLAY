@@ -41,7 +41,7 @@
 
   function prepareTables() {
     document.querySelectorAll('main table').forEach((table) => {
-      table.querySelectorAll('thead th').forEach((cell) => cell.setAttribute('scope', 'col'));
+      table.querySelectorAll('thead th').forEach((cell) => { if (!cell.hasAttribute('scope')) cell.setAttribute('scope', 'col'); });
       if (table.closest('.result-settings') || table.closest('.table-scroll')) return;
       const wrapper = document.createElement('div');
       wrapper.className = 'table-scroll';
@@ -65,12 +65,16 @@
   prepareTables();
   window.addEventListener('resize', prepareTables);
   document.addEventListener('toggle', prepareTables, true);
+  document.addEventListener('dataset-panel-change', prepareTables);
+  document.addEventListener('tools-panel-change', prepareTables);
+  document.addEventListener('results-panel-change', prepareTables);
+  document.addEventListener('statistics-panel-change', prepareTables);
   // The dataset comparer inserts its tables after asynchronous text requests.
   const compareOutput = document.querySelector('#dataset-compare-output');
   if (compareOutput) new MutationObserver(prepareTables).observe(compareOutput, {childList: true});
 
   const title = document.querySelector('main > h1');
-  const headings = [...document.querySelectorAll('main h2')].filter((heading) => !heading.closest('aside'));
+  const headings = [...document.querySelectorAll('main h2')].filter((heading) => !heading.closest('aside, [data-dataset-panel], [data-tools-panel], [data-results-panel], [data-statistics-panel]'));
   if (title && headings.length > 2) {
     const outline = document.createElement('details');
     outline.className = 'page-outline';

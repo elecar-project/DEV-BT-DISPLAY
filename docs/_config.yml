@@ -1,5 +1,5 @@
-title: DEV-BT 研究展示站
-description: 電動車產業逐字稿、資料處理方法與 BERTopic 實驗結果的研究展示站。
+title: DEV-BT 內部研究展示
+description: 研究資料、實驗結果、文本比對與工具索引。
 baseurl: "/DEV-BT-DISPLAY"
 url: "https://elecar-project.github.io"
 

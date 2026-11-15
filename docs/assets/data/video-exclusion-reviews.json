@@ -1,0 +1,370 @@
+{
+  "schema_version": 1,
+  "snapshot_date": "2026-11-14",
+  "source": {
+    "collection_id": "43b943b9-4ff9-821a-b410-07e6e16822c0",
+    "title": "作者紀錄：比較新 ASR-TXTcp 抓表格／除錯表格 DB (1)",
+    "url": "https://evcar.notion.site/391943b94ff98225ad30817d2b25d10b",
+    "response_sha256": "0e64ba270cc5aa7dfe783ce0e59d1b79354cd2afbcb2f36c6bf2ad905b7c23bd"
+  },
+  "membership": "Exact normalized title difference: 454 initial TXT files minus 434 retained TXT files; all 20 match a unique DB video and review row.",
+  "reviews": [
+    {
+      "key": "audi s3 overview",
+      "row_id": "5c5943b9-4ff9-82e5-af65-812442884b47",
+      "source": "review-new",
+      "fields": {
+        "人工檢查": "❌ 僅幾字",
+        "🆕 人工檢查": "-----",
+        "VS 音檔": "⚠️ 原檔只有音樂",
+        "🆕 VS 音檔": "新有抓到空白",
+        "VS 原影片檔": "影檔也沒人聲",
+        "ALL - 款式確認": "無同款其他影片",
+        "觸發原因": "文字量每秒偏低（第 3 百分位）；轉換倍率偏低（第 1 百分位）"
+      },
+      "video_id": 85,
+      "title": "Audi S3: Overview",
+      "source_url": "https://evcar.notion.site/5c5943b94ff982e5af65812442884b47",
+      "reason": "音檔審查為「原檔只有音樂」，原影片亦標註「影檔也沒人聲」，因此未納入後續文本資料集。"
+    },
+    {
+      "key": "mercedes amg e class coupe dont waste your time",
+      "row_id": "480943b9-4ff9-8265-a0ea-01a2f09550ba",
+      "source": "review-new",
+      "fields": {
+        "人工檢查": "⚠️ 僅幾句",
+        "🆕 人工檢查": "-----",
+        "VS 音檔": "-----",
+        "🆕 VS 音檔": "-----",
+        "VS 原影片檔": "-----",
+        "ALL - 款式確認": "-----",
+        "觸發原因": "文字量每秒偏低（第 6 百分位）；轉換倍率偏低（第 4 百分位）"
+      },
+      "video_id": 122,
+      "title": "Mercedes-AMG E-Class Coupé: Don’t Waste Your Time!",
+      "source_url": "https://evcar.notion.site/480943b94ff98265a0ea01a2f09550ba",
+      "reason": "文本人工檢查為「僅幾句」，列為後期剔除，未納入後續文本資料集。"
+    },
+    {
+      "key": "the new e class coupe cabriolet world premiere trailer",
+      "row_id": "039943b9-4ff9-8211-8b9d-810085bd855d",
+      "source": "review-new",
+      "fields": {
+        "人工檢查": "❌ 僅幾字",
+        "🆕 人工檢查": "-----",
+        "VS 音檔": "⚠️ 原檔只有音樂",
+        "🆕 VS 音檔": "新有抓到空白",
+        "VS 原影片檔": "影檔也沒人聲",
+        "ALL - 款式確認": "有同款其他影片",
+        "觸發原因": "文字量每秒偏低（第 4 百分位）；轉換倍率偏低（第 3 百分位）"
+      },
+      "video_id": 123,
+      "title": "The New E-Class Coupé & Cabriolet: World Premiere Trailer",
+      "source_url": "https://evcar.notion.site/039943b94ff982118b9d810085bd855d",
+      "reason": "音檔審查為「原檔只有音樂」，原影片亦標註「影檔也沒人聲」，因此未納入後續文本資料集。"
+    },
+    {
+      "key": "the 2013 sl class highlight film mercedes benz",
+      "row_id": "b1f943b9-4ff9-8304-90a5-81d5940b9ef8",
+      "source": "review-new",
+      "fields": {
+        "人工檢查": "❌ 僅幾字",
+        "🆕 人工檢查": "-----",
+        "VS 音檔": "⚠️ 原檔只有音樂",
+        "🆕 VS 音檔": "新有抓到空白",
+        "VS 原影片檔": "影檔也沒人聲",
+        "ALL - 款式確認": "有同款其他影片",
+        "觸發原因": "文字量每秒偏低（第 1 百分位）；轉換倍率偏低（第 3 百分位）"
+      },
+      "video_id": 129,
+      "title": "The 2013 SL-Class Highlight Film -- Mercedes-Benz",
+      "source_url": "https://evcar.notion.site/b1f943b94ff9830490a581d5940b9ef8",
+      "reason": "音檔審查為「原檔只有音樂」，原影片亦標註「影檔也沒人聲」，因此未納入後續文本資料集。"
+    },
+    {
+      "key": "sl63 amg versus sl65 amg mercedes benz roadsters",
+      "row_id": "4a6943b9-4ff9-82b9-8306-01257f8f868e",
+      "source": "review-new",
+      "fields": {
+        "人工檢查": "❌ 僅幾字",
+        "🆕 人工檢查": "-----",
+        "VS 音檔": "⚠️ 原檔只有音樂",
+        "🆕 VS 音檔": "新有抓到空白",
+        "VS 原影片檔": "影檔也沒人聲",
+        "ALL - 款式確認": "有同款其他影片",
+        "觸發原因": "文字量每秒偏低（第 2 百分位）；轉換倍率偏低（第 2 百分位）"
+      },
+      "video_id": 130,
+      "title": "SL63 AMG versus SL65 AMG -- Mercedes-Benz Roadsters",
+      "source_url": "https://evcar.notion.site/4a6943b94ff982b9830601257f8f868e",
+      "reason": "音檔審查為「原檔只有音樂」，原影片亦標註「影檔也沒人聲」，因此未納入後續文本資料集。"
+    },
+    {
+      "key": "the new c class world premiere trailer",
+      "row_id": "1da943b9-4ff9-83e8-bd5d-0153d887571e",
+      "source": "review-new",
+      "fields": {
+        "人工檢查": "❌ 僅幾字",
+        "🆕 人工檢查": "-----",
+        "VS 音檔": "⚠️ 原檔只有音樂",
+        "🆕 VS 音檔": "新有抓到空白",
+        "VS 原影片檔": "影檔也沒人聲",
+        "ALL - 款式確認": "有同款其他影片",
+        "觸發原因": "文字量每秒偏低（第 5 百分位）；轉換倍率偏低（第 3 百分位）"
+      },
+      "video_id": 140,
+      "title": "The New C-Class: World Premiere | Trailer",
+      "source_url": "https://evcar.notion.site/1da943b94ff983e8bd5d0153d887571e",
+      "reason": "音檔審查為「原檔只有音樂」，原影片亦標註「影檔也沒人聲」，因此未納入後續文本資料集。"
+    },
+    {
+      "key": "the new c class sedan enter the comfort zone",
+      "row_id": "69e943b9-4ff9-83b9-9564-01a140439f8e",
+      "source": "review-new",
+      "fields": {
+        "人工檢查": "❌ 僅幾字",
+        "🆕 人工檢查": "-----",
+        "VS 音檔": "⚠️ 原檔只有音樂",
+        "🆕 VS 音檔": "新有抓到空白",
+        "VS 原影片檔": "影檔也沒人聲",
+        "ALL - 款式確認": "有同款其他影片",
+        "觸發原因": "文字量每秒偏低（第 3 百分位）；轉換倍率偏低（第 2 百分位）"
+      },
+      "video_id": 142,
+      "title": "The New C-Class Sedan: Enter the Comfort Zone",
+      "source_url": "https://evcar.notion.site/69e943b94ff983b9956401a140439f8e",
+      "reason": "音檔審查為「原檔只有音樂」，原影片亦標註「影檔也沒人聲」，因此未納入後續文本資料集。"
+    },
+    {
+      "key": "the 2021 c class in comparison to its predecessor",
+      "row_id": "c9d943b9-4ff9-8306-b6cf-812e84ed7ade",
+      "source": "review-new",
+      "fields": {
+        "人工檢查": "❌ 僅幾字",
+        "🆕 人工檢查": "⚠️ 僅幾句",
+        "VS 音檔": "⚠️ 原檔只有音樂",
+        "🆕 VS 音檔": "⚠️ 新沒抓空(有出)",
+        "VS 原影片檔": "影檔也沒人聲",
+        "ALL - 款式確認": "有同款其他影片",
+        "觸發原因": "文字量每秒偏低（第 5 百分位）；轉換倍率偏低（第 6 百分位）"
+      },
+      "video_id": 143,
+      "title": "The 2021 C-Class in Comparison to Its Predecessor",
+      "source_url": "https://evcar.notion.site/c9d943b94ff98306b6cf812e84ed7ade",
+      "reason": "音檔審查為「原檔只有音樂」，原影片亦標註「影檔也沒人聲」，因此未納入後續文本資料集。"
+    },
+    {
+      "key": "mercedes benz cla shooting brake 2019 world premiere trailer",
+      "row_id": "409943b9-4ff9-82dc-82d6-816917b4909f",
+      "source": "review-new",
+      "fields": {
+        "人工檢查": "⚪ 空白",
+        "🆕 人工檢查": "-----",
+        "VS 音檔": "⚠️ 原檔只有音樂",
+        "🆕 VS 音檔": "新有抓到空白",
+        "VS 原影片檔": "影檔也沒人聲",
+        "ALL - 款式確認": "有同款其他影片",
+        "觸發原因": "文字量每秒偏低（第 1 百分位）"
+      },
+      "video_id": 149,
+      "title": "Mercedes-Benz CLA Shooting Brake (2019): World Premiere | Trailer",
+      "source_url": "https://evcar.notion.site/409943b94ff982dc82d6816917b4909f",
+      "reason": "音檔審查為「原檔只有音樂」，原影片亦標註「影檔也沒人聲」，因此未納入後續文本資料集。"
+    },
+    {
+      "key": "mercedes benz cla shooting brake 2019 the design",
+      "row_id": "140943b9-4ff9-8325-a438-81d12dd3f04d",
+      "source": "review-new",
+      "fields": {
+        "人工檢查": "❌ 僅幾字",
+        "🆕 人工檢查": "-----",
+        "VS 音檔": "⚠️ 原檔只有音樂",
+        "🆕 VS 音檔": "新有抓到空白",
+        "VS 原影片檔": "影檔也沒人聲",
+        "ALL - 款式確認": "有同款其他影片",
+        "觸發原因": "文字量每秒偏低（第 2 百分位）；轉換倍率偏低（第 2 百分位）"
+      },
+      "video_id": 150,
+      "title": "Mercedes-Benz CLA Shooting Brake (2019): The Design",
+      "source_url": "https://evcar.notion.site/140943b94ff98325a43881d12dd3f04d",
+      "reason": "音檔審查為「原檔只有音樂」，原影片亦標註「影檔也沒人聲」，因此未納入後續文本資料集。"
+    },
+    {
+      "key": "comparing the cla to its predecessor whats new",
+      "row_id": "2aa943b9-4ff9-83aa-bfa5-01872c98835d",
+      "source": "review-new",
+      "fields": {
+        "人工檢查": "❌ 僅幾字",
+        "🆕 人工檢查": "-----",
+        "VS 音檔": "⚠️ 原檔只有音樂",
+        "🆕 VS 音檔": "新有抓到空白",
+        "VS 原影片檔": "影檔也沒人聲",
+        "ALL - 款式確認": "有同款其他影片",
+        "觸發原因": "文字量每秒偏低（第 3 百分位）"
+      },
+      "video_id": 151,
+      "title": "Comparing the CLA to Its Predecessor – What’s New?",
+      "source_url": "https://evcar.notion.site/2aa943b94ff983aabfa501872c98835d",
+      "reason": "音檔審查為「原檔只有音樂」，原影片亦標註「影檔也沒人聲」，因此未納入後續文本資料集。"
+    },
+    {
+      "key": "all new 2014 cla class highlight film cla250 4 door coupe mercedes benz",
+      "row_id": "784943b9-4ff9-82b4-bbb3-01529a5b5d4a",
+      "source": "review-new",
+      "fields": {
+        "人工檢查": "❌ 僅幾字",
+        "🆕 人工檢查": "-----",
+        "VS 音檔": "⚠️ 原檔只有音樂",
+        "🆕 VS 音檔": "新有抓到空白",
+        "VS 原影片檔": "影檔也沒人聲",
+        "ALL - 款式確認": "有同款其他影片",
+        "觸發原因": "文字量每秒偏低（第 1 百分位）；轉換倍率偏低（第 2 百分位）"
+      },
+      "video_id": 155,
+      "title": "All-New 2014 CLA-Class Highlight Film -- CLA250 4-Door Coupe -- Mercedes-Benz",
+      "source_url": "https://evcar.notion.site/784943b94ff982b4bbb301529a5b5d4a",
+      "reason": "音檔審查為「原檔只有音樂」，原影片亦標註「影檔也沒人聲」，因此未納入後續文本資料集。"
+    },
+    {
+      "key": "mercedes benz cls 2018 world premiere trailer",
+      "row_id": "df2943b9-4ff9-8225-843c-8142a25fe51a",
+      "source": "review-new",
+      "fields": {
+        "人工檢查": "❌ 僅幾字",
+        "🆕 人工檢查": "-----",
+        "VS 音檔": "⚠️ 原檔只有音樂",
+        "🆕 VS 音檔": "新有抓到空白",
+        "VS 原影片檔": "影檔也沒人聲",
+        "ALL - 款式確認": "同款影片剩 1",
+        "觸發原因": "文字量每秒偏低（第 2 百分位）；轉換倍率偏低（第 2 百分位）"
+      },
+      "video_id": 158,
+      "title": "Mercedes-Benz CLS 2018: World Premiere Trailer",
+      "source_url": "https://evcar.notion.site/df2943b94ff98225843c8142a25fe51a",
+      "reason": "音檔審查為「原檔只有音樂」，原影片亦標註「影檔也沒人聲」，因此未納入後續文本資料集。"
+    },
+    {
+      "key": "the new eqe world premiere trailer",
+      "row_id": "160943b9-4ff9-828a-a59f-0198318b64d3",
+      "source": "review-new",
+      "fields": {
+        "人工檢查": "❌ 僅幾字",
+        "🆕 人工檢查": "-----",
+        "VS 音檔": "⚠️ 原檔只有音樂",
+        "🆕 VS 音檔": "新有抓到空白",
+        "VS 原影片檔": "影檔也沒人聲",
+        "ALL - 款式確認": "有同款其他影片",
+        "觸發原因": "文字量每秒偏低（第 1 百分位）；轉換倍率偏低（第 4 百分位）"
+      },
+      "video_id": 162,
+      "title": "The New EQE: World Premiere | Trailer",
+      "source_url": "https://evcar.notion.site/160943b94ff9828aa59f0198318b64d3",
+      "reason": "音檔審查為「原檔只有音樂」，原影片亦標註「影檔也沒人聲」，因此未納入後續文本資料集。"
+    },
+    {
+      "key": "comparing the s class 2020 to its predecessor whats new",
+      "row_id": "f2a943b9-4ff9-825d-ae04-014bf336cff0",
+      "source": "review-new",
+      "fields": {
+        "人工檢查": "❌ 僅幾字",
+        "🆕 人工檢查": "-----",
+        "VS 音檔": "⚠️ 原檔只有音樂",
+        "🆕 VS 音檔": "新有抓較好",
+        "VS 原影片檔": "影檔也沒人聲",
+        "ALL - 款式確認": "有同款其他影片",
+        "觸發原因": "文字量每秒偏低（第 4 百分位）"
+      },
+      "video_id": 173,
+      "title": "Comparing the S-Class (2020) to Its Predecessor – What’s New?",
+      "source_url": "https://evcar.notion.site/f2a943b94ff9825dae04014bf336cff0",
+      "reason": "音檔審查為「原檔只有音樂」，原影片亦標註「影檔也沒人聲」，因此未納入後續文本資料集。"
+    },
+    {
+      "key": "laferrari behind the scenes",
+      "row_id": "058943b9-4ff9-8277-a4c1-811048dea8d0",
+      "source": "review-new",
+      "fields": {
+        "人工檢查": "❌ 僅幾字",
+        "🆕 人工檢查": "❌ 僅幾字",
+        "VS 音檔": "⚠️ 原檔只有音樂",
+        "🆕 VS 音檔": "⚠️ 新沒抓空(有出)",
+        "VS 原影片檔": "影檔也沒人聲",
+        "ALL - 款式確認": "有同款其他影片",
+        "觸發原因": "文字量每秒偏低（第 4 百分位）"
+      },
+      "video_id": 213,
+      "title": "LaFerrari - Behind the scenes",
+      "source_url": "https://evcar.notion.site/058943b94ff98277a4c1811048dea8d0",
+      "reason": "音檔審查為「原檔只有音樂」，原影片亦標註「影檔也沒人聲」，因此未納入後續文本資料集。"
+    },
+    {
+      "key": "karma revero official western canada launch",
+      "row_id": "bac943b9-4ff9-82fa-a64c-81c1287ebc1a",
+      "source": "review-new",
+      "fields": {
+        "🆕 人工檢查": "❌ 僅幾字",
+        "VS 音檔": "--- N/A ---",
+        "🆕 VS 音檔": "⚠️ 新抓空白",
+        "ALL - 款式確認": "有同款其他影片"
+      },
+      "video_id": 253,
+      "title": "Karma Revero Official Western Canada Launch",
+      "source_url": "https://evcar.notion.site/bac943b94ff982faa64c81c1287ebc1a",
+      "reason": "新版本人工檢查為「僅幾字」，列為後期剔除，未納入後續文本資料集。"
+    },
+    {
+      "key": "mitsubishi i miev launch from indimoto com",
+      "row_id": "74d943b9-4ff9-8335-a7cc-81a49c2940fc",
+      "source": "review-new",
+      "fields": {
+        "人工檢查": "⚠️ 僅幾句",
+        "🆕 人工檢查": "⚠️ 僅幾句",
+        "VS 音檔": "-----",
+        "🆕 VS 音檔": "新有抓較好",
+        "VS 原影片檔": "-----",
+        "ALL - 款式確認": "有同款其他影片",
+        "觸發原因": "文字量每秒偏低（第 9 百分位）；轉換倍率偏低（第 5 百分位）"
+      },
+      "video_id": 327,
+      "title": "Mitsubishi i_MiEV Launch from Indimoto.com",
+      "source_url": "https://evcar.notion.site/74d943b94ff98335a7cc81a49c2940fc",
+      "reason": "文本人工檢查為「僅幾句」，列為後期剔除，未納入後續文本資料集。"
+    },
+    {
+      "key": "new nissan leaf world premiere reveal",
+      "row_id": "5d5943b9-4ff9-8216-93f2-016d34ef6ea3",
+      "source": "review-new",
+      "fields": {
+        "人工檢查": "⚠️ 僅幾句",
+        "🆕 人工檢查": "⚠️ 僅幾句",
+        "VS 音檔": "❌ 有人聲沒顯示",
+        "🆕 VS 音檔": "⚠️ 新沒抓空(有出)",
+        "VS 原影片檔": "⚠️ 發現無人聲",
+        "ALL - 款式確認": "有同款其他影片",
+        "觸發原因": "文字量每秒偏低（第 4 百分位）；轉換倍率偏低（第 5 百分位）"
+      },
+      "video_id": 344,
+      "title": "New Nissan LEAF World Premiere Reveal",
+      "source_url": "https://evcar.notion.site/5d5943b94ff9821693f2016d34ef6ea3",
+      "reason": "文本人工檢查為「僅幾句」，原影片標註「發現無人聲」，列為後期剔除。音檔另記有「有人聲沒顯示」，下方保留兩項審查結果。"
+    },
+    {
+      "key": "the new smart fortwo and smart forfour reveal in paris 2014 automototv",
+      "row_id": "d3e943b9-4ff9-82cf-9bf1-81627b2cbc0a",
+      "source": "review-new",
+      "fields": {
+        "人工檢查": "❌ 僅幾字",
+        "🆕 人工檢查": "-----",
+        "VS 音檔": "⚠️ 原檔只有音樂",
+        "🆕 VS 音檔": "新有抓到空白",
+        "VS 原影片檔": "影檔也沒人聲",
+        "ALL - 款式確認": "同款影片剩 1",
+        "觸發原因": "文字量每秒偏低（第 3 百分位）；轉換倍率偏低（第 1 百分位）"
+      },
+      "video_id": 378,
+      "title": "The new smart fortwo and smart forfour reveal in Paris 2014 | AutoMotoTV",
+      "source_url": "https://evcar.notion.site/d3e943b94ff982cf9bf181627b2cbc0a",
+      "reason": "音檔審查為「原檔只有音樂」，原影片亦標註「影檔也沒人聲」，因此未納入後續文本資料集。"
+    }
+  ]
+}

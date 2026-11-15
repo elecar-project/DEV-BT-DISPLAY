@@ -1,28 +1,46 @@
 ---
-title: 工具
-description: Release 檔案、工作流程分組與流程圖展示。
+title: 工具&參數
+description: 研究流程、工具下載、工具參數、AI 呼叫設定與 Prompt。
 ---
 
-# 工具
+# 工具&參數
 
-本頁保留 DEV-BT 研究流程中最常用的工具入口與流程概覽。
+<div class="tools-tabs" role="tablist" aria-label="工具與參數頁內容" hidden>
+  <button id="tools-tab-flow" type="button" role="tab" aria-selected="true" aria-controls="tools-panel-flow">流程</button>
+  <button id="tools-tab-tools" type="button" role="tab" aria-selected="false" aria-controls="tools-panel-tools" tabindex="-1">工具</button>
+  <button id="tools-tab-parameters" type="button" role="tab" aria-selected="false" aria-controls="tools-panel-parameters" tabindex="-1">工具參數</button>
+  <button id="tools-tab-ai" type="button" role="tab" aria-selected="false" aria-controls="tools-panel-ai" tabindex="-1">AI參數</button>
+</div>
 
-## Release 檔案
-
-可下載工具目前發布在母倉庫的 Release：
-
-<https://github.com/elecar-project/DEV-BT/releases>
-
-## 工作流程分組
-
-| 階段 | 對應工具 | 研究用途 |
-| --- | --- | --- |
-| A. 音檔與 ASR 處理 | Audio V2A、Audio-tran、ASR-result、ASR-analysis、TXT Compare、TXT Delete | 取得逐字稿、檢查 ASR 品質、整理可用文本 |
-| B. 資料清理與切分 | LLM Clean、TXTcp-2、TXT Filter、TXT Tokenizer、Pre-process Workbench | 清理逐字稿、建立資料集版本、切成 BERTopic 可用句子 |
-| C. BERTopic 處理 | BERTopic Workbench、BERTopic Deploy、Min & Elbow、Batch | 訓練 topic model、調整參數、匯出主題結果 |
-
-## 流程圖展示
-
+<section id="tools-panel-flow" class="tools-panel" role="tabpanel" aria-labelledby="tools-tab-flow" data-tools-panel="flow" tabindex="0">
+<h2 id="tool-groups">工作流程分組</h2>
+<table>
+<thead>
+<tr>
+<th>階段</th>
+<th>對應工具</th>
+<th>研究用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A. 音檔與 ASR 處理</td>
+<td>A1 Audio V2A、A2 Audio-tran、A3 Audio ASR、A4 ASR-result、A5 ASR-analysis、A5-1 TXTcp、A6 DB Compare、A7 TXT Delete</td>
+<td>取得逐字稿、檢查 ASR 品質、整理可用文本</td>
+</tr>
+<tr>
+<td>B. 資料清理與切分</td>
+<td>B1 LLM Clean、B2 TXTcp-2、B3 TXT Filter、B4 TXT Tokenizer</td>
+<td>清理逐字稿、建立資料集版本、切成單句或段落</td>
+</tr>
+<tr>
+<td>C. BERTopic 處理</td>
+<td>C1 BERTopic Deploy、C2 Min &amp; Elbow、C3 BERTopic Batch</td>
+<td>訓練主題模型、調整參數、匯出主題結果</td>
+</tr>
+</tbody>
+</table>
+<h2 id="workflow-diagrams">流程圖展示</h2>
 <div class="figure-gallery">
   <figure>
     <img src="{{ '/assets/img/115.06.05_資料蒐集架構圖（詳細）_ver.3.drawio.png' | relative_url }}" alt="資料蒐集架構圖">
@@ -39,84 +57,104 @@ description: Release 檔案、工作流程分組與流程圖展示。
     </figcaption>
   </figure>
 </div>
+</section>
 
-## OpenRouter API 與 LLM
+<section id="tools-panel-tools" class="tools-panel" role="tabpanel" aria-labelledby="tools-tab-tools" data-tools-panel="tools" tabindex="0">
+<h2 id="release">Release 檔案</h2>
+<p><a href="https://github.com/elecar-project/DEV-BT/releases">DEV-BT 工具下載（GitHub Release）</a></p>
+<p>依工具編號下載對應 ZIP 並解壓縮，Windows 工具開啟表格列出的執行檔；A3 為 Python 腳本，依表格設定輸入與輸出後執行。</p>
+<h2 id="tool-catalog">各工具使用說明</h2>
+<section class="tool-catalog-group" aria-labelledby="catalog-a"><h3 id="catalog-a">A. 音檔與 ASR 處理</h3><div class="table-scroll"><table class="tool-catalog-table"><colgroup><col class="tool-name-col"><col class="tool-purpose-col"><col class="tool-usage-col"></colgroup><thead><tr><th scope="col">工具標題</th><th scope="col">用途</th><th scope="col">使用方法</th></tr></thead><tbody><tr data-tool-id="A1"><th scope="row"><span class="tool-code">A1</span><strong class="tool-name">Audio V2A</strong><span class="tool-subtitle">影片轉音檔</span></th><td><div class="tool-purpose">批次擷取影片音軌，保留原始聲道；依廠商子資料夾輸出音檔、ALL 匯總副本及 Excel 報告。</div></td><td><div class="tool-usage"><p class="tool-launch">啟動：<code>Audio_V2A.exe</code></p><ol class="tool-use-steps"><li>指定影片根資料夾與音訊輸出資料夾，保留各廠商的子資料夾結構。</li><li>按「掃描影片」，確認清單與音訊處理模式。</li><li>按「開始抽取音訊」，完成後查看 .m4a 音檔與抽取報告。</li></ol></div></td></tr><tr data-tool-id="A2"><th scope="row"><span class="tool-code">A2</span><strong class="tool-name">Audio-tran</strong><span class="tool-subtitle">聲道診斷與修復</span></th><td><div class="tool-purpose">檢查左右聲道反相與人聲抵消情況，提供 left／right／mid／side 試聽及批次音檔修復。</div></td><td><div class="tool-usage"><p class="tool-launch">啟動：<code>Audio_tran.exe</code></p><ol class="tool-use-steps"><li>輸入音檔根資料夾與修復輸出位置，按「開始診斷」。</li><li>選擇可疑檔案，試聽原始音訊與各聲道處理結果。</li><li>勾選要修復的檔案，按「轉換勾選檔案」，查看輸出音檔與 channel_report.xlsx。</li></ol></div></td></tr><tr data-tool-id="A3"><th scope="row"><span class="tool-code">A3</span><strong class="tool-name">Audio ASR</strong><span class="tool-subtitle">批次轉錄與漏轉重跑</span></th><td><div class="tool-purpose">以 Whisper 將 .m4a 音檔轉為逐字稿，可重新處理漏轉或辨識異常的音檔；輸出同名 .txt。</div></td><td><div class="tool-usage"><p class="tool-launch">啟動：<code>python transcribe_missing_voice.py</code></p><ol class="tool-use-steps"><li>在 Python 環境安裝 faster-whisper，將待轉錄的 .m4a 放在同一資料夾。</li><li>設定 ASR_INPUT_DIR 為音檔資料夾、ASR_OUTPUT_DIR 為輸出資料夾；模型可用 WHISPER_MODEL 指定。</li><li>執行上方指令，完成後查看輸出逐字稿；程式會先嘗試 GPU，失敗時改用 CPU。</li></ol></div></td></tr><tr data-tool-id="A4"><th scope="row"><span class="tool-code">A4</span><strong class="tool-name">ASR-result</strong><span class="tool-subtitle">轉錄輸出分類與表格整理</span></th><td><div class="tool-purpose">將 ASR 的 JSON／SRT／TXT 分開整理，合併音檔大小、文字大小、時長及轉換時間。</div></td><td><div class="tool-usage"><p class="tool-launch">啟動：<code>ASR_result.exe</code></p><ol class="tool-use-steps"><li>指定 TRANSCRIBE、音檔資料夾及轉換時間 CSV 等輸入與輸出路徑。</li><li>選擇原檔要複製或移動，設定檔案大小單位。</li><li>按「一鍵執行全部」，取得分類檔案、size.csv 與 A2V_result.csv。</li></ol></div></td></tr><tr data-tool-id="A5"><th scope="row"><span class="tool-code">A5</span><strong class="tool-name">ASR-analysis</strong><span class="tool-subtitle">可疑逐字稿篩查</span></th><td><div class="tool-purpose">依文字量每秒與轉換倍率排序可疑 ASR 結果，建立需要人工複核的清單。</div></td><td><div class="tool-usage"><p class="tool-launch">啟動：<code>ASR_analysis.exe</code></p><ol class="tool-use-steps"><li>指定或上傳 A2V_result.csv，可另外填入 TXT 資料夾。</li><li>按「開始分析」，檢視風險分數、觸發原因與可疑名單。</li><li>選取檔案開啟 TXT 複核，並下載分析結果。</li></ol></div></td></tr><tr data-tool-id="A5-1"><th scope="row"><span class="tool-code">A5-1</span><strong class="tool-name">TXTcp</strong><span class="tool-subtitle">新舊 ASR 逐字稿比較</span></th><td><div class="tool-purpose">比較兩批 TXT 逐字稿的異常與品質指標，查看單檔新舊內容並產生比較報告。</div></td><td><div class="tool-usage"><p class="tool-launch">啟動：<code>TXTCompareTool.exe</code></p><ol class="tool-use-steps"><li>填入 Original TXT folder 與 New TXT folder；Audio folder 可選填協助檔名配對。</li><li>按「Run comparison」，檢視摘要並選取個別檔案比較。</li><li>下載報告，或指定輸出位置按「Save report files」保存 CSV 與 Markdown。</li></ol></div></td></tr><tr data-tool-id="A6"><th scope="row"><span class="tool-code">A6</span><strong class="tool-name">DB Compare</strong><span class="tool-subtitle">影片標題與資料庫比對</span></th><td><div class="tool-purpose">將影片檔名或標題與 SQLite 的 ALL_NEED 表比對，查詢 video_id、needvd_id、同車款影片及網址。</div></td><td><div class="tool-usage"><p class="tool-launch">啟動：<code>DB-Compare.exe</code></p><ol class="tool-use-steps"><li>指定 SQLite DB 路徑及輸出 CSV 位置。</li><li>貼上標題清單，或上傳包含標題的 TXT／CSV。</li><li>按「開始比對」，查看命中資料與同車款數量，匯出 CSV／Markdown。</li></ol></div></td></tr><tr data-tool-id="A7"><th scope="row"><span class="tool-code">A7</span><strong class="tool-name">TXT Delete</strong><span class="tool-subtitle">依清單批次移除文本</span></th><td><div class="tool-purpose">依檔名清單批次整理不適用的 TXT，支援移至備份資料夾及永久刪除模式。</div></td><td><div class="tool-usage"><p class="tool-launch">啟動：<code>TXTBatchDeleteTool.exe</code></p><ol class="tool-use-steps"><li>指定目標 TXT 資料夾，貼上檔名清單，每行一筆。</li><li>按「預覽」，確認命中的檔案與選定的執行方式。</li><li>勾選確認後按「執行」；預設會移至備份資料夾。</li></ol></div></td></tr></tbody></table></div></section>
 
-本研究在兩個位置透過 [OpenRouter API 文件](https://openrouter.ai/docs/api-reference/overview) 呼叫 LLM：逐字稿清理，以及 BERTopic 主題命名／穩定性檢驗。API key 僅從執行環境的 <code>OPENROUTER_API_KEY</code> 或工具輸入欄讀取；不應寫入資料集、報告或網站。
+<section class="tool-catalog-group" aria-labelledby="catalog-b"><h3 id="catalog-b">B. 資料清理與切分</h3><div class="table-scroll"><table class="tool-catalog-table"><colgroup><col class="tool-name-col"><col class="tool-purpose-col"><col class="tool-usage-col"></colgroup><thead><tr><th scope="col">工具標題</th><th scope="col">用途</th><th scope="col">使用方法</th></tr></thead><tbody><tr data-tool-id="B1"><th scope="row"><span class="tool-code">B1</span><strong class="tool-name">LLM Clean</strong><span class="tool-subtitle">補標點與清理逐字稿</span></th><td><div class="tool-purpose">透過 LLM 補標點與清除 ASR 雜訊，再依廠商／車款詞表產生刪除版 del 與替換版 repl 資料集。</div></td><td><div class="tool-usage"><p class="tool-launch">啟動：<code>LLM-clean.exe</code></p><ol class="tool-use-steps"><li>指定 Hugging Face dataset、man-model.md 詞表及輸出資料夾。</li><li>填入 OpenRouter API Key 與模型，設定測試筆數及處理參數。</li><li>按「開始 LLM-clean」，完成後到輸出資料夾查看處理結果。</li></ol></div></td></tr><tr data-tool-id="B2"><th scope="row"><span class="tool-code">B2</span><strong class="tool-name">TXTcp-2</strong><span class="tool-subtitle">兩份資料集左右比對</span></th><td><div class="tool-purpose">比較 Dataset、Dataset ZIP、TXT 資料夾或單一 TXT，提供逐詞差異、配對摘要與 HTML／CSV 匯出。</div></td><td><div class="tool-usage"><p class="tool-launch">啟動：<code>TXT-Compare.exe</code></p><ol class="tool-use-steps"><li>選擇左右來源，設定文字欄位與配對方式，按「載入來源並建立配對」。</li><li>選取資料列，設定大小寫／標點選項，按「開始左右比對」。</li><li>匯出差異報告；需要整批統計時按「計算全部配對摘要」。</li></ol></div></td></tr><tr data-tool-id="B3"><th scope="row"><span class="tool-code">B3</span><strong class="tool-name">TXT Filter</strong><span class="tool-subtitle">時長與廠商條件篩選</span></th><td><div class="tool-purpose">依影片秒數或廠商排序篩選 Dataset／TXT 資料，建立後續實驗的輸入子集。</div></td><td><div class="tool-usage"><p class="tool-launch">啟動：<code>TXT-filter.exe</code></p><ol class="tool-use-steps"><li>設定輸入格式、輸入／輸出資料夾，以及秒數與廠商欄位。</li><li>設定秒數範圍或移除前／後 N 家廠商的條件，按「預覽 TXT-filter」。</li><li>確認篩選結果後按「儲存 filtered dataset」。</li></ol></div></td></tr><tr data-tool-id="B4"><th scope="row"><span class="tool-code">B4</span><strong class="tool-name">TXT Tokenizer</strong><span class="tool-subtitle">單句與段落切分</span></th><td><div class="tool-purpose">將 Dataset／TXT 切成單句與段落資料集，可設定字詞範圍、最多合併句數及嚴格篩選。</div></td><td><div class="tool-usage"><p class="tool-launch">啟動：<code>TXT-tokenizer.exe</code></p><ol class="tool-use-steps"><li>指定輸入／輸出資料夾與標題、文本欄位。</li><li>設定字詞上下限、段落最多句數及是否嚴格保留字詞範圍。</li><li>按「開始 TXT-tokenizer」，取得 sentence 與 paragraph 資料集。</li></ol></div></td></tr></tbody></table></div></section>
 
-### 1. LLM-clean：補標點與清理逐字稿
+<section class="tool-catalog-group" aria-labelledby="catalog-c"><h3 id="catalog-c">C. BERTopic 處理</h3><div class="table-scroll"><table class="tool-catalog-table"><colgroup><col class="tool-name-col"><col class="tool-purpose-col"><col class="tool-usage-col"></colgroup><thead><tr><th scope="col">工具標題</th><th scope="col">用途</th><th scope="col">使用方法</th></tr></thead><tbody><tr data-tool-id="C1"><th scope="row"><span class="tool-code">C1</span><strong class="tool-name">BERTopic Deploy</strong><span class="tool-subtitle">單次訓練與互動調參</span></th><td><div class="tool-purpose">執行單份資料集的 BERTopic 訓練，檢查主題表、句子與主題對照及視覺化。</div></td><td><div class="tool-usage"><p class="tool-launch">啟動：<code>BERTopic-deploy.exe</code></p><ol class="tool-use-steps"><li>載入 Dataset，選擇文字欄位。</li><li>設定 embedding、UMAP、HDBSCAN 與 CountVectorizer 參數，執行單次訓練。</li><li>查看結果，下載 CSV、JSON、HTML 或模型封存檔。</li></ol></div></td></tr><tr data-tool-id="C2"><th scope="row"><span class="tool-code">C2</span><strong class="tool-name">BERTopic Min &amp; Elbow</strong><span class="tool-subtitle">分群門檻與肘狀圖比較</span></th><td><div class="tool-purpose">對一份或多份 Dataset 掃描 min_cluster_size，比較主題數、noise ratio 及肘狀圖。</div></td><td><div class="tool-usage"><p class="tool-launch">啟動：<code>BERTopic-min-elbow.exe</code></p><ol class="tool-use-steps"><li>依「名稱|dataset 路徑|文字欄位」格式輸入 Dataset 清單。</li><li>設定 embedding、UMAP 與 min_cluster_size 候選值，按「開始計算 elbow 比較」。</li><li>查看各資料集的比較圖，下載 elbow 結果 CSV。</li></ol></div></td></tr><tr data-tool-id="C3"><th scope="row"><span class="tool-code">C3</span><strong class="tool-name">BERTopic Batch</strong><span class="tool-subtitle">批次實驗腳本產生器</span></th><td><div class="tool-purpose">產生多資料集、多參數組合的批次實驗腳本與設定檔；介面本身不直接執行長時間批次訓練。</div></td><td><div class="tool-usage"><p class="tool-launch">啟動：<code>BERTopic-batch.exe</code></p><ol class="tool-use-steps"><li>填入 Dataset 清單、文字欄位、參數組合與批次輸出位置。</li><li>產生並下載 bertopic_batch_experiment.zip，解壓取得腳本與 batch_config.json。</li><li>在訓練環境執行 python run_bertopic_batch.py --config batch_config.json。</li></ol></div></td></tr></tbody></table></div></section>
+</section>
 
-對應工具：<code>#B1-4【資料清理與切分】(v0.4.1-0.4.4)/#B1(v0.4.1.0)LLM-clean【LLM補標點、清文本】_V0(exe)</code>。
+<section id="tools-panel-parameters" class="tools-panel" role="tabpanel" aria-labelledby="tools-tab-parameters" data-tools-panel="parameters" tabindex="0">
+<h2 id="tool-parameters">工具參數</h2>
+<p class="parameter-intro">下表標示目前程式或介面的預設值；作者執行紀錄與個別實驗另有設定時，分別註明。</p>
+<nav class="parameter-index" aria-label="工具參數段落"><a href="#asr-parameters">A3 ASR</a><a href="#audio-parameters">音檔與審查</a><a href="#text-parameters">資料清理與切分</a><a href="#bertopic-parameters">BERTopic</a></nav>
+<h3 id="asr-parameters">A3 · ASR 語音轉文字</h3>
+<aside class="parameter-record"><strong>作者執行紀錄</strong><p>2026-05-20 記錄使用 <code>medium.en</code>、<code>ASR_BATCH_SIZE=16</code>；2026-05-23 另記錄實際跑 <code>large-v3</code>。下表列出的程式預設為 <code>medium.en</code>、batch size <code>8</code>，模型與批次數可由環境變數覆寫。</p></aside>
+<div class="table-scroll"><table class="parameter-table"><colgroup><col class="parameter-tool-col"><col class="parameter-name-col"><col class="parameter-value-col"><col class="parameter-purpose-col"></colgroup><thead><tr><th scope="col">工具</th><th scope="col">參數／設定</th><th scope="col">預設值／設定值</th><th scope="col">用途與適用範圍</th></tr></thead><tbody><tr data-parameter="模型" data-tool="A3"><th scope="rowgroup" rowspan="19">A3</th><td>模型</td><td class="parameter-value"><code>medium.en</code></td><td>程式預設 medium.en；可由 WHISPER_MODEL 覆寫。</td></tr><tr data-parameter="batch_size" data-tool="A3"><td>batch_size</td><td class="parameter-value"><code>8</code></td><td>批次推論數量；作者 05/20 紀錄另使用 16。</td></tr><tr data-parameter="略過既有輸出" data-tool="A3"><td>略過既有輸出</td><td class="parameter-value"><code>False</code></td><td>預設 0，不略過已存在的 TXT；設為 1 才略過非空檔。</td></tr><tr data-parameter="device / compute_type" data-tool="A3"><td>device / compute_type</td><td class="parameter-value"><code>cuda / float16 → cpu / int8</code></td><td>先載入 GPU；載入失敗時改用 CPU。</td></tr><tr data-parameter="language" data-tool="A3"><td>language</td><td class="parameter-value"><code>en</code></td><td>指定英文辨識。</td></tr><tr data-parameter="task" data-tool="A3"><td>task</td><td class="parameter-value"><code>transcribe</code></td><td>執行語音轉文字。</td></tr><tr data-parameter="beam_size" data-tool="A3"><td>beam_size</td><td class="parameter-value"><code>5</code></td><td>解碼搜尋寬度。</td></tr><tr data-parameter="best_of" data-tool="A3"><td>best_of</td><td class="parameter-value"><code>5</code></td><td>候選解碼數。</td></tr><tr data-parameter="temperature" data-tool="A3"><td>temperature</td><td class="parameter-value"><code>0.0, 0.2, 0.4</code></td><td>由低至高的候選溫度序列。</td></tr><tr data-parameter="condition_on_previous_text" data-tool="A3"><td>condition_on_previous_text</td><td class="parameter-value"><code>False</code></td><td>停用前段文字條件，降低錯誤沿用與重複。</td></tr><tr data-parameter="vad_filter" data-tool="A3"><td>vad_filter</td><td class="parameter-value"><code>True</code></td><td>啟用語音活動偵測。</td></tr><tr data-parameter="compression_ratio_threshold" data-tool="A3"><td>compression_ratio_threshold</td><td class="parameter-value"><code>2.2</code></td><td>高壓縮比文字的判斷門檻。</td></tr><tr data-parameter="log_prob_threshold" data-tool="A3"><td>log_prob_threshold</td><td class="parameter-value"><code>-1.0</code></td><td>平均 log probability 判斷門檻。</td></tr><tr data-parameter="no_speech_threshold" data-tool="A3"><td>no_speech_threshold</td><td class="parameter-value"><code>0.6</code></td><td>無語音機率判斷門檻。</td></tr><tr data-parameter="vad.threshold" data-tool="A3"><td>vad.threshold</td><td class="parameter-value"><code>0.35</code></td><td>VAD 語音判定門檻。</td></tr><tr data-parameter="vad.min_speech_duration_ms" data-tool="A3"><td>vad.min_speech_duration_ms</td><td class="parameter-value"><code>250</code></td><td>最短語音長度，毫秒。</td></tr><tr data-parameter="vad.max_speech_duration_s" data-tool="A3"><td>vad.max_speech_duration_s</td><td class="parameter-value"><code>30</code></td><td>最長語音片段，秒。</td></tr><tr data-parameter="vad.min_silence_duration_ms" data-tool="A3"><td>vad.min_silence_duration_ms</td><td class="parameter-value"><code>500</code></td><td>切段所需靜音長度，毫秒。</td></tr><tr data-parameter="vad.speech_pad_ms" data-tool="A3"><td>vad.speech_pad_ms</td><td class="parameter-value"><code>250</code></td><td>語音前後保留長度，毫秒。</td></tr></tbody></table></div><details class="parameter-evidence"><summary>參數來源</summary><ul><li><code>#A1-7【音檔ASR】(v0.3.3.2-0.3.5.1)/v0.3.5.0(#A3)_Audio-ASR_【ASR缺轉-ALL】_V0(py)/transcribe_missing_voice.py</code></li></ul><p>作者紀錄：0.3.5_ASR缺轉3-PC（2026-05-20）：重新全跑新的 py（medium.en）；ASR_BATCH_SIZE 16；ASR缺轉4-PC（2026-05-23）：實際跑 large-v3。</p></details>
+<h3 id="audio-parameters">A1–A7 · 音檔處理與人工審查</h3>
+<div class="table-scroll"><table class="parameter-table"><colgroup><col class="parameter-tool-col"><col class="parameter-name-col"><col class="parameter-value-col"><col class="parameter-purpose-col"></colgroup><thead><tr><th scope="col">工具</th><th scope="col">參數／設定</th><th scope="col">預設值／設定值</th><th scope="col">用途與適用範圍</th></tr></thead><tbody><tr data-parameter="音訊處理模式" data-tool="A1"><th scope="rowgroup" rowspan="5">A1</th><td>音訊處理模式</td><td class="parameter-value"><code>auto</code></td><td>auto 依輸入選擇複製音軌或 AAC 轉碼。</td></tr><tr data-parameter="AAC bitrate" data-tool="A1"><td>AAC bitrate</td><td class="parameter-value"><code>128k</code></td><td>僅在轉 AAC 時使用。</td></tr><tr data-parameter="轉 AAC 時的聲道策略" data-tool="A1"><td>轉 AAC 時的聲道策略</td><td class="parameter-value"><code>preserve</code></td><td>preserve 保留原始聲道。</td></tr><tr data-parameter="包含子資料夾" data-tool="A1"><td>包含子資料夾</td><td class="parameter-value"><code>True</code></td><td>掃描廠商子資料夾。</td></tr><tr data-parameter="覆蓋既有輸出" data-tool="A1"><td>覆蓋既有輸出</td><td class="parameter-value"><code>False</code></td><td>預設保留已存在的輸出。</td></tr></tbody><tbody><tr data-parameter="anti_phase_corr_threshold" data-tool="A2"><th scope="rowgroup" rowspan="8">A2</th><td>anti_phase_corr_threshold</td><td class="parameter-value"><code>-0.85</code></td><td>左右聲道相關係數門檻。</td></tr><tr data-parameter="side_gain_threshold_db" data-tool="A2"><td>side_gain_threshold_db</td><td class="parameter-value"><code>12.0</code></td><td>side 相較 mid 的增益門檻，dB。</td></tr><tr data-parameter="possible_side_gain_db" data-tool="A2"><td>possible_side_gain_db</td><td class="parameter-value"><code>8.0</code></td><td>列為人工複查的 side 增益，dB。</td></tr><tr data-parameter="usable_signal_dbfs" data-tool="A2"><td>usable_signal_dbfs</td><td class="parameter-value"><code>-55.0</code></td><td>可用音量下限，dBFS。</td></tr><tr data-parameter="one_side_diff_db" data-tool="A2"><td>one_side_diff_db</td><td class="parameter-value"><code>10.0</code></td><td>左右音量差門檻，dB。</td></tr><tr data-parameter="quiet_channel_dbfs" data-tool="A2"><td>quiet_channel_dbfs</td><td class="parameter-value"><code>-45.0</code></td><td>安靜聲道門檻，dBFS。</td></tr><tr data-parameter="修復輸出格式" data-tool="A2"><td>修復輸出格式</td><td class="parameter-value"><code>m4a</code></td><td>修復音檔的輸出格式。</td></tr><tr data-parameter="M4A bitrate" data-tool="A2"><td>M4A bitrate</td><td class="parameter-value"><code>96000</code></td><td>預設 96,000 bit/s。</td></tr></tbody><tbody><tr data-parameter="TRANSCRIBE 檔案處理方式" data-tool="A4"><th scope="rowgroup" rowspan="2">A4</th><td>TRANSCRIBE 檔案處理方式</td><td class="parameter-value"><code>move</code></td><td>預設移動檔案，可切換為 copy。</td></tr><tr data-parameter="檔案大小單位" data-tool="A4"><td>檔案大小單位</td><td class="parameter-value"><code>bytes</code></td><td>統計輸出的大小單位。</td></tr></tbody><tbody><tr data-parameter="review_fraction" data-tool="A5"><th scope="rowgroup" rowspan="3">A5</th><td>review_fraction</td><td class="parameter-value"><code>0.1</code></td><td>預設複查比例 10%；無效資料優先列入，複查數量至少涵蓋所有無效列。</td></tr><tr data-parameter="LOW_PERCENTILE_CUTOFF" data-tool="A5"><td>LOW_PERCENTILE_CUTOFF</td><td class="parameter-value"><code>0.1</code></td><td>文字量每秒與轉換倍率偏低的百分位門檻。</td></tr><tr data-parameter="風險分數權重" data-tool="A5"><td>風險分數權重</td><td class="parameter-value"><code>文字量每秒 0.70 / 轉換倍率 0.30</code></td><td>兩項反向百分位加權，分數較高者優先複查。</td></tr></tbody><tbody><tr data-parameter="Fuzzy-match original filenames" data-tool="A5-1"><th scope="rowgroup" rowspan="1">A5-1</th><td>Fuzzy-match original filenames</td><td class="parameter-value"><code>True</code></td><td>允許新舊 ASR 檔名的模糊配對，仍需人工檢查內容。</td></tr></tbody><tbody><tr data-parameter="覆蓋同名 CSV" data-tool="A6"><th scope="rowgroup" rowspan="2">A6</th><td>覆蓋同名 CSV</td><td class="parameter-value"><code>True</code></td><td>控制比對報告的同名輸出。</td></tr><tr data-parameter="MD 只顯示常用欄位" data-tool="A6"><td>MD 只顯示常用欄位</td><td class="parameter-value"><code>True</code></td><td>精簡 Markdown 報告欄位。</td></tr></tbody><tbody><tr data-parameter="清單沒有副檔名時自動補上" data-tool="A7"><th scope="rowgroup" rowspan="3">A7</th><td>清單沒有副檔名時自動補上</td><td class="parameter-value"><code>True</code></td><td>依清單處理 TXT。</td></tr><tr data-parameter="包含子資料夾" data-tool="A7"><td>包含子資料夾</td><td class="parameter-value"><code>False</code></td><td>預設僅處理指定資料夾。</td></tr><tr data-parameter="執行方式" data-tool="A7"><td>執行方式</td><td class="parameter-value"><code>移到備份資料夾</code></td><td>預設移至備份資料夾。</td></tr></tbody></table></div><details class="parameter-evidence"><summary>參數來源</summary><ul><li><code>#A1-7【音檔ASR】(v0.3.3.2-0.3.5.1)/v0.3.4.0(#A1)_Audio-V2A_【批次V2A】_V0(exe)/app.py</code></li><li><code>#A1-7【音檔ASR】(v0.3.3.2-0.3.5.1)/v0.3.4.1(#A2)_Audio-tran_【批次RMS】_V2(exe)/audio_phase.py</code></li><li><code>#A1-7【音檔ASR】(v0.3.3.2-0.3.5.1)/v0.3.4.1(#A2)_Audio-tran_【批次RMS】_V2(exe)/app.py</code></li><li><code>#A1-7【音檔ASR】(v0.3.3.2-0.3.5.1)/v0.3.4.3(#A4)_ASR-result_【分txt檔、轉表格】_V1(exe)/app.py</code></li><li><code>#A1-7【音檔ASR】(v0.3.3.2-0.3.5.1)/v0.3.4.4(#A5)_ASR-analysis_【以比例抓髒文本】_V1(exe)/asr_analysis_core.py</code></li><li><code>#A1-7【音檔ASR】(v0.3.3.2-0.3.5.1)/v0.3.5.1(#A5-1)_TXTcp_【比對新舊ASR】_V0(exe)/streamlit_app.py</code></li><li><code>#A1-7【音檔ASR】(v0.3.3.2-0.3.5.1)/v0.3.4.5(#A6)_DB-Compare_【DB比對】_V0(exe)/app.py</code></li><li><code>#A1-7【音檔ASR】(v0.3.3.2-0.3.5.1)/v0.3.6.0(#A7)_TXT-delete_【刪TXT檔】_V0(exe)/streamlit_app.py</code></li></ul></details>
+<h3 id="text-parameters">B1–B4 · 資料清理與切分</h3>
+<p>B1 的模型與 Prompt 放在 <a href="#1-llm-clean">AI參數：LLM-clean</a>。B3 廠商篩選實驗採前後各 5 家，與介面預設前後各 0 家分開列示；B4 的寬鬆／嚴格規則見 <a href="{{ '/statistics.html#segmentation-note' | relative_url }}">數據頁註解</a>。</p>
+<div class="table-scroll"><table class="parameter-table"><colgroup><col class="parameter-tool-col"><col class="parameter-name-col"><col class="parameter-value-col"><col class="parameter-purpose-col"></colgroup><thead><tr><th scope="col">工具</th><th scope="col">參數／設定</th><th scope="col">預設值／設定值</th><th scope="col">用途與適用範圍</th></tr></thead><tbody><tr data-parameter="LLM 呼叫與 Prompt" data-tool="B1"><th scope="rowgroup" rowspan="1">B1</th><td>LLM 呼叫與 Prompt</td><td class="parameter-value"><code>見第四分頁「AI參數」</code></td><td>清理後再依 man-model.md 產出 del / repl。</td></tr></tbody><tbody><tr data-parameter="配對方式" data-tool="B2"><th scope="rowgroup" rowspan="3">B2</th><td>配對方式</td><td class="parameter-value"><code>依 title/檔名欄位</code></td><td>依 title 或檔名欄位建立左右配對。</td></tr><tr data-parameter="忽略大小寫" data-tool="B2"><td>忽略大小寫</td><td class="parameter-value"><code>True</code></td><td>比較時正規化大小寫。</td></tr><tr data-parameter="忽略標點符號" data-tool="B2"><td>忽略標點符號</td><td class="parameter-value"><code>True</code></td><td>比較時略過標點差異。</td></tr></tbody><tbody><tr data-parameter="啟用秒數篩選" data-tool="B3"><th scope="rowgroup" rowspan="5">B3</th><td>啟用秒數篩選</td><td class="parameter-value"><code>True</code></td><td>僅保留可解析且位於指定秒數範圍內的資料。</td></tr><tr data-parameter="最短秒數" data-tool="B3"><td>最短秒數</td><td class="parameter-value"><code>600</code></td><td>含下界；與最長秒數合成 600–2159 秒範圍。</td></tr><tr data-parameter="最長秒數" data-tool="B3"><td>最長秒數</td><td class="parameter-value"><code>2159</code></td><td>含上界。</td></tr><tr data-parameter="移除前 N 個廠商" data-tool="B3"><td>移除前 N 個廠商</td><td class="parameter-value"><code>0</code></td><td>依廠商名稱排序；廠商篩選實驗另設為 5。</td></tr><tr data-parameter="移除後 N 個廠商" data-tool="B3"><td>移除後 N 個廠商</td><td class="parameter-value"><code>0</code></td><td>依廠商名稱排序；廠商篩選實驗另設為 5。</td></tr></tbody><tbody><tr data-parameter="每段最少字詞" data-tool="B4"><th scope="rowgroup" rowspan="4">B4</th><td>每段最少字詞</td><td class="parameter-value"><code>12</code></td><td>段落字詞數下界。</td></tr><tr data-parameter="每段最多字詞" data-tool="B4"><td>每段最多字詞</td><td class="parameter-value"><code>80</code></td><td>段落字詞數上界。</td></tr><tr data-parameter="每段最多句數" data-tool="B4"><td>每段最多句數</td><td class="parameter-value"><code>3</code></td><td>單段最多合併句數。</td></tr><tr data-parameter="嚴格保留字詞範圍" data-tool="B4"><td>嚴格保留字詞範圍</td><td class="parameter-value"><code>True</code></td><td>GUI 預設使用嚴格分段；全年寬鬆版與年份嚴格版的規則見數據頁。</td></tr></tbody></table></div><details class="parameter-evidence"><summary>參數來源</summary><ul><li><code>#B1-4【資料清理與切分】(v0.4.1-0.4.4)/#B1(v0.4.1.0)LLM-clean【LLM補標點、清文本】_V0(exe)/streamlit_app.py</code></li><li><code>#B1-4【資料清理與切分】(v0.4.1-0.4.4)/#B2(v0.4.2.0)TXTcp-2【兩個資料集比較】_V0(exe)/app.py</code></li><li><code>#B1-4【資料清理與切分】(v0.4.1-0.4.4)/#B3(v0.4.3.0)TXT-filter【資料集篩選】_V0(exe)/streamlit_app.py</code></li><li><code>#B1-4【資料清理與切分】(v0.4.1-0.4.4)/#B4(v0.4.4.0)TXT-tok【切句子】_V0(exe)/streamlit_app.py</code></li><li><code>#B1-4【資料清理與切分】(v0.4.1-0.4.4)/#B3(v0.4.3.0)TXT-filter【資料集篩選】_V0(exe)/txt_filter_core.py</code></li><li><code>#B1-4【資料清理與切分】(v0.4.1-0.4.4)/#B4(v0.4.4.0)TXT-tok【切句子】_V0(exe)/tokenize_hf_dataset.py</code></li></ul></details>
+<h3 id="bertopic-parameters">C1–C3 · BERTopic 參數</h3>
+<p>C1 為單次訓練；C2 為分群門檻掃描；C3 產生多組參數的批次腳本。下表的 C2、C3 值為工具預設，各次研究模型以個別結果頁的設定為準。</p>
+<div class="table-scroll"><table class="parameter-table"><colgroup><col class="parameter-tool-col"><col class="parameter-name-col"><col class="parameter-value-col"><col class="parameter-purpose-col"></colgroup><thead><tr><th scope="col">工具</th><th scope="col">參數／設定</th><th scope="col">預設值／設定值</th><th scope="col">用途與適用範圍</th></tr></thead><tbody><tr data-parameter="可調整參數群組" data-tool="C1"><th scope="rowgroup" rowspan="1">C1</th><td>可調整參數群組</td><td class="parameter-value"><code>embedding / UMAP / HDBSCAN / CountVectorizer</code></td><td>單次訓練依介面及該次實驗設定；各實驗數值以結果頁設定為準。</td></tr></tbody><tbody><tr data-parameter="Embedding model" data-tool="C2"><th scope="rowgroup" rowspan="9">C2</th><td>Embedding model</td><td class="parameter-value"><code>sentence-transformers/all-MiniLM-L6-v2</code></td><td>句向量模型。</td></tr><tr data-parameter="min_cluster_size 候選值" data-tool="C2"><td>min_cluster_size 候選值</td><td class="parameter-value"><code>50, 75, 100, 125, 150, 200, 300</code></td><td>分別掃描各候選分群門檻。</td></tr><tr data-parameter="HDBSCAN metric" data-tool="C2"><td>HDBSCAN metric</td><td class="parameter-value"><code>euclidean</code></td><td>分群距離。</td></tr><tr data-parameter="cluster_selection_method" data-tool="C2"><td>cluster_selection_method</td><td class="parameter-value"><code>eom</code></td><td>HDBSCAN 主題選取方法。</td></tr><tr data-parameter="UMAP n_neighbors" data-tool="C2"><td>UMAP n_neighbors</td><td class="parameter-value"><code>15</code></td><td>局部鄰近點數。</td></tr><tr data-parameter="UMAP n_components" data-tool="C2"><td>UMAP n_components</td><td class="parameter-value"><code>5</code></td><td>降維後維度。</td></tr><tr data-parameter="UMAP min_dist" data-tool="C2"><td>UMAP min_dist</td><td class="parameter-value"><code>0.0</code></td><td>降維最小距離。</td></tr><tr data-parameter="UMAP metric" data-tool="C2"><td>UMAP metric</td><td class="parameter-value"><code>cosine</code></td><td>向量距離。</td></tr><tr data-parameter="random_state" data-tool="C2"><td>random_state</td><td class="parameter-value"><code>42</code></td><td>固定亂數種子。</td></tr></tbody><tbody><tr data-parameter="Embedding models" data-tool="C3"><th scope="rowgroup" rowspan="16">C3</th><td>Embedding models</td><td class="parameter-value"><code>sentence-transformers/all-MiniLM-L6-v2</code></td><td>可列出多個向量模型。</td></tr><tr data-parameter="HDBSCAN min_cluster_size 多組" data-tool="C3"><td>HDBSCAN min_cluster_size 多組</td><td class="parameter-value"><code>50, 75, 100, 150, 200, 300</code></td><td>批次掃描候選值。</td></tr><tr data-parameter="HDBSCAN metric 多組" data-tool="C3"><td>HDBSCAN metric 多組</td><td class="parameter-value"><code>euclidean</code></td><td>批次分群距離設定。</td></tr><tr data-parameter="cluster_selection_method 多組" data-tool="C3"><td>cluster_selection_method 多組</td><td class="parameter-value"><code>eom</code></td><td>批次 HDBSCAN 選取方法。</td></tr><tr data-parameter="CountVectorizer min_df 多組" data-tool="C3"><td>CountVectorizer min_df 多組</td><td class="parameter-value"><code>2</code></td><td>詞彙最少文件頻次。</td></tr><tr data-parameter="ngram_range 最大值多組" data-tool="C3"><td>ngram_range 最大值多組</td><td class="parameter-value"><code>2</code></td><td>批次掃描 n-gram 最大長度。</td></tr><tr data-parameter="UMAP n_neighbors 多組" data-tool="C3"><td>UMAP n_neighbors 多組</td><td class="parameter-value"><code>10, 15, 30</code></td><td>批次鄰近點數。</td></tr><tr data-parameter="UMAP n_components 多組" data-tool="C3"><td>UMAP n_components 多組</td><td class="parameter-value"><code>5</code></td><td>批次降維維度。</td></tr><tr data-parameter="UMAP min_dist 多組" data-tool="C3"><td>UMAP min_dist 多組</td><td class="parameter-value"><code>0.0</code></td><td>批次最小距離。</td></tr><tr data-parameter="UMAP metric 多組" data-tool="C3"><td>UMAP metric 多組</td><td class="parameter-value"><code>cosine</code></td><td>批次向量距離。</td></tr><tr data-parameter="random_state" data-tool="C3"><td>random_state</td><td class="parameter-value"><code>42</code></td><td>固定亂數種子。</td></tr><tr data-parameter="top_n_words" data-tool="C3"><td>top_n_words</td><td class="parameter-value"><code>10</code></td><td>主題前 N 個詞。</td></tr><tr data-parameter="KeyBERT" data-tool="C3"><td>KeyBERT</td><td class="parameter-value"><code>True</code></td><td>輸出 KeyBERT 主題表徵。</td></tr><tr data-parameter="MMR" data-tool="C3"><td>MMR</td><td class="parameter-value"><code>True</code></td><td>輸出 MMR 主題表徵。</td></tr><tr data-parameter="POS" data-tool="C3"><td>POS</td><td class="parameter-value"><code>False</code></td><td>POS 表徵預設不啟用。</td></tr><tr data-parameter="MMR diversity" data-tool="C3"><td>MMR diversity</td><td class="parameter-value"><code>0.3</code></td><td>表徵多樣性。</td></tr></tbody></table></div><details class="parameter-evidence"><summary>參數來源</summary><ul><li><code>#C1-3【BERTopic處理】(v0.5.1-0.5.3)/#C1(v0.5.1.0)BERTopic-deploy【BERTopic基本運行】_V0(exe)/README.md</code></li><li><code>#C1-3【BERTopic處理】(v0.5.1-0.5.3)/#C2(v0.5.2.0)BERTopic-min&amp;elbow【測min&amp;畫肘狀圖】_V0(exe)/streamlit_app.py</code></li><li><code>#C1-3【BERTopic處理】(v0.5.1-0.5.3)/#C3(v0.5.3.0)BERTopic-batch【批次腳本產出】_V0(exe)/streamlit_app.py</code></li></ul></details>
+<p class="parameter-download"><a href="{{ '/assets/data/tool-parameters.json' | relative_url }}" download>下載參數與 Prompt 設定 JSON</a></p>
+</section>
 
-LLM-clean 先處理 Whisper 逐字稿的標點、重複片段與明顯 ASR 雜訊；之後才由 <code>man-model.md</code> 詞表進行 deterministic 後處理，產出移除品牌／車款的 <code>del</code> 資料集，以及替換為 <code>Brand</code>／<code>Model</code> 的 <code>repl</code> 資料集。也就是說，LLM 不負責刪除或替換品牌與車款名稱。
-
-<div class="table-scroll"><table class="m01-strategy-table"><thead><tr><th>項目</th><th>預設設定</th><th>用途</th></tr></thead><tbody>
-<tr><td>Provider / model</td><td>OpenRouter / <code>openai/gpt-5.4-mini</code></td><td>清理英文 ASR 逐字稿。</td></tr>
-<tr><td>temperature</td><td><code>0.1</code></td><td>降低清理結果的隨機差異。</td></tr>
-<tr><td>每段最大字元</td><td><code>20,000</code></td><td>長逐字稿會先依段落、句點或空白切成 chunks。</td></tr>
-<tr><td>max_tokens</td><td><code>24,000</code></td><td>保留足夠輸出長度，避免長文本被截斷。</td></tr>
-<tr><td>timeout / retries / workers</td><td><code>600 秒 / 2 次 / 4</code></td><td>逾時重試，並以有限平行數處理多筆逐字稿。</td></tr>
-</tbody></table></div>
-
-<details>
-<summary>LLM-clean 使用的 prompt</summary>
-
-```text
-SYSTEM
-You clean Whisper ASR transcripts for research topic modeling.
+<section id="tools-panel-ai" class="tools-panel" role="tabpanel" aria-labelledby="tools-tab-ai" data-tools-panel="ai" tabindex="0">
+<h2 id="openrouter-api-llm">AI參數與 Prompt</h2>
+<p>研究中的 LLM 用於逐字稿清理，以及 BERTopic 主題命名與名稱穩定性檢查。API 認證由執行環境或工具輸入欄提供。</p>
+<nav class="parameter-index" aria-label="AI參數段落"><a href="#1-llm-clean">逐字稿清理</a><a href="#2-bertopicllm">主題命名</a><a href="#3-llm">歷史設定</a></nav>
+<h3 id="1-llm-clean">1. LLM-clean：逐字稿清理</h3>
+<p>LLM 補標點並清理明顯 ASR 重複與雜訊，保留原意、順序及品牌／車款名稱。後續再依 <code>man-model.md</code> 詞表產生刪除名稱的 <code>del</code> 與替換為 <code>Brand</code>／<code>Model</code> 的 <code>repl</code>。</p>
+<div class="table-scroll"><table class="parameter-table ai-parameter-table"><colgroup><col class="parameter-name-col"><col class="parameter-value-col"><col class="parameter-purpose-col"></colgroup><thead><tr><th scope="col">參數</th><th scope="col">設定值／預設值</th><th scope="col">用途與適用範圍</th></tr></thead><tbody><tr data-parameter="model"><th scope="row">model</th><td class="parameter-value"><code>openai/gpt-5.4-mini</code></td><td>逐字稿清理模型。</td></tr><tr data-parameter="temperature"><th scope="row">temperature</th><td class="parameter-value"><code>0.1</code></td><td>控制生成隨機性。</td></tr><tr data-parameter="max_chars"><th scope="row">max_chars</th><td class="parameter-value"><code>20000</code></td><td>長文本分塊上限，字元。</td></tr><tr data-parameter="max_tokens"><th scope="row">max_tokens</th><td class="parameter-value"><code>24000</code></td><td>單次輸出 token 上限。</td></tr><tr data-parameter="timeout"><th scope="row">timeout</th><td class="parameter-value"><code>600</code></td><td>單次呼叫逾時，秒。</td></tr><tr data-parameter="workers"><th scope="row">workers</th><td class="parameter-value"><code>4</code></td><td>同時處理的文本數。</td></tr><tr data-parameter="retries"><th scope="row">retries</th><td class="parameter-value"><code>2</code></td><td>API 重試次數，取自 A02 執行腳本預設。</td></tr></tbody></table></div><details class="parameter-prompt" data-prompt="clean"><summary>展開 LLM-clean 完整 Prompt</summary><h4>SYSTEM</h4><pre><code>You clean Whisper ASR transcripts for research topic modeling.
 Return only the cleaned transcript. Do not summarize, translate, classify, or add commentary.
 Preserve the original meaning and order.
 Repair missing or awkward punctuation so sentence boundaries are readable.
 Remove repeated sentences, repeated fragments, and meaningless filler loops caused by ASR hallucinations.
-Remove obvious transcription artifacts such as repeated "uh", "um", "[Music]", and duplicated captions when they add no meaning.
+Remove obvious transcription artifacts such as repeated &quot;uh&quot;, &quot;um&quot;, &quot;[Music]&quot;, and duplicated captions when they add no meaning.
 Preserve valid English even if grammar is imperfect, fragmented, or colloquial.
-Preserve vehicle brand and model names in this LLM step; a deterministic dictionary pass will delete or neutralize them after the LLM cleaning.
+Preserve vehicle brand and model names in this LLM step; a deterministic dictionary pass will delete or neutralize them after the LLM cleaning.</code></pre><h4>USER</h4><pre><code>Clean this transcript chunk and return only the cleaned transcript:
 
-USER
-Clean this transcript chunk and return only the cleaned transcript:
-
-{transcript_chunk}
-```
-</details>
-
-### 2. BERTopic：LLM 主題命名與穩定性檢驗
-
-LLM 僅更新 topic representation（讓主題名稱更可讀），不參與 embedding、UMAP 或 HDBSCAN 分群；因此不會改變群集指派或 noise ratio。網站中 M02、M03、T01、T02、T03 等結果頁會依實際執行狀態標示「已執行」、「未執行」或「未設定」。
-
-<div class="table-scroll"><table class="m01-strategy-table"><thead><tr><th>版本／用途</th><th>模型與輸入</th><th>驗證設定</th></tr></thead><tbody>
-<tr><td>早期 A06–A08 主題標籤試驗</td><td>OpenRouter / <code>openai/gpt-4o-mini</code>；BERTopic 的文件與關鍵詞。</td><td>單次生成短主題標籤，最多 5 個英文詞；若未提供 API key 則改保留本地表徵結果。</td></tr>
-<tr><td>M02 正式命名與後續 M03、T01–T03 驗證</td><td>OpenRouter / <code>openai/gpt-5.5</code>；每個主題輸入 Default c-TF-IDF 前 10 個關鍵詞與前 6 個代表句。</td><td><code>temperature=0.0</code>、<code>max_tokens=64</code>；每個代表句最多取前 420 字元。M02 分別做 30 次與 50 次命名；後續驗證多採 50 次，實際是否成功以個別結果頁為準。</td></tr>
-</tbody></table></div>
-
-<details>
-<summary>BERTopic LLM50 使用的 prompt</summary>
-
-```text
-SYSTEM
-You label BERTopic topics for an electric vehicle research corpus.
-Return one concise English topic label, 2 to 6 words.
-Prefer EV meaning when present. Do not explain.
-
-USER
-Topic ID: {topic_id}
+{text}</code></pre></details>
+<p class="parameter-caption">USER 中的 <code>{text}</code> 會替換成當次逐字稿 chunk；SYSTEM 與 USER 文字取自 A02 清理腳本。</p>
+<details class="parameter-evidence"><summary>參數來源</summary><ul><li><code>#B1-4【資料清理與切分】(v0.4.1-0.4.4)/#B1(v0.4.1.0)LLM-clean【LLM補標點、清文本】_V0(exe)/streamlit_app.py</code></li><li><code>Result/06.03_A02/R06.03_A02-pre-test.py</code></li></ul></details>
+<h3 id="2-bertopicllm">2. BERTopic：主題命名與穩定性檢查</h3>
+<p>LLM 更新主題名稱與文字表徵，分群仍由 embedding、UMAP 與 HDBSCAN 完成。下表為 LLM50 腳本設定；M02 另有 30 次版本，各次結果的執行狀態以該結果頁為準。</p>
+<div class="table-scroll"><table class="parameter-table ai-parameter-table"><colgroup><col class="parameter-name-col"><col class="parameter-value-col"><col class="parameter-purpose-col"></colgroup><thead><tr><th scope="col">參數</th><th scope="col">設定值／預設值</th><th scope="col">用途與適用範圍</th></tr></thead><tbody><tr data-parameter="provider / model"><th scope="row">provider / model</th><td class="parameter-value"><code>OpenRouter / openai/gpt-5.5</code></td><td>M02 正式命名與後續驗證所設定的模型。</td></tr><tr data-parameter="temperature / max_tokens"><th scope="row">temperature / max_tokens</th><td class="parameter-value"><code>0.0 / 64</code></td><td>產生簡短英文主題名稱。</td></tr><tr data-parameter="keywords / representative_docs"><th scope="row">keywords / representative_docs</th><td class="parameter-value"><code>10 / 6</code></td><td>使用 Default c-TF-IDF 前 10 詞與最多 6 個代表句。</td></tr><tr data-parameter="snippet_max_chars"><th scope="row">snippet_max_chars</th><td class="parameter-value"><code>420</code></td><td>每個代表句最多取前 420 字元。</td></tr><tr data-parameter="runs_per_topic"><th scope="row">runs_per_topic</th><td class="parameter-value"><code>50</code></td><td>此 LLM50 腳本每個主題重複命名 50 次；另有 LLM30 版本。</td></tr><tr data-parameter="穩定性門檻"><th scope="row">穩定性門檻</th><td class="parameter-value"><code>mode_ratio ≥ 0.70 或 avg_jaccard_to_mode ≥ 0.65</code></td><td>名稱一致性判斷；與分群品質指標分開解讀。</td></tr></tbody></table></div><details class="parameter-prompt" data-prompt="naming"><summary>展開 BERTopic 主題命名完整 Prompt</summary><h4>SYSTEM</h4><pre><code>You label BERTopic topics for an electric vehicle research corpus. Return one concise English topic label, 2 to 6 words. Prefer EV meaning when present. Do not explain.</code></pre><h4>USER</h4><pre><code>Topic ID: {topic_id}
 Keywords: {top_10_c_tf_idf_keywords}
 Representative snippets:
 - {representative_document_1}
-- ... up to 6 documents
+- {representative_document_2}
+- {representative_document_3}
+- {representative_document_4}
+- {representative_document_5}
+- {representative_document_6}
 
-Topic label:
-```
+Topic label:</code></pre></details>
+<p class="parameter-caption">USER 的主題編號、關鍵詞與代表句於每次呼叫填入；最多取 6 個代表句，每句最多 420 字元。</p>
+<details class="parameter-evidence"><summary>參數來源</summary><ul><li><code>#運行BERTopic整理/#7. M02主程式（實主程式-單參數）（未整理）/M02-1(orig-new-tp-30)-實為LLM50/run_M02_1_orig_new_tp_30.py</code></li><li><code>Result/T03_Validation/06.24_T03-2(orig-237-new-tp-X)/06.24_T03-2(orig-237-new-tp-X)_LLM_prompts.csv</code></li></ul></details>
+<details class="parameter-history"><summary>歷史與原型設定</summary>
+<h3 id="3-llm">3. 歷史與原型中的 LLM 使用</h3>
+<table>
+<thead>
+<tr>
+<th>位置</th>
+<th>LLM 用途</th>
+<th>是否屬於目前正式流程</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>#運行BERTopic整理/#5.1 試跑停用詞</code>、A06–A08 結果</td>
+<td>OpenRouter 主題標籤與停用詞設計前的試跑。</td>
+<td>歷史探索；保留作為方法演變紀錄。</td>
+</tr>
+<tr>
+<td><code>#B1-4/.../#BC-test</code></td>
+<td>多個 BERTopic 與 OpenRouter 主題命名原型，主要使用 <code>openai/gpt-4o-mini</code>。</td>
+<td>否；測試腳本。</td>
+</tr>
+<tr>
+<td><code>v0.0.1_HF-PUSH_【推上HF】/app.py</code></td>
+<td>提供將 LLM-normalized transcript 推送到 Hugging Face 的批次範本，也含 BERTopic 命名範本。</td>
+<td>否；部署／匯入工具範本。</td>
+</tr>
+<tr>
+<td><code>Result/06.03_A01</code> 與 <code>Result/06.03_A02</code></td>
+<td>早期與正式的 LLM 前處理執行紀錄。</td>
+<td>A02 是目前資料清理脈絡的正式來源；A01 為早期版本。</td>
+</tr>
+</tbody>
+</table>
 </details>
-
-LLM50 的穩定性規則為：同一主題多次命名後，若眾數名稱比例 <code>mode_ratio >= 0.70</code>，或各名稱與眾數之平均 token Jaccard similarity <code>>= 0.65</code>，即標示為穩定。這是名稱一致性檢查，不是 BERTopic 分群品質分數。
-
-### 3. 歷史與原型中的 LLM 使用
-
-| 位置 | LLM 用途 | 是否屬於目前正式流程 |
-| --- | --- | --- |
-| <code>#運行BERTopic整理/#5.1 試跑停用詞</code>、A06–A08 結果 | OpenRouter 主題標籤與停用詞設計前的試跑。 | 歷史探索；保留作為方法演變紀錄。 |
-| <code>#B1-4/.../#BC-test</code> | 多個 BERTopic 與 OpenRouter 主題命名原型，主要使用 <code>openai/gpt-4o-mini</code>。 | 否；測試腳本。 |
-| <code>v0.0.1_HF-PUSH_【推上HF】/app.py</code> | 提供將 LLM-normalized transcript 推送到 Hugging Face 的批次範本，也含 BERTopic 命名範本。 | 否；部署／匯入工具範本。 |
-| <code>Result/06.03_A01</code> 與 <code>Result/06.03_A02</code> | 早期與正式的 LLM 前處理執行紀錄。 | A02 是目前資料清理脈絡的正式來源；A01 為早期版本。 |
-
-<aside class="table-note"><strong>安全提醒：</strong>檢查歷史程式時發現部分舊腳本曾把 OpenRouter key 寫入原始碼。請立即在 OpenRouter 後台撤銷並重新產生該 key，之後僅透過環境變數或密鑰管理工具提供，不要再次提交到 Git。</aside>
+<p class="parameter-download"><a href="{{ '/assets/data/tool-parameters.json' | relative_url }}" download>下載參數與 Prompt 設定 JSON</a></p>
+</section>

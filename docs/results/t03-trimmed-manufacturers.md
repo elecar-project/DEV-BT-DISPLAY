@@ -13,7 +13,7 @@ description: 刪除頭尾各五家廠商後的 BERTopic 驗證結果。
 
 <table class="settings-table"><thead><tr><th>項目</th><th>設定</th></tr></thead><tbody>
 <tr><td>資料集</td><td><code>#運行BERTopic整理/#2.1 清理後輸入資料集（dataset）/02.2-驗證集3 刪除頭尾各五家廠商_(237)/R06.03_A02-pre_LLM(orig)-(237)_tok(para12-80)_dataset</code></td></tr>
-<tr><td>可用句子</td><td>6,546</td></tr>
+<tr><td>可用句子</td><td>6,547</td></tr>
 <tr><td>Embedding</td><td><code>all-MiniLM-L6-v2</code></td></tr>
 <tr><td>UMAP</td><td>neighbors 10 / components 15 / min dist 0.0 / cosine / random state 42</td></tr>
 <tr><td>HDBSCAN</td><td>cluster 50 / samples 5 / eom / eps 0.2 / euclidean</td></tr>

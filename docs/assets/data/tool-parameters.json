@@ -1,0 +1,1379 @@
+{
+  "schema_version": 1,
+  "tool_parameters": {
+    "asr": [
+      {
+        "tool": "A3",
+        "parameter": "模型",
+        "value": "medium.en",
+        "purpose": "程式預設 medium.en；可由 WHISPER_MODEL 覆寫。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A3",
+            "line": 9,
+            "env": "WHISPER_MODEL"
+          }
+        ]
+      },
+      {
+        "tool": "A3",
+        "parameter": "batch_size",
+        "value": 8,
+        "purpose": "批次推論數量；作者 05/20 紀錄另使用 16。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A3",
+            "line": 11,
+            "env": "ASR_BATCH_SIZE"
+          }
+        ]
+      },
+      {
+        "tool": "A3",
+        "parameter": "略過既有輸出",
+        "value": false,
+        "purpose": "預設 0，不略過已存在的 TXT；設為 1 才略過非空檔。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A3",
+            "line": 10,
+            "env": "ASR_SKIP_EXISTING"
+          }
+        ]
+      },
+      {
+        "tool": "A3",
+        "parameter": "device / compute_type",
+        "value": "cuda / float16 → cpu / int8",
+        "purpose": "先載入 GPU；載入失敗時改用 CPU。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A3",
+            "line": 15
+          }
+        ]
+      },
+      {
+        "tool": "A3",
+        "parameter": "language",
+        "value": "en",
+        "purpose": "指定英文辨識。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A3",
+            "line": 58
+          }
+        ]
+      },
+      {
+        "tool": "A3",
+        "parameter": "task",
+        "value": "transcribe",
+        "purpose": "執行語音轉文字。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A3",
+            "line": 59
+          }
+        ]
+      },
+      {
+        "tool": "A3",
+        "parameter": "beam_size",
+        "value": 5,
+        "purpose": "解碼搜尋寬度。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A3",
+            "line": 61
+          }
+        ]
+      },
+      {
+        "tool": "A3",
+        "parameter": "best_of",
+        "value": 5,
+        "purpose": "候選解碼數。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A3",
+            "line": 62
+          }
+        ]
+      },
+      {
+        "tool": "A3",
+        "parameter": "temperature",
+        "value": [
+          0.0,
+          0.2,
+          0.4
+        ],
+        "purpose": "由低至高的候選溫度序列。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A3",
+            "line": 63
+          }
+        ]
+      },
+      {
+        "tool": "A3",
+        "parameter": "condition_on_previous_text",
+        "value": false,
+        "purpose": "停用前段文字條件，降低錯誤沿用與重複。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A3",
+            "line": 64
+          }
+        ]
+      },
+      {
+        "tool": "A3",
+        "parameter": "vad_filter",
+        "value": true,
+        "purpose": "啟用語音活動偵測。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A3",
+            "line": 65
+          }
+        ]
+      },
+      {
+        "tool": "A3",
+        "parameter": "compression_ratio_threshold",
+        "value": 2.2,
+        "purpose": "高壓縮比文字的判斷門檻。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A3",
+            "line": 73
+          }
+        ]
+      },
+      {
+        "tool": "A3",
+        "parameter": "log_prob_threshold",
+        "value": -1.0,
+        "purpose": "平均 log probability 判斷門檻。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A3",
+            "line": 74
+          }
+        ]
+      },
+      {
+        "tool": "A3",
+        "parameter": "no_speech_threshold",
+        "value": 0.6,
+        "purpose": "無語音機率判斷門檻。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A3",
+            "line": 75
+          }
+        ]
+      },
+      {
+        "tool": "A3",
+        "parameter": "vad.threshold",
+        "value": 0.35,
+        "purpose": "VAD 語音判定門檻。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A3",
+            "line": 66
+          }
+        ]
+      },
+      {
+        "tool": "A3",
+        "parameter": "vad.min_speech_duration_ms",
+        "value": 250,
+        "purpose": "最短語音長度，毫秒。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A3",
+            "line": 66
+          }
+        ]
+      },
+      {
+        "tool": "A3",
+        "parameter": "vad.max_speech_duration_s",
+        "value": 30,
+        "purpose": "最長語音片段，秒。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A3",
+            "line": 66
+          }
+        ]
+      },
+      {
+        "tool": "A3",
+        "parameter": "vad.min_silence_duration_ms",
+        "value": 500,
+        "purpose": "切段所需靜音長度，毫秒。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A3",
+            "line": 66
+          }
+        ]
+      },
+      {
+        "tool": "A3",
+        "parameter": "vad.speech_pad_ms",
+        "value": 250,
+        "purpose": "語音前後保留長度，毫秒。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A3",
+            "line": 66
+          }
+        ]
+      }
+    ],
+    "audio": [
+      {
+        "tool": "A1",
+        "parameter": "音訊處理模式",
+        "value": "auto",
+        "purpose": "auto 依輸入選擇複製音軌或 AAC 轉碼。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A1",
+            "line": 72,
+            "label": "音訊處理模式"
+          }
+        ]
+      },
+      {
+        "tool": "A1",
+        "parameter": "AAC bitrate",
+        "value": "128k",
+        "purpose": "僅在轉 AAC 時使用。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A1",
+            "line": 82,
+            "label": "AAC bitrate"
+          }
+        ]
+      },
+      {
+        "tool": "A1",
+        "parameter": "轉 AAC 時的聲道策略",
+        "value": "preserve",
+        "purpose": "preserve 保留原始聲道。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A1",
+            "line": 83,
+            "label": "轉 AAC 時的聲道策略"
+          }
+        ]
+      },
+      {
+        "tool": "A1",
+        "parameter": "包含子資料夾",
+        "value": true,
+        "purpose": "掃描廠商子資料夾。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A1",
+            "line": 68,
+            "label": "包含子資料夾"
+          }
+        ]
+      },
+      {
+        "tool": "A1",
+        "parameter": "覆蓋既有輸出",
+        "value": false,
+        "purpose": "預設保留已存在的輸出。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A1",
+            "line": 70,
+            "label": "覆蓋既有輸出"
+          }
+        ]
+      },
+      {
+        "tool": "A2",
+        "parameter": "anti_phase_corr_threshold",
+        "value": -0.85,
+        "purpose": "左右聲道相關係數門檻。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A2-core",
+            "line": 32
+          }
+        ]
+      },
+      {
+        "tool": "A2",
+        "parameter": "side_gain_threshold_db",
+        "value": 12.0,
+        "purpose": "side 相較 mid 的增益門檻，dB。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A2-core",
+            "line": 33
+          }
+        ]
+      },
+      {
+        "tool": "A2",
+        "parameter": "possible_side_gain_db",
+        "value": 8.0,
+        "purpose": "列為人工複查的 side 增益，dB。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A2-core",
+            "line": 34
+          }
+        ]
+      },
+      {
+        "tool": "A2",
+        "parameter": "usable_signal_dbfs",
+        "value": -55.0,
+        "purpose": "可用音量下限，dBFS。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A2-core",
+            "line": 35
+          }
+        ]
+      },
+      {
+        "tool": "A2",
+        "parameter": "one_side_diff_db",
+        "value": 10.0,
+        "purpose": "左右音量差門檻，dB。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A2-core",
+            "line": 36
+          }
+        ]
+      },
+      {
+        "tool": "A2",
+        "parameter": "quiet_channel_dbfs",
+        "value": -45.0,
+        "purpose": "安靜聲道門檻，dBFS。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A2-core",
+            "line": 37
+          }
+        ]
+      },
+      {
+        "tool": "A2",
+        "parameter": "修復輸出格式",
+        "value": "m4a",
+        "purpose": "修復音檔的輸出格式。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A2",
+            "line": 149,
+            "label": "修復輸出格式"
+          }
+        ]
+      },
+      {
+        "tool": "A2",
+        "parameter": "M4A bitrate",
+        "value": 96000,
+        "purpose": "預設 96,000 bit/s。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A2",
+            "line": 150,
+            "label": "M4A bitrate"
+          }
+        ]
+      },
+      {
+        "tool": "A4",
+        "parameter": "TRANSCRIBE 檔案處理方式",
+        "value": "move",
+        "purpose": "預設移動檔案，可切換為 copy。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A4",
+            "line": 58,
+            "label": "TRANSCRIBE 檔案處理方式"
+          }
+        ]
+      },
+      {
+        "tool": "A4",
+        "parameter": "檔案大小單位",
+        "value": "bytes",
+        "purpose": "統計輸出的大小單位。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A4",
+            "line": 68,
+            "label": "檔案大小單位"
+          }
+        ]
+      },
+      {
+        "tool": "A5",
+        "parameter": "review_fraction",
+        "value": 0.1,
+        "purpose": "預設複查比例 10%；無效資料優先列入，複查數量至少涵蓋所有無效列。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A5-core",
+            "line": 33
+          }
+        ]
+      },
+      {
+        "tool": "A5",
+        "parameter": "LOW_PERCENTILE_CUTOFF",
+        "value": 0.1,
+        "purpose": "文字量每秒與轉換倍率偏低的百分位門檻。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A5-core",
+            "line": 34
+          }
+        ]
+      },
+      {
+        "tool": "A5",
+        "parameter": "風險分數權重",
+        "value": "文字量每秒 0.70 / 轉換倍率 0.30",
+        "purpose": "兩項反向百分位加權，分數較高者優先複查。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A5-core",
+            "line": 317
+          }
+        ]
+      },
+      {
+        "tool": "A5-1",
+        "parameter": "Fuzzy-match original filenames",
+        "value": true,
+        "purpose": "允許新舊 ASR 檔名的模糊配對，仍需人工檢查內容。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A5-1",
+            "line": 299,
+            "label": "Fuzzy-match original filenames"
+          }
+        ]
+      },
+      {
+        "tool": "A6",
+        "parameter": "覆蓋同名 CSV",
+        "value": true,
+        "purpose": "控制比對報告的同名輸出。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A6",
+            "line": 84,
+            "label": "覆蓋同名 CSV"
+          }
+        ]
+      },
+      {
+        "tool": "A6",
+        "parameter": "MD 只顯示常用欄位",
+        "value": true,
+        "purpose": "精簡 Markdown 報告欄位。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A6",
+            "line": 87,
+            "label": "MD 只顯示常用欄位"
+          }
+        ]
+      },
+      {
+        "tool": "A7",
+        "parameter": "清單沒有副檔名時自動補上",
+        "value": true,
+        "purpose": "依清單處理 TXT。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A7",
+            "line": 60,
+            "label": "清單沒有副檔名時自動補上"
+          }
+        ]
+      },
+      {
+        "tool": "A7",
+        "parameter": "包含子資料夾",
+        "value": false,
+        "purpose": "預設僅處理指定資料夾。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A7",
+            "line": 61,
+            "label": "包含子資料夾"
+          }
+        ]
+      },
+      {
+        "tool": "A7",
+        "parameter": "執行方式",
+        "value": "移到備份資料夾",
+        "purpose": "預設移至備份資料夾。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "A7",
+            "line": 62,
+            "label": "執行方式"
+          }
+        ]
+      }
+    ],
+    "data": [
+      {
+        "tool": "B1",
+        "parameter": "LLM 呼叫與 Prompt",
+        "value": "見第四分頁「AI參數」",
+        "purpose": "清理後再依 man-model.md 產出 del / repl。",
+        "kind": "參數位置",
+        "evidence": [
+          {
+            "source": "B1",
+            "line": 60
+          }
+        ]
+      },
+      {
+        "tool": "B2",
+        "parameter": "配對方式",
+        "value": "依 title/檔名欄位",
+        "purpose": "依 title 或檔名欄位建立左右配對。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "B2",
+            "line": 235,
+            "label": "配對方式"
+          }
+        ]
+      },
+      {
+        "tool": "B2",
+        "parameter": "忽略大小寫",
+        "value": true,
+        "purpose": "比較時正規化大小寫。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "B2",
+            "line": 241,
+            "label": "忽略大小寫"
+          }
+        ]
+      },
+      {
+        "tool": "B2",
+        "parameter": "忽略標點符號",
+        "value": true,
+        "purpose": "比較時略過標點差異。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "B2",
+            "line": 242,
+            "label": "忽略標點符號"
+          }
+        ]
+      },
+      {
+        "tool": "B3",
+        "parameter": "啟用秒數篩選",
+        "value": true,
+        "purpose": "僅保留可解析且位於指定秒數範圍內的資料。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "B3",
+            "line": 32,
+            "label": "啟用秒數篩選"
+          }
+        ]
+      },
+      {
+        "tool": "B3",
+        "parameter": "最短秒數",
+        "value": 600,
+        "purpose": "含下界；與最長秒數合成 600–2159 秒範圍。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "B3",
+            "line": 34,
+            "label": "最短秒數"
+          }
+        ]
+      },
+      {
+        "tool": "B3",
+        "parameter": "最長秒數",
+        "value": 2159,
+        "purpose": "含上界。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "B3",
+            "line": 35,
+            "label": "最長秒數"
+          }
+        ]
+      },
+      {
+        "tool": "B3",
+        "parameter": "移除前 N 個廠商",
+        "value": 0,
+        "purpose": "依廠商名稱排序；廠商篩選實驗另設為 5。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "B3",
+            "line": 38,
+            "label": "移除前 N 個廠商"
+          }
+        ]
+      },
+      {
+        "tool": "B3",
+        "parameter": "移除後 N 個廠商",
+        "value": 0,
+        "purpose": "依廠商名稱排序；廠商篩選實驗另設為 5。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "B3",
+            "line": 39,
+            "label": "移除後 N 個廠商"
+          }
+        ]
+      },
+      {
+        "tool": "B4",
+        "parameter": "每段最少字詞",
+        "value": 12,
+        "purpose": "段落字詞數下界。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "B4",
+            "line": 55,
+            "label": "每段最少字詞"
+          }
+        ]
+      },
+      {
+        "tool": "B4",
+        "parameter": "每段最多字詞",
+        "value": 80,
+        "purpose": "段落字詞數上界。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "B4",
+            "line": 56,
+            "label": "每段最多字詞"
+          }
+        ]
+      },
+      {
+        "tool": "B4",
+        "parameter": "每段最多句數",
+        "value": 3,
+        "purpose": "單段最多合併句數。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "B4",
+            "line": 57,
+            "label": "每段最多句數"
+          }
+        ]
+      },
+      {
+        "tool": "B4",
+        "parameter": "嚴格保留字詞範圍",
+        "value": true,
+        "purpose": "GUI 預設使用嚴格分段；全年寬鬆版與年份嚴格版的規則見數據頁。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "B4",
+            "line": 58,
+            "label": "嚴格保留字詞範圍"
+          }
+        ]
+      }
+    ],
+    "bertopic": [
+      {
+        "tool": "C1",
+        "parameter": "可調整參數群組",
+        "value": "embedding / UMAP / HDBSCAN / CountVectorizer",
+        "purpose": "單次訓練依介面及該次實驗設定；各實驗數值以結果頁設定為準。",
+        "kind": "工具可設定項目",
+        "evidence": [
+          {
+            "source": "C1-readme",
+            "line": 8
+          }
+        ]
+      },
+      {
+        "tool": "C2",
+        "parameter": "Embedding model",
+        "value": "sentence-transformers/all-MiniLM-L6-v2",
+        "purpose": "句向量模型。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "C2",
+            "line": 181,
+            "label": "Embedding model"
+          }
+        ]
+      },
+      {
+        "tool": "C2",
+        "parameter": "min_cluster_size 候選值",
+        "value": "50, 75, 100, 125, 150, 200, 300",
+        "purpose": "分別掃描各候選分群門檻。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "C2",
+            "line": 192,
+            "label": "min_cluster_size 候選值"
+          }
+        ]
+      },
+      {
+        "tool": "C2",
+        "parameter": "HDBSCAN metric",
+        "value": "euclidean",
+        "purpose": "分群距離。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "C2",
+            "line": 193,
+            "label": "HDBSCAN metric"
+          }
+        ]
+      },
+      {
+        "tool": "C2",
+        "parameter": "cluster_selection_method",
+        "value": "eom",
+        "purpose": "HDBSCAN 主題選取方法。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "C2",
+            "line": 194,
+            "label": "cluster_selection_method"
+          }
+        ]
+      },
+      {
+        "tool": "C2",
+        "parameter": "UMAP n_neighbors",
+        "value": 15,
+        "purpose": "局部鄰近點數。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "C2",
+            "line": 196,
+            "label": "UMAP n_neighbors"
+          }
+        ]
+      },
+      {
+        "tool": "C2",
+        "parameter": "UMAP n_components",
+        "value": 5,
+        "purpose": "降維後維度。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "C2",
+            "line": 197,
+            "label": "UMAP n_components"
+          }
+        ]
+      },
+      {
+        "tool": "C2",
+        "parameter": "UMAP min_dist",
+        "value": 0.0,
+        "purpose": "降維最小距離。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "C2",
+            "line": 198,
+            "label": "UMAP min_dist"
+          }
+        ]
+      },
+      {
+        "tool": "C2",
+        "parameter": "UMAP metric",
+        "value": "cosine",
+        "purpose": "向量距離。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "C2",
+            "line": 199,
+            "label": "UMAP metric"
+          }
+        ]
+      },
+      {
+        "tool": "C2",
+        "parameter": "random_state",
+        "value": 42,
+        "purpose": "固定亂數種子。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "C2",
+            "line": 200,
+            "label": "random_state"
+          }
+        ]
+      },
+      {
+        "tool": "C3",
+        "parameter": "Embedding models",
+        "value": "sentence-transformers/all-MiniLM-L6-v2",
+        "purpose": "可列出多個向量模型。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "C3",
+            "line": 59,
+            "label": "Embedding models"
+          }
+        ]
+      },
+      {
+        "tool": "C3",
+        "parameter": "HDBSCAN min_cluster_size 多組",
+        "value": "50, 75, 100, 150, 200, 300",
+        "purpose": "批次掃描候選值。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "C3",
+            "line": 60,
+            "label": "HDBSCAN min_cluster_size 多組"
+          }
+        ]
+      },
+      {
+        "tool": "C3",
+        "parameter": "HDBSCAN metric 多組",
+        "value": "euclidean",
+        "purpose": "批次分群距離設定。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "C3",
+            "line": 61,
+            "label": "HDBSCAN metric 多組"
+          }
+        ]
+      },
+      {
+        "tool": "C3",
+        "parameter": "cluster_selection_method 多組",
+        "value": "eom",
+        "purpose": "批次 HDBSCAN 選取方法。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "C3",
+            "line": 62,
+            "label": "cluster_selection_method 多組"
+          }
+        ]
+      },
+      {
+        "tool": "C3",
+        "parameter": "CountVectorizer min_df 多組",
+        "value": "2",
+        "purpose": "詞彙最少文件頻次。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "C3",
+            "line": 63,
+            "label": "CountVectorizer min_df 多組"
+          }
+        ]
+      },
+      {
+        "tool": "C3",
+        "parameter": "ngram_range 最大值多組",
+        "value": "2",
+        "purpose": "批次掃描 n-gram 最大長度。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "C3",
+            "line": 64,
+            "label": "ngram_range 最大值多組"
+          }
+        ]
+      },
+      {
+        "tool": "C3",
+        "parameter": "UMAP n_neighbors 多組",
+        "value": "10, 15, 30",
+        "purpose": "批次鄰近點數。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "C3",
+            "line": 66,
+            "label": "UMAP n_neighbors 多組"
+          }
+        ]
+      },
+      {
+        "tool": "C3",
+        "parameter": "UMAP n_components 多組",
+        "value": "5",
+        "purpose": "批次降維維度。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "C3",
+            "line": 67,
+            "label": "UMAP n_components 多組"
+          }
+        ]
+      },
+      {
+        "tool": "C3",
+        "parameter": "UMAP min_dist 多組",
+        "value": "0.0",
+        "purpose": "批次最小距離。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "C3",
+            "line": 68,
+            "label": "UMAP min_dist 多組"
+          }
+        ]
+      },
+      {
+        "tool": "C3",
+        "parameter": "UMAP metric 多組",
+        "value": "cosine",
+        "purpose": "批次向量距離。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "C3",
+            "line": 69,
+            "label": "UMAP metric 多組"
+          }
+        ]
+      },
+      {
+        "tool": "C3",
+        "parameter": "random_state",
+        "value": 42,
+        "purpose": "固定亂數種子。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "C3",
+            "line": 70,
+            "label": "random_state"
+          }
+        ]
+      },
+      {
+        "tool": "C3",
+        "parameter": "top_n_words",
+        "value": 10,
+        "purpose": "主題前 N 個詞。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "C3",
+            "line": 71,
+            "label": "top_n_words"
+          }
+        ]
+      },
+      {
+        "tool": "C3",
+        "parameter": "KeyBERT",
+        "value": true,
+        "purpose": "輸出 KeyBERT 主題表徵。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "C3",
+            "line": 75,
+            "label": "KeyBERT"
+          }
+        ]
+      },
+      {
+        "tool": "C3",
+        "parameter": "MMR",
+        "value": true,
+        "purpose": "輸出 MMR 主題表徵。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "C3",
+            "line": 76,
+            "label": "MMR"
+          }
+        ]
+      },
+      {
+        "tool": "C3",
+        "parameter": "POS",
+        "value": false,
+        "purpose": "POS 表徵預設不啟用。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "C3",
+            "line": 77,
+            "label": "POS"
+          }
+        ]
+      },
+      {
+        "tool": "C3",
+        "parameter": "MMR diversity",
+        "value": 0.3,
+        "purpose": "表徵多樣性。",
+        "kind": "程式預設",
+        "evidence": [
+          {
+            "source": "C3",
+            "line": 80,
+            "label": "MMR diversity"
+          }
+        ]
+      }
+    ]
+  },
+  "ai_parameters": {
+    "clean": [
+      {
+        "parameter": "model",
+        "value": "openai/gpt-5.4-mini",
+        "purpose": "逐字稿清理模型。",
+        "evidence": [
+          {
+            "source": "B1",
+            "line": 63
+          }
+        ]
+      },
+      {
+        "parameter": "temperature",
+        "value": 0.1,
+        "purpose": "控制生成隨機性。",
+        "evidence": [
+          {
+            "source": "B1",
+            "line": 64
+          }
+        ]
+      },
+      {
+        "parameter": "max_chars",
+        "value": 20000,
+        "purpose": "長文本分塊上限，字元。",
+        "evidence": [
+          {
+            "source": "B1",
+            "line": 69
+          }
+        ]
+      },
+      {
+        "parameter": "max_tokens",
+        "value": 24000,
+        "purpose": "單次輸出 token 上限。",
+        "evidence": [
+          {
+            "source": "B1",
+            "line": 70
+          }
+        ]
+      },
+      {
+        "parameter": "timeout",
+        "value": 600,
+        "purpose": "單次呼叫逾時，秒。",
+        "evidence": [
+          {
+            "source": "B1",
+            "line": 71
+          }
+        ]
+      },
+      {
+        "parameter": "workers",
+        "value": 4,
+        "purpose": "同時處理的文本數。",
+        "evidence": [
+          {
+            "source": "B1",
+            "line": 65
+          }
+        ]
+      },
+      {
+        "parameter": "retries",
+        "value": 2,
+        "purpose": "API 重試次數，取自 A02 執行腳本預設。",
+        "evidence": [
+          {
+            "source": "clean-script",
+            "line": 967
+          }
+        ]
+      }
+    ],
+    "naming": [
+      {
+        "parameter": "provider / model",
+        "value": "OpenRouter / openai/gpt-5.5",
+        "purpose": "M02 正式命名與後續驗證所設定的模型。"
+      },
+      {
+        "parameter": "temperature / max_tokens",
+        "value": "0.0 / 64",
+        "purpose": "產生簡短英文主題名稱。"
+      },
+      {
+        "parameter": "keywords / representative_docs",
+        "value": "10 / 6",
+        "purpose": "使用 Default c-TF-IDF 前 10 詞與最多 6 個代表句。"
+      },
+      {
+        "parameter": "snippet_max_chars",
+        "value": 420,
+        "purpose": "每個代表句最多取前 420 字元。"
+      },
+      {
+        "parameter": "runs_per_topic",
+        "value": 50,
+        "purpose": "此 LLM50 腳本每個主題重複命名 50 次；另有 LLM30 版本。"
+      },
+      {
+        "parameter": "穩定性門檻",
+        "value": "mode_ratio ≥ 0.70 或 avg_jaccard_to_mode ≥ 0.65",
+        "purpose": "名稱一致性判斷；與分群品質指標分開解讀。"
+      }
+    ]
+  },
+  "prompts": {
+    "clean": {
+      "system": "You clean Whisper ASR transcripts for research topic modeling.\nReturn only the cleaned transcript. Do not summarize, translate, classify, or add commentary.\nPreserve the original meaning and order.\nRepair missing or awkward punctuation so sentence boundaries are readable.\nRemove repeated sentences, repeated fragments, and meaningless filler loops caused by ASR hallucinations.\nRemove obvious transcription artifacts such as repeated \"uh\", \"um\", \"[Music]\", and duplicated captions when they add no meaning.\nPreserve valid English even if grammar is imperfect, fragmented, or colloquial.\nPreserve vehicle brand and model names in this LLM step; a deterministic dictionary pass will delete or neutralize them after the LLM cleaning.",
+      "user": "Clean this transcript chunk and return only the cleaned transcript:\n\n{text}",
+      "source": "clean-script",
+      "lines": [
+        55,
+        66
+      ]
+    },
+    "naming": {
+      "system": "You label BERTopic topics for an electric vehicle research corpus. Return one concise English topic label, 2 to 6 words. Prefer EV meaning when present. Do not explain.",
+      "user": "Topic ID: {topic_id}\nKeywords: {top_10_c_tf_idf_keywords}\nRepresentative snippets:\n- {representative_document_1}\n- {representative_document_2}\n- {representative_document_3}\n- {representative_document_4}\n- {representative_document_5}\n- {representative_document_6}\n\nTopic label:",
+      "source": "naming-script",
+      "line": 532
+    }
+  },
+  "author_records": [
+    {
+      "id": "c49943b9-4ff9-83eb-8399-01e4a0af02bc",
+      "date": "2026-05-20",
+      "title": "0.3.5_ASR缺轉3-PC",
+      "excerpt": "重新全跑新的 py（medium.en）；ASR_BATCH_SIZE 16",
+      "snapshot_sha256": "6e081a1183f95274c49d8159b6113ebfc3441949df1539c89302e1e37fb110bd"
+    },
+    {
+      "id": "18d943b9-4ff9-8287-be8c-8106f7417d3d",
+      "date": "2026-05-23",
+      "title": "ASR缺轉4-PC",
+      "excerpt": "實際跑 large-v3",
+      "snapshot_sha256": "d87ec87131b5d682faeed873cf7d82729031745ec531bfcda996ca89f96e0a49"
+    }
+  ],
+  "sources": {
+    "A1": {
+      "path": "#A1-7【音檔ASR】(v0.3.3.2-0.3.5.1)/v0.3.4.0(#A1)_Audio-V2A_【批次V2A】_V0(exe)/app.py",
+      "sha256": "a1cfe611d1be93c1f5645518e120ca124ca2ff6aa82a373ac1e3ec64b7b3e18c"
+    },
+    "A2": {
+      "path": "#A1-7【音檔ASR】(v0.3.3.2-0.3.5.1)/v0.3.4.1(#A2)_Audio-tran_【批次RMS】_V2(exe)/app.py",
+      "sha256": "cabfcef6a9d61e52bc673a7411a680f1c6ff3b89221d14da0580fba58321cabc"
+    },
+    "A3": {
+      "path": "#A1-7【音檔ASR】(v0.3.3.2-0.3.5.1)/v0.3.5.0(#A3)_Audio-ASR_【ASR缺轉-ALL】_V0(py)/transcribe_missing_voice.py",
+      "sha256": "6e2200bcfcee0cfa479d44d6f4060c74647a26a6daacb0a0af9953e41a71cc3c"
+    },
+    "A4": {
+      "path": "#A1-7【音檔ASR】(v0.3.3.2-0.3.5.1)/v0.3.4.3(#A4)_ASR-result_【分txt檔、轉表格】_V1(exe)/app.py",
+      "sha256": "6bfdf60c178bd5218fcb70dde35f076aed1a281f704473bfd3019a2a1c3ce145"
+    },
+    "A5": {
+      "path": "#A1-7【音檔ASR】(v0.3.3.2-0.3.5.1)/v0.3.4.4(#A5)_ASR-analysis_【以比例抓髒文本】_V1(exe)/app.py",
+      "sha256": "9ababf438ab9ce59079bbef982d25d1c8a776345ea770337c832e18db086e647"
+    },
+    "A5-1": {
+      "path": "#A1-7【音檔ASR】(v0.3.3.2-0.3.5.1)/v0.3.5.1(#A5-1)_TXTcp_【比對新舊ASR】_V0(exe)/streamlit_app.py",
+      "sha256": "ca8c60d934b6ea22ad928660309b6f820e87fe706c6d8e501616140a23cd310a"
+    },
+    "A6": {
+      "path": "#A1-7【音檔ASR】(v0.3.3.2-0.3.5.1)/v0.3.4.5(#A6)_DB-Compare_【DB比對】_V0(exe)/app.py",
+      "sha256": "9f16bb8cea36fa1861121d317ec62b820d39ec2052bd0b45c774299fb4f9d609"
+    },
+    "A7": {
+      "path": "#A1-7【音檔ASR】(v0.3.3.2-0.3.5.1)/v0.3.6.0(#A7)_TXT-delete_【刪TXT檔】_V0(exe)/streamlit_app.py",
+      "sha256": "a6d43cf0150dc2dc35bbaca2718d91c203f3c284a36b32112b7002f800c289ab"
+    },
+    "B1": {
+      "path": "#B1-4【資料清理與切分】(v0.4.1-0.4.4)/#B1(v0.4.1.0)LLM-clean【LLM補標點、清文本】_V0(exe)/streamlit_app.py",
+      "sha256": "e62d41e91cfb78239545b9bfdf6efa862988a8a5c5dd76e18a31009477e3efeb"
+    },
+    "B2": {
+      "path": "#B1-4【資料清理與切分】(v0.4.1-0.4.4)/#B2(v0.4.2.0)TXTcp-2【兩個資料集比較】_V0(exe)/app.py",
+      "sha256": "f4d0ae54fd860382a8293da9b0f24f97ef53a3a855874e0cb850a4865eb78c2d"
+    },
+    "B3": {
+      "path": "#B1-4【資料清理與切分】(v0.4.1-0.4.4)/#B3(v0.4.3.0)TXT-filter【資料集篩選】_V0(exe)/streamlit_app.py",
+      "sha256": "0d1beb4a421a902b6cd9844054d09df48ef3c1ca77e2ca7f5561e88c8e6bcab4"
+    },
+    "B4": {
+      "path": "#B1-4【資料清理與切分】(v0.4.1-0.4.4)/#B4(v0.4.4.0)TXT-tok【切句子】_V0(exe)/streamlit_app.py",
+      "sha256": "74bcb4244293432775b5765bab2055322deb88eee6ab478f296da15bc4994df9"
+    },
+    "C1": {
+      "path": "#C1-3【BERTopic處理】(v0.5.1-0.5.3)/#C1(v0.5.1.0)BERTopic-deploy【BERTopic基本運行】_V0(exe)/streamlit_app.py",
+      "sha256": "3a62302d49b174c583045300ae2370e85e7995da7c92881da5ccd1141e6ca8e5"
+    },
+    "C2": {
+      "path": "#C1-3【BERTopic處理】(v0.5.1-0.5.3)/#C2(v0.5.2.0)BERTopic-min&elbow【測min&畫肘狀圖】_V0(exe)/streamlit_app.py",
+      "sha256": "84b4043f413621a19c0384d4e0e2f0dce9ee182112ad71e603e3e3d7c3d94fb5"
+    },
+    "C3": {
+      "path": "#C1-3【BERTopic處理】(v0.5.1-0.5.3)/#C3(v0.5.3.0)BERTopic-batch【批次腳本產出】_V0(exe)/streamlit_app.py",
+      "sha256": "4c7f88baaf50502f62f969059049ffc99709f92e9f3eac55eae362282d65c43d"
+    },
+    "A2-core": {
+      "path": "#A1-7【音檔ASR】(v0.3.3.2-0.3.5.1)/v0.3.4.1(#A2)_Audio-tran_【批次RMS】_V2(exe)/audio_phase.py",
+      "sha256": "c99623b1f843bb3252646c0a79fd10f04ab8898f3d5d1e1b59587499ed32436e"
+    },
+    "A5-core": {
+      "path": "#A1-7【音檔ASR】(v0.3.3.2-0.3.5.1)/v0.3.4.4(#A5)_ASR-analysis_【以比例抓髒文本】_V1(exe)/asr_analysis_core.py",
+      "sha256": "d0b49861b680bd26791eccf2b8d5f8d1ddd52fdb8c333666881ea2d858866fe3"
+    },
+    "B3-core": {
+      "path": "#B1-4【資料清理與切分】(v0.4.1-0.4.4)/#B3(v0.4.3.0)TXT-filter【資料集篩選】_V0(exe)/txt_filter_core.py",
+      "sha256": "49e28e07a6423eea799d2b8776b440a1409a92ddc99788a6a6dae4ec375340bd"
+    },
+    "B4-core": {
+      "path": "#B1-4【資料清理與切分】(v0.4.1-0.4.4)/#B4(v0.4.4.0)TXT-tok【切句子】_V0(exe)/tokenize_hf_dataset.py",
+      "sha256": "0b2420b0d1f072984dca03f49a45f8537daf9fd668a6da9983f4d5e79908c6c2"
+    },
+    "C1-readme": {
+      "path": "#C1-3【BERTopic處理】(v0.5.1-0.5.3)/#C1(v0.5.1.0)BERTopic-deploy【BERTopic基本運行】_V0(exe)/README.md",
+      "sha256": "88627835b131448e77554dae4a69f078f3faecd40bfe0ddbfaf1e8a7ca716428"
+    },
+    "clean-script": {
+      "path": "Result/06.03_A02/R06.03_A02-pre-test.py",
+      "sha256": "6c25061550ad4c1f987964a4afe1137366ae6608413b43aa331fa66ec1b42497"
+    },
+    "naming-script": {
+      "path": "#運行BERTopic整理/#7. M02主程式（實主程式-單參數）（未整理）/M02-1(orig-new-tp-30)-實為LLM50/run_M02_1_orig_new_tp_30.py",
+      "sha256": "32df522d2c3100c1a47f8534da9790189fdb01f3dd01f6e6a5722e43985e9594"
+    },
+    "naming-prompts": {
+      "path": "Result/T03_Validation/06.24_T03-2(orig-237-new-tp-X)/06.24_T03-2(orig-237-new-tp-X)_LLM_prompts.csv",
+      "sha256": "33861f93b8714945bcb526b68825fab70955c2d60187b88a89ee890080648840"
+    }
+  },
+  "interpretation": "UI and script defaults are distinct from dated author run records and experiment-specific settings."
+}

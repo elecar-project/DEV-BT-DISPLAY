@@ -1,48 +1,28 @@
 ---
-title: 研究總覽
-description: 從逐字稿到主題模型，探索電動車產業的論述與變化。
+title: 研究資料總覽
+description: DEV-BT 資料統計與全部實驗文字索引。
 ---
 
-<section class="hero">
-  <div class="hero-copy">
-    <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> EV INDUSTRY · TEXT & TOPIC RESEARCH</p>
-    <h1>從文本出發，<br>理解產業的變化。</h1>
-    <p class="hero-description">整理電動車產業的影片逐字稿、資料處理流程與 BERTopic 實驗。讓每一個主題，都能回到它的資料與方法。</p>
-    <div class="hero-actions">
-      <a class="button button-primary" href="{{ '/results.html' | relative_url }}">探索實驗結果 <span aria-hidden="true">↗</span></a>
-      <a class="button button-secondary" href="{{ '/datasets.html' | relative_url }}">查看資料與原文 <span aria-hidden="true">→</span></a>
-    </div>
-    <p class="hero-footnote">DEV-BT 研究檔案館 <span aria-hidden="true">／</span> 方法、資料、結果，一起閱讀。</p>
-  </div>
-  <aside class="hero-panel" aria-label="研究資料規模">
-    <p class="panel-label">THE CORPUS <span aria-hidden="true">↗</span></p>
-    <div class="metric"><strong>434<small>份</small></strong><span>主要清理後逐字稿</span><small>由 454 份原始文本篩選而來</small></div>
-    <div class="metric-pair">
-      <div class="metric"><strong>14</strong><span>可比對資料版本</span></div>
-      <div class="metric"><strong>64</strong><span>歷史結果與比較頁</span></div>
-    </div>
-    <a class="panel-source" href="{{ '/data-notes.html' | relative_url }}">查看統計範圍與資料核對 <span aria-hidden="true">→</span></a>
-  </aside>
-</section>
+<header class="overview-header">
+  <h1>研究資料總覽</h1>
+</header>
 
-<div class="section-heading"><div><p class="eyebrow">START EXPLORING</p><h2 id="explore">依照你的問題，選一個入口。</h2></div><span class="section-number" aria-hidden="true">01 / EXPLORE</span></div>
+<dl class="overview-stats" aria-label="資料統計">
+  <div><dt>原始逐字稿</dt><dd>454<span>份</span></dd></div>
+  <div><dt>主要清理後逐字稿</dt><dd>434<span>份</span></dd></div>
+  <div><dt>可比對資料版本</dt><dd>14<span>個</span></dd></div>
+  <div><dt>結果與比較頁</dt><dd>64<span>頁</span></dd></div>
+</dl>
 
-<div class="research-grid">
-  <a class="research-card" href="{{ '/results.html' | relative_url }}"><span class="card-index">01 <span aria-hidden="true">↗</span></span><h3>模型說了什麼？</h3><p>沿著實驗地圖，瀏覽主題語意、離群比例與不同參數的比較。</p><span class="card-link">實驗結果</span></a>
-  <a class="research-card" href="{{ '/datasets.html' | relative_url }}"><span class="card-index">02 <span aria-hidden="true">↗</span></span><h3>資料如何改變？</h3><p>選擇兩個資料版本，搜尋原文，逐段檢查清理前後的差異。</p><span class="card-link">資料集與文本比對</span></a>
-  <a class="research-card" href="{{ '/method.html' | relative_url }}"><span class="card-index">03 <span aria-hidden="true">↗</span></span><h3>結果怎麼產生？</h3><p>從逐字稿整理、品牌處理到分群，理解不同階段的研究選擇。</p><span class="card-link">方法與分析流程</span></a>
+## 全部實驗文字索引 {#experiment-catalog}
+
+<div class="catalog-search"><label for="result-search">搜尋實驗</label><input id="result-search" type="search" placeholder="例如 A05、年份、停用詞" aria-controls="result-catalog"><span id="result-search-count" role="status">顯示 64 / 64 頁</span></div>
+<p id="result-search-empty" class="loading-text" hidden>沒有符合的實驗，請換個關鍵字。</p>
+<div id="result-catalog" class="result-catalog" data-result-catalog>
+<section class="catalog-group" data-result-group><h3>A03 · 群集大小探索</h3><ul><li data-result-item><a href="{{ '/results/a03-2-del-tok.html' | relative_url }}">A03-2 del tok min_cluster_size 掃描</a></li><li data-result-item><a href="{{ '/results/a03-3-del-tok-para12-80.html' | relative_url }}">A03-3｜del + tok + 段落 12-80</a></li><li data-result-item><a href="{{ '/results/a03-5-1-repl-y-tok.html' | relative_url }}">A03-5.1｜repl-y + tok</a></li><li data-result-item><a href="{{ '/results/a03-5-repl-tok.html' | relative_url }}">A03-5｜repl + tok</a></li><li data-result-item><a href="{{ '/results/a03-6-1-repl-y-tok-para12-80.html' | relative_url }}">A03-6.1｜repl-y + tok + 段落 12-80</a></li><li data-result-item><a href="{{ '/results/a03-6-repl-tok-para12-80.html' | relative_url }}">A03-6｜repl + tok + 段落 12-80</a></li><li data-result-item><a href="{{ '/results/a03-7-orig-tok.html' | relative_url }}">A03-7｜orig + tok</a></li><li data-result-item><a href="{{ '/results/a03-8-orig-tok-para12-80.html' | relative_url }}">A03-8｜orig + tok + 段落 12-80</a></li><li data-result-item><a href="{{ '/results/a03-min-cluster-overview.html' | relative_url }}">A03 min_cluster_size 整體比較</a></li></ul></section>
+<section class="catalog-group" data-result-group><h3>A04 · UMAP 參數搜尋</h3><ul><li data-result-item><a href="{{ '/results/a04-2-del-tok.html' | relative_url }}">A04-2｜del + tok UMAP 搜尋</a></li><li data-result-item><a href="{{ '/results/a04-3-del-tok-para12-80.html' | relative_url }}">A04-3｜del + tok + 段落 12-80 UMAP 搜尋</a></li><li data-result-item><a href="{{ '/results/a04-5-repl-tok.html' | relative_url }}">A04-5｜repl + tok UMAP 搜尋</a></li><li data-result-item><a href="{{ '/results/a04-6-repl-tok-para12-80.html' | relative_url }}">A04-6｜repl + tok + 段落 12-80 UMAP 搜尋</a></li><li data-result-item><a href="{{ '/results/a04-7-orig-tok.html' | relative_url }}">A04-7｜orig + tok UMAP 搜尋</a></li><li data-result-item><a href="{{ '/results/a04-8-orig-tok-para12-80.html' | relative_url }}">A04-8｜orig + tok + 段落 12-80 UMAP 搜尋</a></li><li data-result-item><a href="{{ '/results/a04-b01-08-19.html' | relative_url }}">A04｜2020 前（2008-2019） UMAP 搜尋</a></li><li data-result-item><a href="{{ '/results/a04-b01-20-25.html' | relative_url }}">A04｜2020 後（2020-2025） UMAP 搜尋</a></li><li data-result-item><a href="{{ '/results/a04-umap-overview.html' | relative_url }}">A04 UMAP 整體比較</a></li></ul></section>
+<section class="catalog-group" data-result-group><h3>A05 · 停用詞設計</h3><ul><li data-result-item><a href="{{ '/results/a05-6-1-stopwords.html' | relative_url }}">A05-6.1 停用詞設計</a></li><li data-result-item><a href="{{ '/results/a05-6-2-stopwords.html' | relative_url }}">A05-6.2 停用詞設計</a></li><li data-result-item><a href="{{ '/results/a05-6-3-stopwords.html' | relative_url }}">A05-6.3 停用詞設計</a></li><li data-result-item><a href="{{ '/results/a05-6-overview.html' | relative_url }}">A05-6｜初步停用詞迭代</a></li><li data-result-item><a href="{{ '/results/a05-6-stopwords.html' | relative_url }}">A05-6 停用詞設計</a></li><li data-result-item><a href="{{ '/results/a05-8-orig-rev-1-stopwords.html' | relative_url }}">A05-8.1 REV 停用詞設計</a></li><li data-result-item><a href="{{ '/results/a05-8-orig-rev-2-stopwords.html' | relative_url }}">A05-8.2 REV 停用詞設計</a></li><li data-result-item><a href="{{ '/results/a05-8-orig-rev-3-stopwords.html' | relative_url }}">A05-8.3 REV 停用詞設計</a></li><li data-result-item><a href="{{ '/results/a05-8-orig-rev-all-stopwords.html' | relative_url }}">A05-8.4 all 停用詞設計</a></li><li data-result-item><a href="{{ '/results/a05-8-orig-rev-human-stopwords.html' | relative_url }}">A05-8.4 human 停用詞設計</a></li><li data-result-item><a href="{{ '/results/a05-8-orig-rev-overview.html' | relative_url }}">A05-8｜orig REV 詞表收斂</a></li><li data-result-item><a href="{{ '/results/a05-8-orig-rev-stopwords.html' | relative_url }}">A05-8 REV 停用詞設計</a></li><li data-result-item><a href="{{ '/results/a05-stopwords-overview.html' | relative_url }}">A05 停用詞設計</a></li></ul></section>
+<section class="catalog-group" data-result-group><h3>M01–M03 · 主要模型</h3><ul><li data-result-item><a href="{{ '/results/m01-8-best-balance.html' | relative_url }}">M01-8 最佳平衡</a></li><li data-result-item><a href="{{ '/results/m01-8-historical.html' | relative_url }}">M01-8 三策略主程式</a></li><li data-result-item><a href="{{ '/results/m01-8-lowest-noise.html' | relative_url }}">M01-8 最低雜訊</a></li><li data-result-item><a href="{{ '/results/m01-8-most-topics.html' | relative_url }}">M01-8 最多主題</a></li><li data-result-item><a href="{{ '/results/m02-llm30.html' | relative_url }}">8New-LLM30</a></li><li data-result-item><a href="{{ '/results/m02-llm50.html' | relative_url }}">8New-LLM50</a></li><li data-result-item><a href="{{ '/results/m03-2020-after.html' | relative_url }}">2020 後｜年份切分</a></li><li data-result-item><a href="{{ '/results/m03-2020-before.html' | relative_url }}">2020 前｜年份切分</a></li></ul></section>
+<section class="catalog-group" data-result-group><h3>T01–T03 · 驗證實驗</h3><ul><li data-result-item><a href="{{ '/results/t01-del.html' | relative_url }}">T01-3｜刪除品牌／車款</a></li><li data-result-item><a href="{{ '/results/t01-overview.html' | relative_url }}">T01 刪除與替換驗證</a></li><li data-result-item><a href="{{ '/results/t01-repl.html' | relative_url }}">T01-6｜替換品牌／車款</a></li><li data-result-item><a href="{{ '/results/t02-2018-after.html' | relative_url }}">T02 2018 後 年份切分</a></li><li data-result-item><a href="{{ '/results/t02-2018-before.html' | relative_url }}">T02 2018 前 年份切分</a></li><li data-result-item><a href="{{ '/results/t02-2019-after.html' | relative_url }}">T02 2019 後 年份切分</a></li><li data-result-item><a href="{{ '/results/t02-2019-before.html' | relative_url }}">T02 2019 前 年份切分</a></li><li data-result-item><a href="{{ '/results/t02-2021-after.html' | relative_url }}">T02 2021 後 年份切分</a></li><li data-result-item><a href="{{ '/results/t02-2021-before.html' | relative_url }}">T02 2021 前 年份切分</a></li><li data-result-item><a href="{{ '/results/t02-overview.html' | relative_url }}">T02 年份切分驗證</a></li><li data-result-item><a href="{{ '/results/t03-duration-1-35m.html' | relative_url }}">T03 影長 600–2159 秒驗證</a></li><li data-result-item><a href="{{ '/results/t03-overview.html' | relative_url }}">T03 資料篩選驗證</a></li><li data-result-item><a href="{{ '/results/t03-trimmed-manufacturers.html' | relative_url }}">T03 去頭尾五家廠商驗證</a></li></ul></section>
+<section class="catalog-group" data-result-group><h3>資料檢核與早期結果</h3><ul><li data-result-item><a href="{{ '/results/a06-brand-removed.html' | relative_url }}">A06 有刪除廠商車款</a></li><li data-result-item><a href="{{ '/results/a06-no-brand-removal.html' | relative_url }}">A06 無刪除廠商車款</a></li><li data-result-item><a href="{{ '/results/a07-brand-removed.html' | relative_url }}">A07 有刪除廠商車款</a></li><li data-result-item><a href="{{ '/results/a07-no-brand-removal.html' | relative_url }}">A07 無刪除廠商車款</a></li><li data-result-item><a href="{{ '/results/a08-no-brand-removal.html' | relative_url }}">A08 無刪除廠商車款</a></li><li data-result-item><a href="{{ '/results/b01-08-19-min-cluster.html' | relative_url }}">B01｜2008-2019 min_cluster_size 掃描</a></li><li data-result-item><a href="{{ '/results/b01-20-25-min-cluster.html' | relative_url }}">B01｜2020-2025 min_cluster_size 掃描</a></li><li data-result-item><a href="{{ '/results/db-filter.html' | relative_url }}">DB Filter 篩選結果</a></li><li data-result-item><a href="{{ '/results/historical-index.html' | relative_url }}">歷史結果索引</a></li><li data-result-item><a href="{{ '/results/non-english-check.html' | relative_url }}">非英文與特殊符號檢查</a></li><li data-result-item><a href="{{ '/results/pre-llm-a02.html' | relative_url }}">06.03 A02 LLM 前處理</a></li><li data-result-item><a href="{{ '/results/year-match-a02.html' | relative_url }}">06.13 A02 年份比對</a></li></ul></section>
 </div>
-
-<section class="research-reading" aria-labelledby="reading-title">
-  <div><p class="eyebrow">READ WITH CONTEXT</p><h2 id="reading-title">數字相同，<br>單位未必相同。</h2></div>
-  <div><p>一份逐字稿可能切成許多句子或小段；不同前處理與篩選條件，也會得到不同的輸入筆數。比較模型前，先確認樣本、分段方式與統計分母。</p><a class="text-link" href="{{ '/data-notes.html' | relative_url }}">了解影片、段落、主題的差別 <span aria-hidden="true">→</span></a></div>
-</section>
-
-<div class="section-heading"><div><p class="eyebrow">RESEARCH PATH</p><h2 id="research-path">沿著資料，回看研究流程。</h2></div><span class="section-number" aria-hidden="true">02 / PROCESS</span></div>
-
-<ol class="process-steps">
-  <li><span>01 / COLLECT</span><strong>收集與篩選</strong><p>454 份原始逐字稿，保留 434 份主要分析文本。</p><a href="{{ '/datasets.html' | relative_url }}">資料版本 →</a></li>
-  <li><span>02 / PREPARE</span><strong>清理與分段</strong><p>比較原文、刪除品牌與替換品牌等處理版本。</p><a href="{{ '/method.html' | relative_url }}">研究方法 →</a></li>
-  <li><span>03 / MODEL</span><strong>探索與建模</strong><p>A03–A05 參數探索，接續 M01–M03 主程式。</p><a href="{{ '/results.html' | relative_url }}">實驗地圖 →</a></li>
-  <li><span>04 / COMPARE</span><strong>驗證與解讀</strong><p>透過品牌處理、年代切分與樣本篩選比較結果。</p><a href="{{ '/results/t01-overview.html' | relative_url }}">驗證分支 →</a></li>
-</ol>

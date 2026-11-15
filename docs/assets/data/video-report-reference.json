@@ -1,0 +1,296 @@
+{
+  "schema_version": 1,
+  "title": "表 A-1：廠商影片統計（依廠商名排序）",
+  "scope": "原報表 434 部影片、45 家廠商；不視為目前 DB 的同一組影片 ID。",
+  "rows": [
+    {
+      "manufacturer": "Acura",
+      "videos": 10,
+      "duration_seconds": 3743,
+      "size_mb": "814.74"
+    },
+    {
+      "manufacturer": "Audi",
+      "videos": 33,
+      "duration_seconds": 11240,
+      "size_mb": "2201.47"
+    },
+    {
+      "manufacturer": "BMW",
+      "videos": 25,
+      "duration_seconds": 24903,
+      "size_mb": "5609.31"
+    },
+    {
+      "manufacturer": "BYD Motors",
+      "videos": 3,
+      "duration_seconds": 976,
+      "size_mb": "292.64"
+    },
+    {
+      "manufacturer": "Bentley Motors",
+      "videos": 2,
+      "duration_seconds": 838,
+      "size_mb": "412.72"
+    },
+    {
+      "manufacturer": "Bugatti Rimac",
+      "videos": 2,
+      "duration_seconds": 1423,
+      "size_mb": "307.16"
+    },
+    {
+      "manufacturer": "Buick",
+      "videos": 4,
+      "duration_seconds": 2137,
+      "size_mb": "389.33"
+    },
+    {
+      "manufacturer": "Cadillac",
+      "videos": 3,
+      "duration_seconds": 1007,
+      "size_mb": "333.64"
+    },
+    {
+      "manufacturer": "Chevrolet",
+      "videos": 9,
+      "duration_seconds": 4162,
+      "size_mb": "731.21"
+    },
+    {
+      "manufacturer": "Chrysler",
+      "videos": 3,
+      "duration_seconds": 3341,
+      "size_mb": "1129.11"
+    },
+    {
+      "manufacturer": "Coda Automotive",
+      "videos": 3,
+      "duration_seconds": 848,
+      "size_mb": "85.61"
+    },
+    {
+      "manufacturer": "Dodge",
+      "videos": 1,
+      "duration_seconds": 621,
+      "size_mb": "176.27"
+    },
+    {
+      "manufacturer": "Ferrari",
+      "videos": 7,
+      "duration_seconds": 2471,
+      "size_mb": "472.15"
+    },
+    {
+      "manufacturer": "Fiat",
+      "videos": 5,
+      "duration_seconds": 1587,
+      "size_mb": "521.80"
+    },
+    {
+      "manufacturer": "Fisker Automotive",
+      "videos": 2,
+      "duration_seconds": 268,
+      "size_mb": "21.45"
+    },
+    {
+      "manufacturer": "Ford",
+      "videos": 10,
+      "duration_seconds": 12817,
+      "size_mb": "1975.10"
+    },
+    {
+      "manufacturer": "Genesis",
+      "videos": 3,
+      "duration_seconds": 671,
+      "size_mb": "254.59"
+    },
+    {
+      "manufacturer": "Lexus",
+      "videos": 29,
+      "duration_seconds": 9909,
+      "size_mb": "2936.42"
+    },
+    {
+      "manufacturer": "Lincoln",
+      "videos": 5,
+      "duration_seconds": 1261,
+      "size_mb": "401.04"
+    },
+    {
+      "manufacturer": "Lucid",
+      "videos": 2,
+      "duration_seconds": 614,
+      "size_mb": "288.77"
+    },
+    {
+      "manufacturer": "Maserati",
+      "videos": 6,
+      "duration_seconds": 2291,
+      "size_mb": "1067.89"
+    },
+    {
+      "manufacturer": "Mazda",
+      "videos": 2,
+      "duration_seconds": 1001,
+      "size_mb": "216.79"
+    },
+    {
+      "manufacturer": "McLaren",
+      "videos": 6,
+      "duration_seconds": 3673,
+      "size_mb": "1086.91"
+    },
+    {
+      "manufacturer": "Mercedes-Benz",
+      "videos": 41,
+      "duration_seconds": 22838,
+      "size_mb": "8685.34"
+    },
+    {
+      "manufacturer": "Mercury",
+      "videos": 2,
+      "duration_seconds": 62,
+      "size_mb": "3.79"
+    },
+    {
+      "manufacturer": "Mini",
+      "videos": 1,
+      "duration_seconds": 324,
+      "size_mb": "98.72"
+    },
+    {
+      "manufacturer": "Mitsubishi",
+      "videos": 10,
+      "duration_seconds": 2190,
+      "size_mb": "155.66"
+    },
+    {
+      "manufacturer": "Nissan",
+      "videos": 18,
+      "duration_seconds": 10336,
+      "size_mb": "2106.89"
+    },
+    {
+      "manufacturer": "Polestar",
+      "videos": 2,
+      "duration_seconds": 5750,
+      "size_mb": "583.14"
+    },
+    {
+      "manufacturer": "Porsche",
+      "videos": 18,
+      "duration_seconds": 7206,
+      "size_mb": "1557.75"
+    },
+    {
+      "manufacturer": "Rolls-Royce",
+      "videos": 2,
+      "duration_seconds": 612,
+      "size_mb": "254.00"
+    },
+    {
+      "manufacturer": "Saturn",
+      "videos": 3,
+      "duration_seconds": 697,
+      "size_mb": "29.19"
+    },
+    {
+      "manufacturer": "Scion",
+      "videos": 4,
+      "duration_seconds": 473,
+      "size_mb": "100.94"
+    },
+    {
+      "manufacturer": "Tesla",
+      "videos": 8,
+      "duration_seconds": 7523,
+      "size_mb": "1520.51"
+    },
+    {
+      "manufacturer": "Honda",
+      "videos": 11,
+      "duration_seconds": 4389,
+      "size_mb": "952.53"
+    },
+    {
+      "manufacturer": "Hyundai",
+      "videos": 38,
+      "duration_seconds": 20041,
+      "size_mb": "4512.94"
+    },
+    {
+      "manufacturer": "Infiniti",
+      "videos": 10,
+      "duration_seconds": 4589,
+      "size_mb": "597.23"
+    },
+    {
+      "manufacturer": "Kandi",
+      "videos": 1,
+      "duration_seconds": 1880,
+      "size_mb": "263.83"
+    },
+    {
+      "manufacturer": "Karma",
+      "videos": 6,
+      "duration_seconds": 1376,
+      "size_mb": "473.41"
+    },
+    {
+      "manufacturer": "Kia",
+      "videos": 10,
+      "duration_seconds": 11030,
+      "size_mb": "2878.03"
+    },
+    {
+      "manufacturer": "Toyota",
+      "videos": 51,
+      "duration_seconds": 25309,
+      "size_mb": "6912.97"
+    },
+    {
+      "manufacturer": "Volkswagen",
+      "videos": 3,
+      "duration_seconds": 433,
+      "size_mb": "135.42"
+    },
+    {
+      "manufacturer": "Volvo",
+      "videos": 18,
+      "duration_seconds": 12779,
+      "size_mb": "2795.92"
+    },
+    {
+      "manufacturer": "Wheego Electric Cars, Inc.",
+      "videos": 1,
+      "duration_seconds": 825,
+      "size_mb": "78.32"
+    },
+    {
+      "manufacturer": "smart",
+      "videos": 1,
+      "duration_seconds": 90,
+      "size_mb": "30.87"
+    }
+  ],
+  "footer": {
+    "manufacturers": 45,
+    "videos": 434,
+    "duration_seconds": 232554,
+    "size_mb": "56453.54"
+  },
+  "sources": [
+    {
+      "source_path": "1113_DATA/螢幕擷取畫面 2026-11-15 033244.png",
+      "asset": "assets/images/video-statistics/report-1.png",
+      "sha256": "83e2ff36fde057711e980c6dbf110c75af94d5883e22dd04016349b3f4f78a17"
+    },
+    {
+      "source_path": "1113_DATA/螢幕擷取畫面 2026-11-15 033325.png",
+      "asset": "assets/images/video-statistics/report-2.png",
+      "sha256": "6a22a487cad0bf040f2c8f39a6c84038d2eecc68c72d9d749cd561d2292e82c5"
+    }
+  ],
+  "size_unit": "原報表 MB 原值；未提供逐片 bytes，不分攤到型號、年份或秒數區間。"
+}
