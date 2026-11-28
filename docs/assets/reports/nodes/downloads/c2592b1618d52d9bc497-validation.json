@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "stage1_trials": 2520,
+  "stage2_trials": 13440,
+  "stability_trials": 50,
+  "completed_at": "2026-11-23T14:02:46.581031+00:00",
+  "scope": "initial HDBSCAN clusters; auto-reduced topic metrics exported with final models"
+}

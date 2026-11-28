@@ -1,0 +1,1 @@
+{"kind":"json","value":{"status":"passed","stage1_trials":2520,"stage2_trials":13440,"stability_trials":50,"completed_at":"2026-11-19T21:54:12.365095+00:00","scope":"initial HDBSCAN clusters; auto-reduced topic metrics exported with final models"}}

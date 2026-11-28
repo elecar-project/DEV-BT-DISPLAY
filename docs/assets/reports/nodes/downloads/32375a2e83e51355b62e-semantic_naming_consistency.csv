@@ -1,0 +1,32 @@
+﻿topic,trials,mean_pairwise_label_embedding_cosine,modal_label,lexical_modal_share
+0,50,0.9923142538265306,ev design and driving,0.92
+1,50,0.8062417789381378,executive event speeches,0.42
+2,50,0.8398188376913265,interior seating and cargo,0.5
+3,50,0.9867741549744898,ev charging infrastructure,0.96
+4,50,0.8079922672193878,ev battery range ratings,0.38
+5,50,0.9050715481505102,wheel and tire options,0.76
+6,50,0.9023797233737245,sustainable ev interior materials,0.72
+7,50,0.836156230070153,zero-emission sustainable mobility,0.32
+8,50,0.9387759088010204,international auto shows,0.92
+9,50,0.8510537906568878,smartphone digital key,0.66
+10,50,0.8560247927295919,luxury s-class models,0.32
+11,50,0.8292585100446429,ev acoustic sound design,0.26
+12,50,0.8729858896683673,premium in-car audio,0.56
+13,50,0.8848361766581633,exterior color options,0.62
+14,50,0.8337802933673469,in-car voice control,0.44
+15,50,0.9884549386160715,one-pedal regenerative braking,0.96
+16,50,0.9999999003507654,hybrid battery warranty,1.0
+17,50,0.6766389807876275,ev exterior design lines,0.12
+18,50,0.7546278101084184,ev lifestyle spaces,0.28
+19,50,0.9501116071428571,toyotacare maintenance assistance,0.6
+20,50,0.793921894929847,battery energy recuperation,0.34
+21,50,0.8913785475127551,ev interior design features,0.54
+22,50,0.8483608697385204,wireless device charging,0.52
+23,50,1,center console controls,1.0
+24,50,0.9486656967474489,affordable ev market launch,0.76
+25,50,1,soft top installation,1.0
+26,50,0.9926704001913266,navigation route guidance,0.88
+27,50,0.9572257653061225,amg electric performance,0.9
+28,50,0.8648171436543367,toyota crown generations,0.5
+29,50,0.8619040975765306,vehicle safety airbags,0.34
+30,50,0.9944800302933674,steering wheel controls,0.98

@@ -72,16 +72,25 @@
     const position = sorted.findIndex((r) => r.code === s.code);
     const share = value == null || !national ? null : value / national * 100;
     const difference = value == null || national == null ? null : value - national;
-    byId('charging-region-summary').replaceChildren(
+    const summary = byId('charging-region-summary');
+    summary.replaceChildren();
+    summary.classList.toggle('has-selected-ratio', percent);
+    if (percent) summary.append(summaryItem('所選州 · DC 快充占比', format(value, true)));
+    summary.append(
       summaryItem(`全美 · ${metrics[s.regionMetric].label}`, format(national, percent), percent ? '' : metrics[s.regionMetric].unit),
-      summaryItem(`${current.name} · ${metrics[s.regionMetric].label}`, format(value, percent), percent ? '' : metrics[s.regionMetric].unit),
       summaryItem(percent ? '與全美差距（百分點）' : '占全美', percent ? difference == null ? '—' : `${difference > 0 ? '+' : ''}${difference.toFixed(1)}` : format(share, true)),
       summaryItem('州／特區排序', position < 0 ? '未計算' : `${position + 1} / ${sorted.length}`),
     );
     byId('charging-state-title').textContent = `${current.name} · ${current.code}（${s.year}）`;
     const levels = byId('charging-state-levels'); levels.className = 'charging-state-levels'; levels.replaceChildren();
     for (const metric of ['stations', 'ports', 'level1', 'level2', 'dc_fast']) {
-      const el = node('span', metrics[metric].label); el.append(node('strong', current[metric] == null ? '未提供' : format(current[metric]))); levels.append(el);
+      const el = summaryItem(metrics[metric].label, current[metric] == null ? '未提供' : format(current[metric]));
+      if (metric === 'ports') {
+        const marker = node('a', '*', 'note-ref charging-ports-ref');
+        marker.href = '#charging-ports-note'; marker.setAttribute('aria-label', '查看充電埠總數說明');
+        el.querySelector('dt').prepend(marker);
+      }
+      el.dataset.metric = metric; el.classList.toggle('is-current', metric === s.regionMetric); levels.append(el);
     }
     byId('charging-state-note').textContent = current.data_note; byId('charging-state-note').hidden = !current.data_note;
     const wrapper = node('div', null, 'table-scroll'); wrapper.setAttribute('role', 'region'); wrapper.setAttribute('aria-label', `${s.year} 州別充電明細，可左右捲動`);
@@ -105,12 +114,12 @@
     const description = `${s.year} 年歷史總表，${metric.label}，50 州與華盛頓特區。`;
     const traces = [{type: 'choropleth', locationmode: 'USA-states', locations: rows.map((r) => r.code), z: rows.map((r) => r[s.regionMetric]), text: rows.map((r) => `${r.name} · ${r.code}`), zmin: 0, zmax: percent ? 100 : Math.max(...sorted.map((r) => r[s.regionMetric])), colorscale: [[0, '#edf4e8'], [.2, '#bfd6b4'], [.5, '#6da977'], [1, '#12665b']], marker: {line: {color: '#fff', width: .6}}, customdata: rows.map((r) => [r.name, r.code, r.data_note]), colorbar: {orientation: 'h', x: .5, xanchor: 'center', y: -.05, len: .85, thickness: 12, title: {text: metric.unit, side: 'right'}, tickformat: percent ? '.0f' : ',.0f'}, hovertemplate: `%{text}<br>${metric.label}：%{z:${percent ? '.1f' : ',.0f'}}${percent ? '%' : ` ${metric.unit}`}<extra></extra>`},
       {type: 'choropleth', locationmode: 'USA-states', locations: [s.code], z: [0], colorscale: [[0, 'rgba(0,0,0,0)'], [1, 'rgba(0,0,0,0)']], showscale: false, marker: {line: {color: '#a45a22', width: 2.5}}, hoverinfo: 'skip'}];
-    const geoLayout = {autosize: true, height: small ? 310 : 380, margin: {l: 0, r: 0, t: 38, b: 36}, title: {text: `${s.year} · ${metric.label}`, x: .5, font: {size: 14}}, paper_bgcolor: '#fff', font, geo: {scope: 'usa', projection: {type: 'albers usa', scale: .82}, showlakes: false, showland: true, landcolor: '#f0f2ed', subunitcolor: '#cbd5c8', bgcolor: '#fff'}};
+    const geoLayout = {autosize: true, height: small ? 290 : 340, margin: {l: 0, r: 0, t: 38, b: 36}, title: {text: `${s.year} · ${metric.label}`, x: .5, font: {size: 14}}, paper_bgcolor: '#fff', font, geo: {scope: 'usa', projection: {type: 'albers usa', scale: .82}, showlakes: false, showland: true, landcolor: '#f0f2ed', subunitcolor: '#cbd5c8', bgcolor: '#fff'}};
     const top = sorted.slice(0, 10).reverse();
     const bars = [{type: 'bar', orientation: 'h', x: top.map((r) => r[s.regionMetric]), y: top.map((r) => r.name), customdata: top.map((r) => [r.code, r.name]), marker: {color: top.map((r) => r.code === s.code ? '#a45a22' : '#12665b')}, text: top.map((r) => format(r[s.regionMetric], percent)), textposition: 'outside', cliponaxis: false, hovertemplate: `%{customdata[1]} · %{customdata[0]}<br>${metric.label}：%{x:${percent ? '.1f' : ',.0f'}}${percent ? '%' : ` ${metric.unit}`}<extra></extra>`}];
     await Promise.all([
       Plotly.react(map, traces, geoLayout, config),
-      Plotly.react(rank, bars, {autosize: true, height: 420, margin: {l: small ? 108 : 120, r: small ? 38 : 55, t: 40, b: 40}, title: {text: `${s.year} · ${metric.label}`, font: {size: 14}}, font, paper_bgcolor: '#fff', plot_bgcolor: '#fff', xaxis: {rangemode: 'tozero', tickformat: percent ? '.0f' : ',.0f', ticksuffix: percent ? '%' : '', gridcolor: '#e2e8df', fixedrange: true}, yaxis: {automargin: true, fixedrange: true}, showlegend: false}, config),
+      Plotly.react(rank, bars, {autosize: true, height: 320, margin: {l: small ? 108 : 120, r: small ? 38 : 55, t: 30, b: 36}, title: {text: `${s.year} · ${metric.label}`, font: {size: 14}}, font, paper_bgcolor: '#fff', plot_bgcolor: '#fff', xaxis: {rangemode: 'tozero', tickformat: percent ? '.0f' : ',.0f', ticksuffix: percent ? '%' : '', gridcolor: '#e2e8df', fixedrange: true}, yaxis: {automargin: true, fixedrange: true}, showlegend: false}, config),
     ]);
     labelGraph(map, description + '可由州／特區選單選取，或點擊地圖。'); labelGraph(rank, description + '前十名排行。');
     if (!mapBound) { map.on('plotly_click', (e) => { const code = e.points?.[0]?.location; if (code) selectState(code); }); mapBound = true; }
@@ -142,7 +151,7 @@
   }
   function selectState(code) { state.code = code; byId('charging-state').value = code; update(); }
   function regionYear(year) {
-    state.year = Number(year); byId('charging-map-year').value = String(year); byId('charging-year-slider').value = String(year); byId('charging-year-output').value = String(year);
+    state.year = Number(year); byId('charging-year-slider').value = String(year); byId('charging-year-output').value = String(year);
     for (const option of byId('charging-map-metric').options) option.disabled = !available(state.year, option.value);
     let note = '';
     if (!available(state.year, state.regionMetric)) {
@@ -163,9 +172,6 @@
       if (!response.ok) throw new Error('無法載入充電數據，請重新載入。');
       const result = await response.json(); if (result.schema_version !== 1 || result.national?.length !== 17 || result.states?.length !== 867) throw new Error('充電資料格式不正確。');
       data = result;
-      byId('charging-map-year').replaceChildren();
-      for (const year of data.years) addOption(byId('charging-map-year'), year, year);
-      byId('charging-map-year').value = '2023';
       byId('charging-state').replaceChildren();
       for (const row of data.states.filter((r) => r.year === 2023).sort((a, b) => a.name.localeCompare(b.name, 'en'))) addOption(byId('charging-state'), row.code, `${row.name} · ${row.code}`);
       byId('charging-state').value = state.code;
@@ -176,7 +182,6 @@
   }
   for (const [id, key] of [['charging-source', 'source'], ['charging-trend-metric', 'metric'], ['charging-sales-type', 'sales']]) byId(id).addEventListener('change', (e) => { state[key] = e.target.value; update(); });
   byId('charging-breaks').addEventListener('change', (e) => { state.breaks = e.target.checked; update(); });
-  byId('charging-map-year').addEventListener('change', (e) => regionYear(e.target.value));
   byId('charging-year-slider').addEventListener('input', (e) => regionYear(e.target.value));
   byId('charging-map-metric').addEventListener('change', (e) => { state.regionMetric = e.target.value; update(); });
   byId('charging-state').addEventListener('change', (e) => selectState(e.target.value));

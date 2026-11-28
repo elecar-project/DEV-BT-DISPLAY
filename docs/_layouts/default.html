@@ -8,12 +8,13 @@
     <meta name="site-baseurl" content="{{ site.baseurl }}">
     <meta name="theme-color" content="#12665b">
     <link rel="stylesheet" href="{{ '/assets/css/style.css?v=20261113-internal' | relative_url }}">
-    {% if page.url == '/statistics.html' %}<link rel="stylesheet" href="{{ '/assets/css/iterations.css?v=20261113-reader' | relative_url }}"><link rel="stylesheet" href="{{ '/assets/css/statistics.css?v=20261114-media' | relative_url }}"><link rel="stylesheet" href="{{ '/assets/css/media-statistics.css?v=20261114' | relative_url }}">{% endif %}
-    {% if page.url == '/datasets.html' %}<link rel="stylesheet" href="{{ '/assets/css/datasets.css?v=20261114-exclusions' | relative_url }}">{% endif %}
+    {% if page.url == '/statistics.html' %}<link rel="stylesheet" href="{{ '/assets/css/iterations.css?v=20261113-reader' | relative_url }}"><link rel="stylesheet" href="{{ '/assets/css/statistics.css?v=20261127-original-count' | relative_url }}"><link rel="stylesheet" href="{{ '/assets/css/media-statistics.css?v=20261126-controls-layout' | relative_url }}">{% endif %}
+    {% if page.url == '/datasets.html' %}<link rel="stylesheet" href="{{ '/assets/css/datasets.css?v=20261117-inventory-last' | relative_url }}">{% endif %}
     {% if page.url == '/tools.html' %}<link rel="stylesheet" href="{{ '/assets/css/tools.css?v=20261114-parameters' | relative_url }}"><script defer src="{{ '/assets/js/tools.js?v=20261114-parameters' | relative_url }}"></script>{% endif %}
-    {% if page.url == '/results.html' %}<link rel="stylesheet" href="{{ '/assets/css/results.css?v=20261114-tabs' | relative_url }}"><script defer src="{{ '/assets/js/results.js?v=20261114-tabs' | relative_url }}"></script>{% endif %}
+    {% if page.url == '/results.html' %}<link rel="stylesheet" href="{{ '/assets/css/results.css?v=20261126-direct-click-v3' | relative_url }}"><script defer src="{{ '/assets/js/results.js?v=20261117-original-layout' | relative_url }}"></script><script defer src="{{ '/assets/js/research-node-results.js?v=20261126-unified-results' | relative_url }}"></script><script defer src="{{ '/assets/js/results-hints.js?v=20261126-direct-click-v3' | relative_url }}"></script>{% endif %}
+    {% if page.url == '/results/research-node.html' %}<link rel="stylesheet" href="{{ '/assets/reports/nodes/reader.css?v=20261126-unified-results' | relative_url }}"><script defer data-node-reader src="{{ '/assets/reports/nodes/reader.js?v=20261126-unified-results' | relative_url }}"></script>{% endif %}
     {% if page.url == '/method.html' %}<link rel="stylesheet" href="{{ '/assets/css/iterations.css?v=20261113-reader' | relative_url }}"><script defer src="{{ '/assets/js/iterations.js?v=20261113-reader' | relative_url }}"></script>{% endif %}
-    <script defer src="{{ '/assets/js/site.js?v=20261114-r6' | relative_url }}"></script>
+    <script defer src="{{ '/assets/js/site.js?v=20261117-maps' | relative_url }}"></script>
   </head>
   <body>
     <a class="skip-link" href="#main-content">跳到主要內容</a>

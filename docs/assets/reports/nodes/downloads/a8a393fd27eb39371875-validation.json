@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "model_validation_sha256": "a21ab38b38d2cb48bc3f8d41a4c58caa6c8579b6b98b2e78e02a1db7c6906c9f",
+  "reference_validation_sha256": "35ab61ce2723cd288a9f67458608286e5a7e0ef664f4dc8738ea87dcdce30310",
+  "aligned_topics": 28,
+  "no_topic_number_equivalence_assumed": true,
+  "alignment_is_descriptive_not_manual_validation": true,
+  "outputs_sha256": {
+    "semantic_alignment.csv": "2af9f00d9d01a450959457121686d3bd0f80c841e4b496bed095d7c5d3f0d38c"
+  }
+}

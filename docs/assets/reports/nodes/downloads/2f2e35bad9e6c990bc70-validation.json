@@ -1,0 +1,43 @@
+{
+  "status": "passed",
+  "source_documents": 434,
+  "orig_strict_paragraphs": 21840,
+  "orig_strict_usable_documents": 432,
+  "common_paragraphs": 21460,
+  "common_usable_documents": 432,
+  "common_excluded_paragraphs": 380,
+  "word_count_totals": {
+    "orig": 479145,
+    "del": 470641,
+    "repl": 479537,
+    "repl-y": 479537
+  },
+  "corpus_sha256": {
+    "orig": "da65c08143fbbc9e1e724db6c794b466c765d8ee559defdd5831efbe77f3cd52",
+    "del": "06cad76361ec6abe508253a7e39d2f5642e47e86e07bd0ea717a9aa6ff98d5ad",
+    "repl": "d9f8339e6e355957d677e19d86f305975de72bd13690236cf75bd6dd007d03d6",
+    "repl-y": "d9f8339e6e355957d677e19d86f305975de72bd13690236cf75bd6dd007d03d6"
+  },
+  "source_metadata_policy": "preserve legacy links and years; train by source_index/paragraph_uid, no DB ID deduplication",
+  "repl_y_same_text": true,
+  "strict_before_common_by_year": {
+    "08-19": 11160,
+    "20-25": 10680
+  },
+  "common_by_year": {
+    "08-19": 10968,
+    "20-25": 10492
+  },
+  "min_words": {
+    "orig": 12,
+    "del": 12,
+    "repl": 12,
+    "repl-y": 12
+  },
+  "max_words": {
+    "orig": 80,
+    "del": 80,
+    "repl": 80,
+    "repl-y": 80
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "variant": "repl-y",
+  "name": "tuned-best_balance",
+  "config": {
+    "umap_n_neighbors": 5,
+    "umap_n_components": 10,
+    "umap_min_dist": 0.0,
+    "umap_random_state": 42,
+    "hdbscan_min_cluster_size": 50,
+    "hdbscan_min_samples": 5,
+    "hdbscan_cluster_selection_method": "leaf",
+    "hdbscan_cluster_selection_epsilon": 0.2
+  },
+  "nr_topics": "auto",
+  "corpus_sha256": "3f75eed1c946b7c9b131355ddea01abb08170028d71ff1aa15ed33fb1739c17f",
+  "paragraphs": 10492,
+  "usable_documents": 193,
+  "initial_metrics": {
+    "n_clusters": 52,
+    "noise_ratio": 0.30385055280213497,
+    "topic_-1_count": 3188,
+    "topic_0_count": 521,
+    "topic_1_count": 483,
+    "largest_topic_count": 521,
+    "largest_topic_ratio": 0.049656881433473125,
+    "top3_topic_ratio": 0.1312428516965307,
+    "topic_entropy": 0.9398550656324316,
+    "balance_score": 0.8676991993900114
+  },
+  "final_metrics": {
+    "n_clusters": 40,
+    "noise_ratio": 0.30385055280213497,
+    "topic_-1_count": 3188,
+    "topic_0_count": 1612,
+    "topic_1_count": 661,
+    "largest_topic_count": 1612,
+    "largest_topic_ratio": 0.15364086923370188,
+    "top3_topic_ratio": 0.2626763248189096,
+    "topic_entropy": 0.8579708620258928,
+    "balance_score": 0.8102173084254669
+  },
+  "custom_stopwords": 172,
+  "labels_method": "c-TF-IDF keywords; LLM naming tracked separately",
+  "precomputed_clustering": "real UMAP/HDBSCAN assignments imported via BERTopic BaseCluster; representations and auto topic reduction then fitted normally"
+}

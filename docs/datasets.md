@@ -51,6 +51,68 @@ description: 研究影片資料、各版本文本預覽與資料集比較。
 
 <section id="panel-compare" class="dataset-panel" role="tabpanel" aria-labelledby="tab-compare" data-dataset-panel="compare">
 
+
+<h2 id="_2">資料集左右比對</h2>
+
+<p class="compare-help">檔案清單以原始文字的 SHA-1 判斷是否相同；「忽略大小寫／標點」只影響選定檔案的文字比對，不會改變清單的分類。檔名配對會正規化品牌前綴與媒體格式後綴；年份依研究的 upload year 記錄，不由影片標題中的車款年份推定。匯出時的來源路徑保留於文本資訊。</p>
+<noscript><p class="table-note">文本比對需要啟用 JavaScript；下方資料集清單與各實驗的輸出附件仍可閱讀。</p></noscript>
+<div class="dataset-compare">
+  <div class="compare-controls">
+    <div class="compare-field">
+      <label for="dataset-left">左側資料集</label>
+      <select id="dataset-left"></select>
+    </div>
+    <div class="compare-field">
+      <label for="dataset-right">右側資料集</label>
+      <select id="dataset-right"></select>
+    </div>
+    <div class="compare-field">
+      <label for="dataset-status">狀態</label>
+      <select id="dataset-status">
+        <option value="all">全部</option>
+        <option value="same">兩邊相同</option>
+        <option value="different">兩邊都有但不同</option>
+        <option value="missing">單側缺少</option>
+      </select>
+    </div>
+    <div class="compare-field">
+      <label for="dataset-search">搜尋檔名</label>
+      <input id="dataset-search" type="search" placeholder="輸入檔名或關鍵字">
+    </div>
+    <div class="compare-field">
+      <label for="dataset-preview">預覽模式</label>
+      <select id="dataset-preview">
+        <option value="full">顯示完整左右比對</option>
+        <option value="diff">只顯示差異與前後文</option>
+      </select>
+    </div>
+    <div class="compare-field checkbox-field">
+      <label>
+        <input id="dataset-ignore-case" type="checkbox" checked>
+        忽略大小寫
+      </label>
+    </div>
+    <div class="compare-field checkbox-field">
+      <label>
+        <input id="dataset-ignore-punctuation" type="checkbox" checked>
+        忽略標點符號
+      </label>
+    </div>
+  </div>
+
+  <div id="dataset-summary" class="compare-summary"></div>
+
+  <div class="file-list-header">
+    <h3>檔案對照</h3>
+    <span id="dataset-file-count" role="status"></span>
+  </div>
+  <div id="dataset-file-list" class="file-list"></div>
+
+  <div id="dataset-compare-output" class="compare-output" aria-busy="true">
+    <p class="loading-text">載入資料集 manifest 中...</p>
+  </div>
+</div>
+
 <details class="dataset-inventory">
 <summary><h2 id="_1">資料集清單</h2></summary>
 <table>
@@ -150,66 +212,6 @@ description: 研究影片資料、各版本文本預覽與資料集比較。
 </tbody>
 </table>
 </details>
-<h2 id="_2">資料集左右比對</h2>
-
-<p class="compare-help">檔案清單以原始文字的 SHA-1 判斷是否相同；「忽略大小寫／標點」只影響選定檔案的文字比對，不會改變清單的分類。檔名配對會正規化品牌前綴與媒體格式後綴；年份依研究的 upload year 記錄，不由影片標題中的車款年份推定。匯出時的來源路徑保留於文本資訊。</p>
-<noscript><p class="table-note">文本比對需要啟用 JavaScript；上方資料集清單與各實驗的輸出附件仍可閱讀。</p></noscript>
-<div class="dataset-compare">
-  <div class="compare-controls">
-    <div class="compare-field">
-      <label for="dataset-left">左側資料集</label>
-      <select id="dataset-left"></select>
-    </div>
-    <div class="compare-field">
-      <label for="dataset-right">右側資料集</label>
-      <select id="dataset-right"></select>
-    </div>
-    <div class="compare-field">
-      <label for="dataset-status">狀態</label>
-      <select id="dataset-status">
-        <option value="all">全部</option>
-        <option value="same">兩邊相同</option>
-        <option value="different">兩邊都有但不同</option>
-        <option value="missing">單側缺少</option>
-      </select>
-    </div>
-    <div class="compare-field">
-      <label for="dataset-search">搜尋檔名</label>
-      <input id="dataset-search" type="search" placeholder="輸入檔名或關鍵字">
-    </div>
-    <div class="compare-field">
-      <label for="dataset-preview">預覽模式</label>
-      <select id="dataset-preview">
-        <option value="full">顯示完整左右比對</option>
-        <option value="diff">只顯示差異與前後文</option>
-      </select>
-    </div>
-    <div class="compare-field checkbox-field">
-      <label>
-        <input id="dataset-ignore-case" type="checkbox" checked>
-        忽略大小寫
-      </label>
-    </div>
-    <div class="compare-field checkbox-field">
-      <label>
-        <input id="dataset-ignore-punctuation" type="checkbox" checked>
-        忽略標點符號
-      </label>
-    </div>
-  </div>
-
-  <div id="dataset-summary" class="compare-summary"></div>
-
-  <div class="file-list-header">
-    <h3>檔案對照</h3>
-    <span id="dataset-file-count" role="status"></span>
-  </div>
-  <div id="dataset-file-list" class="file-list"></div>
-
-  <div id="dataset-compare-output" class="compare-output" aria-busy="true">
-    <p class="loading-text">載入資料集 manifest 中...</p>
-  </div>
-</div>
 
 </section>
 

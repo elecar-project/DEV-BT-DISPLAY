@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "config": {
+    "umap_n_neighbors": 5,
+    "umap_n_components": 10,
+    "umap_min_dist": 0.0,
+    "umap_random_state": 42,
+    "hdbscan_min_cluster_size": 50,
+    "hdbscan_min_samples": 5,
+    "hdbscan_cluster_selection_method": "leaf",
+    "hdbscan_cluster_selection_epsilon": 0.2
+  },
+  "corpus_sha256": "3f75eed1c946b7c9b131355ddea01abb08170028d71ff1aa15ed33fb1739c17f",
+  "paragraphs": 10492,
+  "unchanged_source_order": true,
+  "initial_and_reduced_labels_separated": true,
+  "outputs_sha256": {
+    "document_topics.csv": "400d8221c78eb6425d336a55509eaeb09b80c22dc87a14a22510fb6c673997da",
+    "final_labels.npy": "83e31d88e58b160c4a8c83a888b37af9d3964afd6d8e0737dd24813461ce820e",
+    "initial_bertopic_labels.npy": "02fc483757073c53af0944e6549489230fa8c311d67f058e5bd86ec81777af9d",
+    "initial_cluster_labels.npy": "ee6ec34e32ad433e594bc40c2b4edff183286481fb8ec076099d8fae1a5daa17",
+    "initial_topic_info.csv": "4a9ae7a6056cbc605d3a1b737bcfcdbf2cc1a652e2bf98178cb2842a834fdaff",
+    "representative_docs.csv": "6a6220f0532a5edcd009a534b464caabb514b3cd532c810f8f6dca7dc3f4a2cf",
+    "stopwords_used.txt": "0a9662d0b88e0a5e9d878d7a7dcfc60cdace6eab6152ad66e6aa6ebe0136be54",
+    "summary.json": "0d9031f67a22a4cd3112473d7c962173e528dbf7ebee157c0f2182f7a48841f1",
+    "topic_info.csv": "5798f1a62cb158425b020b624abeb26705f0e435e8c9510970595d2a718e80e7",
+    "topic_words.csv": "146ccb4d670c59015ef8ee210e86653cb786da2f03b04198708bdc98e374b363",
+    "year_topic_comparison.csv": "e702bbfc5229d4ee26a4ceebc0c670a5f510fa7a6a05bcdffe9615762b5c7cd9",
+    "model/config.json": "89d31f409fc0ee314f9a2214ef8b8f662a8999329b6d80799f98d26200e22f34",
+    "model/ctfidf.safetensors": "239e39e9e8109201d34f86561490b210069c6300b87136a19f6a8a6b52449159",
+    "model/ctfidf_config.json": "e8817fa2edb91e277510aa700f819e1a88e26fb1a9f8b2f9ae3fc6cf6287c60e",
+    "model/topics.json": "d75214825e1d8d57a3b12446fcc7d27fae30bebb049f67e670bbd9f4ad98125e",
+    "model/topic_embeddings.safetensors": "74559b5997c084ea7e8eda75ab3278f2c8783f8a07abd284cb6ef77ef6e67226"
+  }
+}

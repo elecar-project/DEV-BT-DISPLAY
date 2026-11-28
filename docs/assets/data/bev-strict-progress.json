@@ -1,0 +1,511 @@
+{
+  "schema_version": 2,
+  "scope": "reviewed118 selected repl-y best_balance with full follow-up",
+  "source_documents": 118,
+  "usable_documents": 116,
+  "paragraphs": 6317,
+  "needs_review": 31,
+  "run_output": "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2",
+  "nodes": {
+    "review": {
+      "state": "complete",
+      "status": "已完成",
+      "label": "BEV 名單（118）",
+      "reason": "已套用使用者匯出的確認選擇，並核對本輪 118 份來源。",
+      "detail": "67 個核對項目：33 採推薦、34 維持。能源仍不明的來源不自動納入；兩筆文本對照依選擇保留。",
+      "fill": "#d5e8d4",
+      "stroke": "#82b366",
+      "sources": [
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/scope_decision.json"
+      ]
+    },
+    "energy": {
+      "state": "complete",
+      "status": "已完成",
+      "label": "沿用 DB 車型口徑",
+      "reason": "依使用者確認，保留目前 DB 的研究車型口徑，套用已確認的能源修正。",
+      "detail": "本輪共 118 份納入、31 份仍待能源確認、10 份依覆核排除、275 份沿用 DB 未納入。沒有新增 SUV 影片。",
+      "fill": "#d5e8d4",
+      "stroke": "#82b366",
+      "sources": [
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/screening_inventory.csv"
+      ]
+    },
+    "subset": {
+      "state": "complete",
+      "status": "已完成",
+      "label": "BEV 嚴格子集",
+      "reason": "118 份原文中有 116 份可建模，共 6,317 段共同嚴格段落。",
+      "detail": "來源索引 282、301 無有效 orig 嚴格段落；原文仍保留。不依舊 video_id 去重。",
+      "fill": "#fff2cc",
+      "stroke": "#d6b656",
+      "sources": [
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/data/validation.json"
+      ]
+    },
+    "version": {
+      "state": "complete",
+      "status": "已完成",
+      "label": "repl-y（嚴格段落）",
+      "reason": "沿用已選定的 repl-y，以同一批共同嚴格段落與語意向量建立 BEV 模型。",
+      "detail": "Brand／Model 仍進入向量輸入；主題詞階段額外排除 brand、model。",
+      "fill": "#fff2cc",
+      "stroke": "#d6b656",
+      "sources": [
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/data/validation.json"
+      ]
+    },
+    "model": {
+      "state": "complete",
+      "status": "已完成",
+      "label": "repl-y・BEV",
+      "reason": "已選用 repl-y／BEV 最佳平衡候選接續後續驗證。",
+      "detail": "初始主題 38；auto 後 31；noise ratio 26.63%；最大主題比例 15.51%。\n不同模型 topic 編號不直接等同。",
+      "fill": "#f8cecc",
+      "stroke": "#b85450",
+      "sources": [
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/models/repl-y/best_balance/validation.json"
+      ]
+    },
+    "stop": {
+      "state": "complete",
+      "status": "已完成",
+      "label": "repl-y",
+      "reason": "已套用共同 170 詞、英文停用詞及 brand、model。",
+      "detail": "其他前處理版本的補驗保留對應停用詞差異。",
+      "fill": "#dae8fc",
+      "stroke": "#6c8ebf",
+      "sources": [
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/models/repl-y/best_balance/stopwords_used.txt"
+      ]
+    },
+    "search": {
+      "state": "complete",
+      "status": "已完成",
+      "label": "聯合搜尋",
+      "reason": "已完成 2,520＋13,440 組聯合搜尋，以及前十組各五種子，共 50 次檢查。",
+      "detail": "另完成 A03 的 21 組 min_cluster_size 敏感度；min_samples 明定為 5。模型初始分群與 auto 合併結果分開報告。",
+      "fill": "#e1d5e7",
+      "stroke": "#9673a6",
+      "sources": [
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/search/repl-y/validation.json"
+      ]
+    },
+    "strategies": {
+      "state": "complete",
+      "status": "已完成",
+      "label": "三策略",
+      "reason": "三種策略模型與基準模型均已產出並通過核對。",
+      "detail": "最低雜訊：初始 2／合併後 2 主題；雜訊 0.00%；最大主題 99.11%\n最多主題：初始 43／合併後 8 主題；雜訊 33.34%；最大主題 51.86%\n最佳平衡：初始 38／合併後 31 主題；雜訊 26.63%；最大主題 15.51%",
+      "fill": "#d5e8d4",
+      "stroke": "#82b366",
+      "sources": [
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/model_comparison.csv"
+      ]
+    },
+    "naming": {
+      "state": "complete",
+      "status": "已完成",
+      "label": "主模型・命名50次",
+      "reason": "31 個主題各完成 50 次新命名，共 1,550 次，詞面與語意一致性分開統計。",
+      "detail": "沿用 OpenRouter openai/gpt-5.5、相同 Prompt 與代表文本規則。這是命名一致性，不是分群穩定性。",
+      "fill": "#d5e8d4",
+      "stroke": "#82b366",
+      "sources": [
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/llm50/validation.json",
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/llm50/semantic_validation.json"
+      ]
+    },
+    "comparison": {
+      "state": "complete",
+      "status": "已完成",
+      "label": "範圍對照",
+      "reason": "已完成全資料共同主題空間的 BEV 占比，以及 BEV 最佳平衡模型的語意中心對照。",
+      "detail": "BEV 與全資料樣本重疊；其他來源不等於全數已確認非 BEV。同號 topic 不直接對齊。",
+      "fill": "#d5e8d4",
+      "stroke": "#82b366",
+      "sources": [
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/shared-space/validation.json",
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/comparisons/best_balance/validation.json"
+      ]
+    },
+    "year-datasets": {
+      "state": "complete",
+      "status": "已完成",
+      "label": "BEV 嚴格年份分組",
+      "reason": "已建立四種切點、八份年份分組。",
+      "detail": "每種切點的兩段均合計 6,317 段，不能跨切點重複加總。",
+      "fill": "#fff2cc",
+      "stroke": "#d6b656",
+      "sources": [
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/years/data_validation.json"
+      ]
+    },
+    "cut-20-before": {
+      "state": "complete",
+      "status": "已完成",
+      "label": "2020 前・BEV",
+      "reason": "2,074 段、48 份有效原文。",
+      "detail": "沿用原分析年份與既有來源例外。",
+      "fill": "#fff2cc",
+      "stroke": "#d6b656",
+      "sources": [
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/years/2020-before/data/validation.json"
+      ]
+    },
+    "year-params-20-before": {
+      "state": "complete",
+      "status": "已完成",
+      "label": "2020 前",
+      "reason": "已完成此年代的 15,960 組搜尋、50 次種子檢查與三策略模型。",
+      "detail": "沿用參數模型與另外調參模型分開保存。",
+      "fill": "#d5e8d4",
+      "stroke": "#82b366",
+      "sources": [
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/years/2020-before/search/repl-y/validation.json"
+      ]
+    },
+    "year-before": {
+      "state": "complete",
+      "status": "已完成",
+      "label": "2020 前",
+      "reason": "已在選定的 BEV 主模型共同主題空間完成年代占比。",
+      "detail": "包含 noise 分母與影片等權重；另有此年代獨立模型補驗。",
+      "fill": "#d5e8d4",
+      "stroke": "#82b366",
+      "sources": [
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/shared-years/validation.json"
+      ]
+    },
+    "cut-20-after": {
+      "state": "complete",
+      "status": "已完成",
+      "label": "2020 後・BEV",
+      "reason": "4,243 段、68 份有效原文。",
+      "detail": "沿用原分析年份與既有來源例外。",
+      "fill": "#fff2cc",
+      "stroke": "#d6b656",
+      "sources": [
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/years/2020-after/data/validation.json"
+      ]
+    },
+    "year-params-20-after": {
+      "state": "complete",
+      "status": "已完成",
+      "label": "2020 後",
+      "reason": "已完成此年代的 15,960 組搜尋、50 次種子檢查與三策略模型。",
+      "detail": "沿用參數模型與另外調參模型分開保存。",
+      "fill": "#d5e8d4",
+      "stroke": "#82b366",
+      "sources": [
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/years/2020-after/search/repl-y/validation.json"
+      ]
+    },
+    "year-after": {
+      "state": "complete",
+      "status": "已完成",
+      "label": "2020 後",
+      "reason": "已在選定的 BEV 主模型共同主題空間完成年代占比。",
+      "detail": "包含 noise 分母與影片等權重；另有此年代獨立模型補驗。",
+      "fill": "#d5e8d4",
+      "stroke": "#82b366",
+      "sources": [
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/shared-years/validation.json"
+      ]
+    },
+    "cut-18-before": {
+      "state": "complete",
+      "status": "已完成",
+      "label": "2018 前・BEV",
+      "reason": "1,311 段、36 份有效原文。",
+      "detail": "沿用原分析年份與既有來源例外。",
+      "fill": "#fff2cc",
+      "stroke": "#d6b656",
+      "sources": [
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/years/2018-before/data/validation.json"
+      ]
+    },
+    "validation-18-before": {
+      "state": "complete",
+      "status": "已完成",
+      "label": "2018 前",
+      "reason": "已完成此切點的共同主題空間占比與獨立年代模型補驗。",
+      "detail": "不直接以獨立模型的相同 topic 編號比較年代。",
+      "fill": "#d5e8d4",
+      "stroke": "#82b366",
+      "sources": [
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/shared-years/validation.json",
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/years/2018-before/models/repl-y/inherited-main/validation.json"
+      ]
+    },
+    "cut-18-after": {
+      "state": "complete",
+      "status": "已完成",
+      "label": "2018 後・BEV",
+      "reason": "5,006 段、80 份有效原文。",
+      "detail": "沿用原分析年份與既有來源例外。",
+      "fill": "#fff2cc",
+      "stroke": "#d6b656",
+      "sources": [
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/years/2018-after/data/validation.json"
+      ]
+    },
+    "validation-18-after": {
+      "state": "complete",
+      "status": "已完成",
+      "label": "2018 後",
+      "reason": "已完成此切點的共同主題空間占比與獨立年代模型補驗。",
+      "detail": "不直接以獨立模型的相同 topic 編號比較年代。",
+      "fill": "#d5e8d4",
+      "stroke": "#82b366",
+      "sources": [
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/shared-years/validation.json",
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/years/2018-after/models/repl-y/inherited-main/validation.json"
+      ]
+    },
+    "cut-19-before": {
+      "state": "complete",
+      "status": "已完成",
+      "label": "2019 前・BEV",
+      "reason": "1,572 段、41 份有效原文。",
+      "detail": "沿用原分析年份與既有來源例外。",
+      "fill": "#fff2cc",
+      "stroke": "#d6b656",
+      "sources": [
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/years/2019-before/data/validation.json"
+      ]
+    },
+    "validation-19-before": {
+      "state": "complete",
+      "status": "已完成",
+      "label": "2019 前",
+      "reason": "已完成此切點的共同主題空間占比與獨立年代模型補驗。",
+      "detail": "不直接以獨立模型的相同 topic 編號比較年代。",
+      "fill": "#d5e8d4",
+      "stroke": "#82b366",
+      "sources": [
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/shared-years/validation.json",
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/years/2019-before/models/repl-y/inherited-main/validation.json"
+      ]
+    },
+    "cut-19-after": {
+      "state": "complete",
+      "status": "已完成",
+      "label": "2019 後・BEV",
+      "reason": "4,745 段、75 份有效原文。",
+      "detail": "沿用原分析年份與既有來源例外。",
+      "fill": "#fff2cc",
+      "stroke": "#d6b656",
+      "sources": [
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/years/2019-after/data/validation.json"
+      ]
+    },
+    "validation-19-after": {
+      "state": "complete",
+      "status": "已完成",
+      "label": "2019 後",
+      "reason": "已完成此切點的共同主題空間占比與獨立年代模型補驗。",
+      "detail": "不直接以獨立模型的相同 topic 編號比較年代。",
+      "fill": "#d5e8d4",
+      "stroke": "#82b366",
+      "sources": [
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/shared-years/validation.json",
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/years/2019-after/models/repl-y/inherited-main/validation.json"
+      ]
+    },
+    "cut-21-before": {
+      "state": "complete",
+      "status": "已完成",
+      "label": "2021 前・BEV",
+      "reason": "3,268 段、61 份有效原文。",
+      "detail": "沿用原分析年份與既有來源例外。",
+      "fill": "#fff2cc",
+      "stroke": "#d6b656",
+      "sources": [
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/years/2021-before/data/validation.json"
+      ]
+    },
+    "validation-21-before": {
+      "state": "complete",
+      "status": "已完成",
+      "label": "2021 前",
+      "reason": "已完成此切點的共同主題空間占比與獨立年代模型補驗。",
+      "detail": "不直接以獨立模型的相同 topic 編號比較年代。",
+      "fill": "#d5e8d4",
+      "stroke": "#82b366",
+      "sources": [
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/shared-years/validation.json",
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/years/2021-before/models/repl-y/inherited-main/validation.json"
+      ]
+    },
+    "cut-21-after": {
+      "state": "complete",
+      "status": "已完成",
+      "label": "2021 後・BEV",
+      "reason": "3,049 段、55 份有效原文。",
+      "detail": "沿用原分析年份與既有來源例外。",
+      "fill": "#fff2cc",
+      "stroke": "#d6b656",
+      "sources": [
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/years/2021-after/data/validation.json"
+      ]
+    },
+    "validation-21-after": {
+      "state": "complete",
+      "status": "已完成",
+      "label": "2021 後",
+      "reason": "已完成此切點的共同主題空間占比與獨立年代模型補驗。",
+      "detail": "不直接以獨立模型的相同 topic 編號比較年代。",
+      "fill": "#d5e8d4",
+      "stroke": "#82b366",
+      "sources": [
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/shared-years/validation.json",
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/years/2021-after/models/repl-y/inherited-main/validation.json"
+      ]
+    },
+    "independent": {
+      "state": "complete",
+      "status": "已完成",
+      "label": "獨立建模補驗",
+      "reason": "八份年代沿用參數模型、兩主要年代各三份調參模型均已完成。",
+      "detail": "共 14 份年代模型；語意對照為多對一中心比對，未假定主題編號相同。",
+      "fill": "#d5e8d4",
+      "stroke": "#82b366",
+      "sources": [
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/years/data_validation.json"
+      ]
+    },
+    "segment-datasets": {
+      "state": "complete",
+      "status": "已完成",
+      "label": "BEV 分段驗證",
+      "reason": "四版獨立嚴格分段與 repl-y 寬鬆分段皆使用同一 118 份來源。",
+      "detail": "strict-independent／orig：6,410 段、116 份有效原文\nstrict-independent／del：6,335 段、116 份有效原文\nstrict-independent／repl：6,418 段、116 份有效原文\nstrict-independent／repl-y：6,418 段、116 份有效原文\nloose／repl-y：3,379 段、118 份有效原文",
+      "fill": "#fff2cc",
+      "stroke": "#d6b656",
+      "sources": [
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/segmentation/data_validation.json"
+      ]
+    },
+    "input-independent-segments": {
+      "state": "complete",
+      "status": "已完成",
+      "label": "各版獨立嚴格分段",
+      "reason": "方式二各版自行從全文轉換與分段，不套用四版共同排除。",
+      "detail": "strict-independent／orig：6,410 段、116 份有效原文\nstrict-independent／del：6,335 段、116 份有效原文\nstrict-independent／repl：6,418 段、116 份有效原文\nstrict-independent／repl-y：6,418 段、116 份有效原文\nloose／repl-y：3,379 段、118 份有效原文",
+      "fill": "#fff2cc",
+      "stroke": "#d6b656",
+      "sources": [
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/segmentation/data_validation.json"
+      ]
+    },
+    "test-independent-segments": {
+      "state": "complete",
+      "status": "已完成",
+      "label": "方式二",
+      "reason": "orig／del／repl／repl-y 四份獨立分段模型皆完成。",
+      "detail": "均沿用所選 BEV 主模型參數，以比較完整前處理與分段流程。",
+      "fill": "#d5e8d4",
+      "stroke": "#82b366",
+      "sources": [
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/segmentation/strict-independent/orig/models/orig/inherited-main/validation.json",
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/segmentation/strict-independent/del/models/del/inherited-main/validation.json",
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/segmentation/strict-independent/repl/models/repl/inherited-main/validation.json",
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/segmentation/strict-independent/repl-y/models/repl-y/inherited-main/validation.json"
+      ]
+    },
+    "other-versions": {
+      "state": "complete",
+      "status": "已完成",
+      "label": "四版補驗",
+      "reason": "已完成方式二的 orig／del／repl／repl-y 四版補驗。",
+      "detail": "主分析仍為 repl-y；其他版本未另外追加完整參數搜尋。",
+      "fill": "#d5e8d4",
+      "stroke": "#82b366",
+      "sources": [
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/segmentation/strict-independent/orig/models/orig/inherited-main/validation.json",
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/segmentation/strict-independent/del/models/del/inherited-main/validation.json",
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/segmentation/strict-independent/repl/models/repl/inherited-main/validation.json",
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/segmentation/strict-independent/repl-y/models/repl-y/inherited-main/validation.json"
+      ]
+    },
+    "input-loose": {
+      "state": "complete",
+      "status": "已完成",
+      "label": "相同來源・寬鬆分段",
+      "reason": "118 份原文共 3,379 段；含 118 段過短、28 段過長。",
+      "detail": "保留寬鬆規則允許的短尾段及過長單句，不另套嚴格長度篩選。",
+      "fill": "#fff2cc",
+      "stroke": "#d6b656",
+      "sources": [
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/segmentation/data_validation.json"
+      ]
+    },
+    "test-loose": {
+      "state": "complete",
+      "status": "已完成",
+      "label": "寬鬆分段",
+      "reason": "已完成同一來源的 repl-y 寬鬆分段模型。",
+      "detail": "與共同嚴格及方式二嚴格模型分開比較。",
+      "fill": "#d5e8d4",
+      "stroke": "#82b366",
+      "sources": [
+        "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/segmentation/loose/repl-y/models/repl-y/inherited-main/validation.json"
+      ]
+    },
+    "stage-1": {
+      "state": "stage",
+      "reason": "已完成 21 組 min_cluster_size 敏感度；min_samples 明定為 5。",
+      "detail": "本輪 118 份來源，沿用現有 DB 車型口徑。"
+    },
+    "stage-14": {
+      "state": "stage",
+      "reason": "已完成 2,520＋13,440 組聯合搜尋與 50 次候選種子檢查。",
+      "detail": "本輪 118 份來源，沿用現有 DB 車型口徑。"
+    },
+    "stage-28": {
+      "state": "stage",
+      "reason": "共同 170 詞加英文停用詞；repl-y 額外排除 brand、model。",
+      "detail": "本輪 118 份來源，沿用現有 DB 車型口徑。"
+    },
+    "stage-46": {
+      "state": "stage",
+      "reason": "基準與三策略模型均已完成；策略依初始分群選取，合併後結果另列。",
+      "detail": "本輪 118 份來源，沿用現有 DB 車型口徑。"
+    },
+    "stage-47": {
+      "state": "stage",
+      "reason": "選定 repl-y／BEV 最佳平衡，31 個合併後主題；每主題 50 次新命名另列。",
+      "detail": "本輪 118 份來源，沿用現有 DB 車型口徑。"
+    },
+    "stage-70": {
+      "state": "stage",
+      "reason": "同一 BEV 主模型的年份占比為主；八份獨立年代與兩主要年代調參作補驗。",
+      "detail": "本輪 118 份來源，沿用現有 DB 車型口徑。"
+    },
+    "stage-84": {
+      "state": "stage",
+      "reason": "與全資料比較範圍，兩組來源重疊，不作獨立樣本或因果解讀。",
+      "detail": "本輪 118 份來源，沿用現有 DB 車型口徑。"
+    },
+    "stage-88": {
+      "state": "stage",
+      "reason": "2018／2019／2021 替代切點，各自分割同一嚴格母資料。",
+      "detail": "本輪 118 份來源，沿用現有 DB 車型口徑。"
+    },
+    "stage-95": {
+      "state": "stage",
+      "reason": "方式二四版嚴格與主版本寬鬆，使用相同原始來源，分開記錄樣本數。",
+      "detail": "本輪 118 份來源，沿用現有 DB 車型口徑。"
+    },
+    "stage-98": {
+      "state": "stage",
+      "reason": "已補方式二四版模型；主版本仍為 repl-y，不另預設其他版完整搜尋。",
+      "detail": "本輪 118 份來源，沿用現有 DB 車型口徑。"
+    }
+  },
+  "full_hyperparameter_search_executed": true,
+  "naming_completed": 1550,
+  "naming_total": 1550,
+  "no_new_LLM_calls": false
+}

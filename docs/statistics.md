@@ -7,39 +7,26 @@ description: 廠商與影片統計、廠商銷售量圖表、充電設施銷售�
 
 <div class="statistics-tabs" role="tablist" aria-label="數據頁內容" hidden>
   <button id="statistics-tab-media" type="button" role="tab" aria-selected="true" aria-controls="statistics-panel-media">廠商/影片統計</button>
+  <button id="statistics-tab-video-data" type="button" role="tab" aria-selected="false" aria-controls="statistics-panel-video-data" tabindex="-1">影片資料量統計</button>
   <button id="statistics-tab-manufacturers" type="button" role="tab" aria-selected="false" tabindex="-1" aria-controls="statistics-panel-manufacturers">廠商/銷售量圖表</button>
   <button id="statistics-tab-charging" type="button" role="tab" aria-selected="false" aria-controls="statistics-panel-charging" tabindex="-1">電動樁/銷售量圖表</button>
   <button id="statistics-tab-charging-states" type="button" role="tab" aria-selected="false" aria-controls="statistics-panel-charging-states" tabindex="-1">電動樁/洲分布圖</button>
 </div>
 
 <section id="statistics-panel-media" class="statistics-panel" role="tabpanel" aria-labelledby="statistics-tab-media" data-statistics-panel="media" tabindex="0">
-<header class="data-section-heading"><h2 id="media-statistics-title">廠商/影片統計</h2></header>
-<div class="media-statistics-controls">
-  <div class="charging-field"><label for="media-statistics-scope">統計範圍</label><select id="media-statistics-scope" disabled><option value="all">全部 DB 影片（457）</option><option value="phase1-removed">排除第一期（454）</option><option value="retained">納入文本（434）</option></select></div>
-  <p id="media-statistics-coverage" class="data-source"></p>
-</div>
-<dl id="media-statistics-summary" class="charging-summary"></dl>
 <div class="media-statistics-tabs" role="tablist" aria-label="影片統計分類" hidden>
   <button id="media-tab-models" type="button" role="tab" aria-selected="true" aria-controls="media-models">廠商/型號</button>
   <button id="media-tab-years" type="button" role="tab" aria-selected="false" aria-controls="media-years" tabindex="-1">各年份統計</button>
   <button id="media-tab-duration" type="button" role="tab" aria-selected="false" aria-controls="media-duration" tabindex="-1">影片長度統計</button>
 </div>
-<section id="media-models" class="media-statistics-panel" data-media-panel="models" role="tabpanel" aria-labelledby="media-tab-models" tabindex="0">
-  <div class="media-model-controls">
+<div class="media-statistics-controls">
+  <div class="charging-field"><label for="media-statistics-scope">統計範圍</label><select id="media-statistics-scope" disabled><option value="all">全部 DB 影片（457）</option><option value="phase1-removed">DB 排除第一期（454）</option><option value="retained" selected>DB 納入文本（434）</option></select></div>
+  <div class="media-model-controls" data-media-controls="models">
     <div class="charging-field"><label for="media-model-coverage">型號範圍</label><select id="media-model-coverage" disabled><option value="with-videos">有影片的型號群組</option><option value="all">全部 DB 型號群組</option></select></div>
-    <div class="charging-field"><label for="media-model-search">搜尋廠商或型號</label><input id="media-model-search" type="search" placeholder="例如 BMW、Ioniq" disabled></div>
     <div class="charging-field"><label for="media-brand-sort">排序</label><select id="media-brand-sort" disabled><option value="name">廠商名稱</option><option value="models">型號數由多到少</option><option value="videos">影片數由多到少</option></select></div>
+    <div class="charging-field media-search-field"><label for="media-model-search">搜尋廠商或型號</label><input id="media-model-search" type="search" placeholder="例如 BMW、Ioniq" disabled></div>
   </div>
-  <p class="data-source">型號以影片對應的車款群組計數，同款跨年份與版本只計一次。混合包含 HEV、PHEV；兼有混合與純電版本的車款會列入兩類，合計則去重。點選數量查看明細。</p>
-  <p id="media-model-status" class="data-source" role="status"></p>
-  <div id="media-manufacturer-table"></div>
-</section>
-<section id="media-years" class="media-statistics-panel" data-media-panel="years" role="tabpanel" aria-labelledby="media-tab-years" tabindex="0">
-  <p class="data-source">依影片上傳年份統計；點選影片數查看影片清單，點選廠商數查看按廠商分組的影片表格。</p>
-  <div id="media-year-table"></div>
-</section>
-<section id="media-duration" class="media-statistics-panel" data-media-panel="duration" role="tabpanel" aria-labelledby="media-tab-duration" tabindex="0">
-  <form id="media-duration-form" class="media-duration-controls">
+  <form id="media-duration-form" class="media-duration-controls" data-media-controls="duration" hidden>
     <div class="charging-field"><label for="media-duration-mode">分組方式</label><select id="media-duration-mode" disabled><option value="fixed">固定秒數間隔</option><option value="custom">自訂秒數分界</option></select></div>
     <div class="charging-field" id="media-duration-width-field"><label for="media-duration-width">每組秒數</label><input id="media-duration-width" type="number" min="1" max="86400" step="1" value="300" required disabled></div>
     <div class="charging-field" id="media-duration-cuts-field" hidden><label for="media-duration-cuts">分界秒數（以逗號分隔）</label><input id="media-duration-cuts" type="text" value="60, 180, 300, 600, 1200, 1800, 3600" disabled></div>
@@ -47,36 +34,38 @@ description: 廠商與影片統計、廠商銷售量圖表、充電設施銷售�
     <div class="charging-field"><label for="media-duration-max">秒數上限（含）</label><input id="media-duration-max" type="number" min="0" max="86400" step="1" placeholder="不限制" disabled></div>
     <button type="submit" disabled>套用分組</button>
   </form>
+</div>
+<dl id="media-statistics-summary" class="charging-summary"></dl>
+<section id="media-models" class="media-statistics-panel" data-media-panel="models" role="tabpanel" aria-labelledby="media-tab-models" tabindex="0">
+  <p id="media-model-status" class="media-visually-hidden" role="status"></p>
+  <div id="media-manufacturer-table"></div>
+</section>
+<section id="media-years" class="media-statistics-panel" data-media-panel="years" role="tabpanel" aria-labelledby="media-tab-years" tabindex="0">
+  <p class="data-source">依影片上傳年份統計；點選影片數查看影片清單，點選廠商數查看按廠商分組的影片表格。</p>
+  <div id="media-year-table"></div>
+</section>
+<section id="media-duration" class="media-statistics-panel" data-media-panel="duration" role="tabpanel" aria-labelledby="media-tab-duration" tabindex="0">
   <p id="media-duration-error" class="error-text" role="alert" hidden></p>
-  <p class="data-source">區間含下界、不含上界，例如 0–299 秒與 300–599 秒；只列出有影片的區間。長度未記錄的影片另列。</p>
+  <p class="data-source">依 DB 影片秒數分組，區間含下界、不含上界，例如 0 至未滿 300 秒、300 至未滿 600 秒。上下限篩選皆含輸入值，只列出有影片的區間；長度缺值另列。</p>
   <p id="media-duration-status" class="data-source" role="status"></p>
   <div id="media-duration-table"></div>
 </section>
 <div class="chart-actions"><span id="media-statistics-status" role="status">載入影片統計中…</span><button id="media-statistics-retry" type="button" hidden>重新載入</button><a href="{{ '/assets/data/video-statistics.json' | relative_url }}" download>下載影片統計來源 JSON</a></div>
 <details class="data-details"><summary>來源與統計口徑</summary>
+  <p>統計範圍採 DB 影片紀錄：全部 457 筆；排除第一期 3 筆後為 454 筆；再排除第二期 20 筆後，納入文本為 434 筆。廠商、型號、年份及影片清單均隨目前選擇的範圍更新。</p>
+  <p>時長採 DB 原始秒數；大小由 <code>1113_DATA/影片大小與長度統計_ALL454.csv</code> 補入可唯一對應的影片 Bytes，依目前範圍加總。Toyota Crown 的同一檔案對到 DB #400、#401，兩筆大小均保留缺值，避免重複計入；DB 前期 3 部私人影片沒有檔案。<a href="{{ '/assets/data/video-file-report/files-all454.csv' | relative_url }}" download>下載檔案大小對照 CSV</a>。</p>
   <p>來源為 <code>#運行BERTopic整理/ver.5.7_EVcar-URL.db</code>。影片依 DB 的車款群組與廠商關聯統計；型號的混合／純電分類彙整該群組所含型號版本，未逐片推定動力類型。</p>
   <p>「有影片的型號群組」只計目前統計範圍中有影片的車款；「全部 DB 型號群組」另包含尚無影片或未分類的群組，其中 36 個未指定廠商、尚無影片與動力分類的群組另列，未計入廠商家數。兩類都有的型號會在混合、純電欄分別列出，型號與影片合計均依 ID 去重。</p>
   <p>總長度只加總已記錄的影片秒數，缺值不補成零；部分有值時同時標註記錄覆蓋數。總大小只採影片檔案 bytes，1 MB＝1,000,000 bytes，未取得影片大小時顯示「未記錄」。</p>
   <p>DB 有 2 筆型號版本的廠商欄與車款群組歸屬不同，本頁採影片對應的車款群組廠商；保留原始 DB，差異列於下載 JSON。</p>
+  <details><summary>檔案實測與 DB 時長差異（至少 2 秒）</summary><div id="media-measurement-differences"></div></details>
 </details>
 </section>
 
-<section id="statistics-panel-manufacturers" class="statistics-panel" role="tabpanel" aria-labelledby="statistics-tab-manufacturers" data-statistics-panel="manufacturers" tabindex="0">
-<section class="data-section" aria-labelledby="industry-title">
-  <header class="data-section-heading"><h2 id="industry-title">廠商累計與銷售量</h2><span>1991–2024</span></header>
-  <div class="chart-series-groups">
-    <fieldset class="chart-series"><legend>廠商數（左軸）</legend><label><input id="show-manufacturers" type="checkbox" checked><span class="series-dot manufacturers" aria-hidden="true"></span>廠商累計</label></fieldset>
-    <fieldset class="chart-series chart-sales-series"><legend>銷售量（右軸：千）</legend><label><input id="show-hev" type="checkbox" checked><span class="series-dot hev" aria-hidden="true"></span>混合（HEV）</label><label><input id="show-phev" type="checkbox" checked><span class="series-dot phev" aria-hidden="true"></span>插電混合（PHEV）</label><label><input id="show-ev" type="checkbox" checked><span class="series-dot ev" aria-hidden="true"></span>純電（EV）</label><label><input id="show-hybrid" type="checkbox"><span class="series-dot hybrid" aria-hidden="true"></span>Hybrid（HEV＋PHEV）</label><label><input id="show-sales" type="checkbox"><span class="series-dot sales" aria-hidden="true"></span>總銷售量</label></fieldset>
-    <label class="chart-stage-toggle"><input id="show-stages" type="checkbox" checked>階段標記</label>
-  </div>
-  <div id="industry-chart" class="industry-chart" role="img" aria-label="1991 至 2024 年廠商累計與銷售量雙軸折線圖；左軸為廠商累計，右軸為銷售量千單位"><p class="loading-text">載入圖表中…</p></div>
-  <div class="chart-stages"><span><b>1991–1998</b>孵化階段</span><span><b>1999–2007</b>企業數量起飛前階段</span><span><b>2008–2019</b>銷售量起飛前階段</span><span><b>2020–2024</b>成長期</span></div>
-  <div class="chart-actions"><a href="{{ '/assets/data/manufacturers-sales.csv' | relative_url }}" download>下載圖表數據 CSV</a><button id="chart-svg" type="button">下載 SVG</button><button id="chart-png" type="button">下載 PNG</button><span id="chart-status" role="status"></span></div>
-</section>
-
+<section id="statistics-panel-video-data" class="statistics-panel" role="tabpanel" aria-labelledby="statistics-tab-video-data" data-statistics-panel="video-data" tabindex="0">
 <section class="data-section" aria-labelledby="text-counts">
 <h2 id="text-counts">資料量統計</h2>
-<div class="run-summary data-summary"><div class="run-stat"><strong>454</strong><span>原始逐字稿／份</span></div><div class="run-stat"><strong>434</strong><span>主要分析原文／份</span></div><div class="run-stat"><strong>31,883</strong><span>全年 orig 單句／筆</span></div><div class="run-stat"><strong>11,136</strong><span>全年 orig 寬鬆<a class="note-ref" href="#segmentation-note" aria-label="查看寬鬆與嚴格分段說明">*</a>段落/筆</span></div></div>
+<div class="run-summary data-summary"><div class="run-stat data-original-count"><strong>454</strong><span>原始逐字稿／份</span></div><div class="run-stat"><strong>434</strong><span>主要分析原文／份</span></div><div class="run-stat"><strong>31,883</strong><span>全年 orig 單句／筆</span></div><div class="run-stat"><strong>11,136</strong><span>全年 orig 寬鬆<a class="note-ref" href="#segmentation-note" aria-label="查看寬鬆與嚴格分段說明">*</a>段落/筆</span></div></div>
 <p class="data-source">下表直接計數 Arrow 資料。不同版本可能包含同一份原文；單句與段落分開統計。「tok」為單句，含「para」為段落；部分舊實驗頁標為句數，本頁依實際欄位區分。</p>
 <div class="table-scroll"><table class="data-counts-table"><thead><tr><th scope="col">資料範圍</th><th scope="col">前處理</th><th scope="col">原文/份</th><th scope="col">單句/筆(tok)</th><th scope="col">寬鬆<a class="note-ref" href="#segmentation-note" aria-label="查看寬鬆與嚴格分段說明">*</a>段落/筆(tok_para12-80)</th></tr></thead><tbody class="scope-group"><tr><th scope="rowgroup" rowspan="3">全年</th><td class="preprocess-label">orig(原始資料)</td><td class="count-number">434</td><td class="count-number">31,883</td><td class="count-number">11,136</td></tr><tr><td class="preprocess-label">del(刪除廠商/品牌)</td><td class="count-number">434</td><td class="count-number">31,474</td><td class="count-number">10,945</td></tr><tr><td class="preprocess-label">repl(替換廠商/品牌)</td><td class="count-number">434</td><td class="count-number">31,503</td><td class="count-number">10,978</td></tr></tbody><tbody class="scope-group"><tr><th scope="rowgroup" rowspan="3">600–2159 秒</th><td class="preprocess-label">orig(原始資料)</td><td class="count-number">103</td><td class="count-number">14,461</td><td class="count-number">5,016</td></tr><tr><td class="preprocess-label">del(刪除廠商/品牌)</td><td class="count-number">103</td><td class="count-number">14,266</td><td class="count-number">4,913</td></tr><tr><td class="preprocess-label">repl(替換廠商/品牌)</td><td class="count-number">103</td><td class="count-number">14,276</td><td class="count-number">4,925</td></tr></tbody><tbody class="scope-group"><tr><th scope="rowgroup" rowspan="3">廠商去頭尾各 5 家</th><td class="preprocess-label">orig(原始資料)</td><td class="count-number">237</td><td class="count-number">18,792</td><td class="count-number">6,547</td></tr><tr><td class="preprocess-label">del(刪除廠商/品牌)</td><td class="count-number">237</td><td class="count-number">18,538</td><td class="count-number">6,411</td></tr><tr><td class="preprocess-label">repl(替換廠商/品牌)</td><td class="count-number">237</td><td class="count-number">18,554</td><td class="count-number">6,428</td></tr></tbody></table></div>
 <details class="data-details"><summary>資料版本差異</summary><ul>
@@ -97,6 +86,20 @@ description: 廠商與影片統計、廠商銷售量圖表、充電設施銷售�
   <section><h3>嚴格分段會篩除不合範圍的片段</h3><p>全年寬鬆段落有 <strong>490</strong> 筆不在 12–80 字詞內（391 筆過短、99 筆過長）；嚴格版為 0 筆。</p><p>嚴格版拆分長句並捨棄無法組成有效段落的片段，<code>word_count</code> 合計減少 <strong>960</strong>，並有 <strong>2 份原文</strong> 沒有留下有效段落，因此模型可用原文為 432 份。</p></section>
 </div>
 <details class="data-details"><summary>分段規則與未留下有效段落的原文</summary><p>重現程式：<code>#B1-4【資料清理與切分】(v0.4.1-0.4.4)/#B4(v0.4.4.0)TXT-tok【切句子】_V0(exe)/tokenize_hf_dataset.py</code>；兩種規則皆使用 <code>min_words=12</code>、<code>max_words=80</code>、<code>max_sentences=3</code>，差別為 <code>build_paragraphs</code> 與 <code>build_paragraphs_strict</code>。</p><ul><li>Mercedes Benz The All Electric EQE; This is for all senses (2160p 25fps AV1 128kbit AAC)</li><li>Mitsubishi Mitsubishi i MiEV electric car in Vancouver Part 7 (180p 30fps H264 96kbit AAC)</li></ul></details>
+</section>
+</section>
+
+<section id="statistics-panel-manufacturers" class="statistics-panel" role="tabpanel" aria-labelledby="statistics-tab-manufacturers" data-statistics-panel="manufacturers" tabindex="0">
+<section class="data-section" aria-labelledby="industry-title">
+  <header class="data-section-heading"><h2 id="industry-title">廠商累計與銷售量</h2><span>1991–2024</span></header>
+  <div class="chart-series-groups">
+    <fieldset class="chart-series"><legend>廠商數（左軸）</legend><label><input id="show-manufacturers" type="checkbox" checked><span class="series-dot manufacturers" aria-hidden="true"></span>廠商累計</label></fieldset>
+    <fieldset class="chart-series chart-sales-series"><legend>銷售量（右軸：千）</legend><label><input id="show-hev" type="checkbox" checked><span class="series-dot hev" aria-hidden="true"></span>混合（HEV）</label><label><input id="show-phev" type="checkbox" checked><span class="series-dot phev" aria-hidden="true"></span>插電混合（PHEV）</label><label><input id="show-ev" type="checkbox" checked><span class="series-dot ev" aria-hidden="true"></span>純電（EV）</label><label><input id="show-hybrid" type="checkbox"><span class="series-dot hybrid" aria-hidden="true"></span>Hybrid（HEV＋PHEV）</label><label><input id="show-sales" type="checkbox"><span class="series-dot sales" aria-hidden="true"></span>總銷售量</label></fieldset>
+    <label class="chart-stage-toggle"><input id="show-stages" type="checkbox" checked>階段標記</label>
+  </div>
+  <div id="industry-chart" class="industry-chart" role="img" aria-label="1991 至 2024 年廠商累計與銷售量雙軸折線圖；左軸為廠商累計，右軸為銷售量千單位"><p class="loading-text">載入圖表中…</p></div>
+  <div class="chart-stages"><span><b>1991–1998</b>孵化階段</span><span><b>1999–2007</b>企業數量起飛前階段</span><span><b>2008–2019</b>銷售量起飛前階段</span><span><b>2020–2024</b>成長期</span></div>
+  <div class="chart-actions"><a href="{{ '/assets/data/manufacturers-sales.csv' | relative_url }}" download>下載圖表數據 CSV</a><button id="chart-svg" type="button">下載 SVG</button><button id="chart-png" type="button">下載 PNG</button><span id="chart-status" role="status"></span></div>
 </section>
 </section>
 
@@ -137,20 +140,26 @@ description: 廠商與影片統計、廠商銷售量圖表、充電設施銷售�
 <section class="data-section" aria-labelledby="charging-region-title">
   <header class="data-section-heading"><h2 id="charging-region-title">州別充電設施</h2><span>50 州＋華盛頓特區</span></header>
   <p class="data-source">使用歷史總表的公共與私人非住宅設施。銷售量原檔只有全美數字，地圖不推估各州銷售量。</p>
-  <div class="charging-region-controls charging-controls">
-    <div class="charging-field"><label for="charging-map-year">年份</label><select id="charging-map-year" disabled></select></div>
-    <div class="charging-field"><label for="charging-map-metric">地圖與排行指標</label><select id="charging-map-metric" disabled><option value="stations">站點數</option><option value="ports">充電埠數</option><option value="level1">Level 1 埠數</option><option value="level2">Level 2 埠數</option><option value="dc_fast">DC 快充埠數</option><option value="dc_share">DC 快充占比</option></select></div>
-    <div class="charging-field"><label for="charging-state">州／特區</label><select id="charging-state" disabled></select></div>
-  </div>
-  <div class="charging-year-slider"><label for="charging-year-slider">年份軸</label><input id="charging-year-slider" type="range" min="2007" max="2023" value="2023" step="1" disabled><output id="charging-year-output" for="charging-year-slider">2023</output></div>
   <p id="charging-region-status" class="data-source" role="status"></p>
   <button id="charging-region-retry" type="button" hidden>重新載入</button>
-  <dl id="charging-region-summary" class="charging-summary"></dl>
   <div class="charging-region-grid">
-    <section class="charging-chart-card" aria-labelledby="charging-map-title"><h3 id="charging-map-title">州別分布</h3><div id="charging-map" class="charging-map" role="img" aria-label="美國州別充電設施分布圖"></div><button id="charging-map-png" type="button" disabled>下載地圖 PNG</button></section>
-    <section class="charging-chart-card" aria-labelledby="charging-rank-title"><h3 id="charging-rank-title">州別排行 · 前 10 名</h3><div id="charging-rank" class="charging-rank" role="img" aria-label="充電設施州別前十名長條圖"></div></section>
+    <section class="charging-chart-card charging-map-card" aria-labelledby="charging-map-title">
+      <header class="charging-map-heading"><h3 id="charging-map-title">州別分布</h3>
+      <div class="charging-region-controls charging-controls">
+    <div class="charging-field"><label for="charging-map-metric">地圖與排行指標</label><select id="charging-map-metric" disabled><option value="stations">站點數</option><option value="ports">*充電埠數</option><option value="level1">Level 1 埠數</option><option value="level2">Level 2 埠數</option><option value="dc_fast">DC 快充埠數</option><option value="dc_share">DC 快充占比</option></select></div>
+    <div class="charging-field"><label for="charging-state">州／特區</label><select id="charging-state" disabled></select></div>
   </div>
-  <section class="charging-state-detail" aria-labelledby="charging-state-title"><h3 id="charging-state-title">California · CA</h3><div id="charging-state-levels"></div><p id="charging-state-note" class="data-source"></p></section>
+      </header>
+      <div class="charging-year-slider"><label for="charging-year-slider">年份軸</label><input id="charging-year-slider" type="range" min="2007" max="2023" value="2023" step="1" disabled><output id="charging-year-output" for="charging-year-slider">2023</output></div>
+      <div id="charging-map" class="charging-map" role="img" aria-label="美國州別充電設施分布圖"></div>
+      <p id="charging-ports-note" class="charging-ports-note" role="note" tabindex="-1"><strong>*充電埠數</strong>是總數，包含 Level 1、Level 2、DC 快充等類型。</p>
+      <button id="charging-map-png" type="button" disabled>下載地圖 PNG</button>
+    </section>
+    <section class="charging-chart-card charging-region-insights" aria-labelledby="charging-state-title">
+      <div class="charging-state-detail"><h3 id="charging-state-title">California · CA</h3><dl id="charging-state-levels"></dl><dl id="charging-region-summary" class="charging-summary"></dl><p id="charging-state-note" class="data-source" hidden></p></div>
+      <h3 id="charging-rank-title">州別排行 · 前 10 名</h3><div id="charging-rank" class="charging-rank" role="img" aria-label="充電設施州別前十名長條圖"></div>
+    </section>
+  </div>
   <div class="chart-actions"><a href="{{ '/assets/data/charging-states.csv' | relative_url }}" download>下載州別歷年 CSV</a></div>
   <details class="data-details"><summary>州別明細（所選年份）</summary><div id="charging-state-table"></div></details>
 </section>
@@ -166,7 +175,7 @@ description: 廠商與影片統計、廠商銷售量圖表、充電設施銷售�
 
 <noscript><p class="table-note">影片統計、互動圖表與分頁切換需要 JavaScript；可下載影片統計來源 JSON，並閱讀研究文本統計及兩份充電資料 CSV。</p></noscript>
 <script defer src="{{ '/assets/js/statistics-tabs.js?v=20261114-media' | relative_url }}"></script>
-<script defer src="{{ '/assets/js/media-statistics.js?v=20261114' | relative_url }}"></script>
+<script defer src="{{ '/assets/js/media-statistics.js?v=20261126-controls-layout' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/vendor/plotly-3.5.0.min.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/statistics.js?v=20261114-notes' | relative_url }}"></script>
-<script defer src="{{ '/assets/js/charging-statistics.js?v=20261114-notes' | relative_url }}"></script>
+<script defer src="{{ '/assets/js/charging-statistics.js?v=20261117-map-controls' | relative_url }}"></script>

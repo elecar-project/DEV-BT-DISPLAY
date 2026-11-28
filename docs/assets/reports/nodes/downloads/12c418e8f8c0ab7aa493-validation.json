@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "config": {
+    "umap_n_neighbors": 10,
+    "umap_n_components": 15,
+    "umap_min_dist": 0.05,
+    "umap_random_state": 42,
+    "hdbscan_min_cluster_size": 50,
+    "hdbscan_min_samples": null,
+    "hdbscan_cluster_selection_method": "eom",
+    "hdbscan_cluster_selection_epsilon": 0.0
+  },
+  "corpus_sha256": "d9f8339e6e355957d677e19d86f305975de72bd13690236cf75bd6dd007d03d6",
+  "paragraphs": 21460,
+  "unchanged_source_order": true,
+  "initial_and_reduced_labels_separated": true,
+  "outputs_sha256": {
+    "document_topics.csv": "8b44d1a8ce75b36a1d585a6c1f16ad4824899231b024b7ff8471cefabe07e429",
+    "final_labels.npy": "e24875e13b0e979872159cc5baec70d706a684d90717aaf160648797fba90ad1",
+    "initial_bertopic_labels.npy": "e24875e13b0e979872159cc5baec70d706a684d90717aaf160648797fba90ad1",
+    "initial_cluster_labels.npy": "0077f590e56f6db787b2b582992b057f5b0917daecdc233cfc7d4aa4b7c71c43",
+    "initial_topic_info.csv": "3106a9c6279b104405a7391d41d5d06eefc54c7239e1e8730943bb84b45abe5f",
+    "representative_docs.csv": "7736d7f708f5b884ecc2441868bad2be32124714f7f652f5ee858535fdd5ad29",
+    "stopwords_used.txt": "0a9662d0b88e0a5e9d878d7a7dcfc60cdace6eab6152ad66e6aa6ebe0136be54",
+    "summary.json": "8f19fc67ba7f230d32e8911031f302d31fb2081ddad41217a62f3442d28b3503",
+    "topic_info.csv": "3106a9c6279b104405a7391d41d5d06eefc54c7239e1e8730943bb84b45abe5f",
+    "topic_words.csv": "9699522ba8640b491ee4bda283fac28eff5b4f21ed27e61709b8164a525c83b5",
+    "year_topic_comparison.csv": "8f296a889808ed45ba5900e89ffc59ec5303d7b83d1abd5306dec1faa323bcf8",
+    "model/config.json": "89d31f409fc0ee314f9a2214ef8b8f662a8999329b6d80799f98d26200e22f34",
+    "model/ctfidf.safetensors": "43d608fc9c1a58d54ae2858232ca795f8f1e5c387e252792449f0e8b3a371fc5",
+    "model/ctfidf_config.json": "8b8007717eb085b87ba007bd43f4a656ff59db522ef08b09dbc7c9daeb18a3f5",
+    "model/topics.json": "792f3535ecc199ddc80bb1f62f22aad31103129e5d2307f6c359de0fa400475f",
+    "model/topic_embeddings.safetensors": "1f6bd44cd04cd3526d807efc0c6fb59c0208dff1612b8399b9033a8f56e12d29"
+  }
+}

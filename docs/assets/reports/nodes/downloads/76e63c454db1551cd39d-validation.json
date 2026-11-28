@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "topics": 144,
+  "model": "openai/gpt-5.5",
+  "repeats_per_candidate_topic": 1,
+  "clustering_files_unchanged": true,
+  "attempts_recorded": 144,
+  "recorded_cost": 0.22294,
+  "prompt_tokens": 37490,
+  "completion_tokens": 1183,
+  "attempts_without_reported_cost": 0,
+  "unresolved_attempts": 0,
+  "note": "Provider-reported usage from all attempts, including rejected labels; missing usage is unknown, not confirmed zero."
+}

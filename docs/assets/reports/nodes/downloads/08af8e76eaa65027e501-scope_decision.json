@@ -1,0 +1,45 @@
+{
+  "status": "passed",
+  "scope": {
+    "input_sha256": {
+      "1031_DATA/BEV_subset/screening_manifest.csv": "4ef3931a9612bfca6fb99a16ff1a699df6f0901c9bcb813629a2d1e3c7a7d5c1",
+      "1113_DATA/車型與能源分類核對/confirmed-choices.json": "1cd4065400713a67b1a72a0da3703b5c24dfd5b0b46217d490d5e70a6756cfb4",
+      "1113_DATA/DEV-BT-classification-choices.json": "8e79ca1a01241bfbbd08e77825e33afcff828f47226b3d3fbebe81cf48644911",
+      "#運行BERTopic整理/ver.5.7_EVcar-URL.db": "752570f8fa32b0a92f054fb3dcab241e8214e67d215e20e61338c9491bb5fd60",
+      "Result/2026-11-19_full-corpus_strict-v1/data/documents.csv": "bac5351eb5e1dd4efa271c8cbd0953abbdc75fc8bd750a7e3ffca7eff9104db6",
+      "Result/2026-11-19_full-corpus_strict-v1/selected_main_model.json": "b88b8dd68264b57e640512146788df47b595f4dcdf255b1184da004144ae9d3e"
+    },
+    "counts": {
+      "excluded_by_db": 275,
+      "include_bev": 118,
+      "excluded_by_review": 10,
+      "needs_review": 31
+    },
+    "user_vehicle_scope_decision": "沿用目前 DB 車型口徑，先套用這次能源修正續跑（建議）",
+    "source_documents": 118,
+    "usable_documents": 116,
+    "paragraphs": 6317,
+    "added_source_indices": [
+      427
+    ],
+    "removed_source_indices": [],
+    "unusable_source_indices": [
+      282,
+      301
+    ],
+    "text_mapping_kept_by_user": [
+      295,
+      406
+    ],
+    "historical_inputs_modified": false,
+    "screening_limitation": "Existing conservative selection with accepted corrections; not all 434 sources or body types have been independently adjudicated.",
+    "unknown_energy_policy": "Retain needs_review; accepting family reassignment is not BEV confirmation.",
+    "training_unit_policy": "Preserve distinct source_index and paragraph_uid; no text removal or deduplication by legacy_video_id."
+  },
+  "outputs_sha256": {
+    "screening_manifest.csv": "c0b1cfec1a5ee481b84ee7fd213836a1382e150598bcb681211153dd8e1564b3",
+    "membership_changes.csv": "6ba0fcaabf522853eae4be3ad3c7531b6bc1fd1254912a5f310f28429ae54f75",
+    "review_decisions.csv": "03e1f3ce9ca9f61a756b1feda068a14e5c97b84799ba4e07c9477f977d170cbe",
+    "video_aliases.csv": "511934f6ed3d562ad9cc8a138ec1b38cd1bc01cf097b095114e68b31ef7a0c24"
+  }
+}

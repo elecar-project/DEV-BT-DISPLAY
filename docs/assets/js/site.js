@@ -112,11 +112,11 @@
     });
   }
 
-  const map = document.querySelector('.experiment-map-full');
-  if (map) {
+  document.querySelectorAll('.experiment-map-full').forEach((map) => {
     const viewport = map.closest('.experiment-map-scroll');
-    const zoom = document.querySelector('#map-zoom');
-    document.querySelector('#map-fit')?.addEventListener('click', () => {
+    const panel = map.closest('[data-results-panel]') || document;
+    const zoom = panel.querySelector('[data-map-zoom]');
+    panel.querySelector('[data-map-fit]')?.addEventListener('click', () => {
       viewport.classList.add('map-fitted');
       map.style.width = '';
       if (zoom) zoom.value = 'fit';
@@ -125,5 +125,5 @@
       viewport.classList.toggle('map-fitted', zoom.value === 'fit');
       map.style.width = zoom.value === 'fit' ? '' : `${Number(zoom.value)}px`;
     });
-  }
+  });
 })();

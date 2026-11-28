@@ -4,7 +4,7 @@
 .dataset-tabs [role="tab"]:hover { background: #edf2e8; }
 .dataset-panel > h2 { border: 0; padding: 0; margin: 0 0 20px; font-size: 1.2rem; }
 .dataset-panel > h2:not(:first-child) { margin-top: 28px; }
-.dataset-inventory { margin: 0 0 26px; border: 1px solid var(--line); border-radius: 6px; background: white; overflow: hidden; }
+.dataset-inventory { margin: 26px 0; border: 1px solid var(--line); border-radius: 6px; background: white; overflow: hidden; }
 .dataset-inventory > summary { min-height: 48px; padding: 12px 18px; color: #194a36; cursor: pointer; }
 .dataset-inventory > summary:hover { background: #edf2e8; }
 .dataset-inventory > summary:focus-visible { outline-offset: -4px; }

@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "topics": 31,
+  "trials": 1550,
+  "trials_per_topic": 50,
+  "main_model_unchanged": true,
+  "model_validation_sha256": "35ab61ce2723cd288a9f67458608286e5a7e0ef664f4dc8738ea87dcdce30310",
+  "method": "normalized lexical label frequencies, modal share and pairwise exact agreement; not a clustering stability metric",
+  "usage": {
+    "attempts_recorded": 1550,
+    "recorded_cost": 2.38843,
+    "prompt_tokens": 403850,
+    "completion_tokens": 12306,
+    "attempts_without_reported_cost": 0,
+    "unresolved_attempts": 0
+  },
+  "outputs_sha256": {
+    "names.csv": "0bfdd083da841535feb630db31833e6181023b6e39969e32e0bfce5074be5aa7",
+    "naming_consistency.csv": "389e864c87b6a74ecb7dc3bea7f8c2d5d11b6b10ed82eb6cab635606787c86de",
+    "request_plan.json": "0ca2cc428292d68c0524daff74b1a46e6b8d9d1b2eec620c17dbc13ef7bd91af",
+    "effective_request_settings.json": "12f3943916a658d3ed3c6b30c96c22625133ea1666390943b6b05fe6a32ff25b"
+  }
+}

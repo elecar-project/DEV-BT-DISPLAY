@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1654 1169" role="img" aria-label="DEV-BT 完整實驗運行架構圖">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1654 1169" role="group" aria-label="DEV-BT 完整實驗運行架構圖">
   <style>
     .edge { fill: none; stroke: #a8b1c1; stroke-width: 1.5; stroke-linejoin: round; stroke-linecap: round; }
     .edge.active { stroke-width: 2.4; stroke-dasharray: 7 5; animation: flow 0.9s linear infinite; }
@@ -9,6 +9,8 @@
     a .node:hover rect { stroke: #0f766e; stroke-width: 3; }
     a .node:hover text { fill: #0f766e; font-weight: 700; }
     .node:hover rect { stroke-width: 2.6; }
+    .node[data-node-note]:focus { outline: none; }
+    .node[data-node-note]:focus-visible rect { stroke: #12665b; stroke-width: 3; }
     @keyframes flow { to { stroke-dashoffset: -12; } }
   </style>
   <defs>
@@ -66,115 +68,289 @@
 <path d="M 272.0 409.0 L 1497.0 409.0" class="edge" data-source="mRq0KLDsOoRAvhbJz9B0-103" data-target="mRq0KLDsOoRAvhbJz9B0-108" data-color="#475569" marker-end="url(#arrow)"/>
 <path d="M 310.0 1134.0 L 1357.0 1134.0" class="edge" data-source="mRq0KLDsOoRAvhbJz9B0-118" data-target="mRq0KLDsOoRAvhbJz9B0-97" data-color="#475569" marker-end="url(#arrow)"/>
 <path d="M 310.0 1088.0 L 1357.0 1088.0" class="edge" data-source="mRq0KLDsOoRAvhbJz9B0-119" data-target="mRq0KLDsOoRAvhbJz9B0-96" data-color="#475569" marker-end="url(#arrow)"/>
-  <g class="node dataset-node" data-id="mRq0KLDsOoRAvhbJz9B0-1" data-label="A03：min_cluster_size">
+  <g class="node dataset-node" data-id="mRq0KLDsOoRAvhbJz9B0-1" data-label="A03：min_cluster_size" data-node-note="UMAP｜固定&#10;HDBSCAN｜僅變動 min_cluster_size，其他固定*&#10;- 50–400，每次增加 25&#10;- 再加 500、600、700、800、900、1000&#10;共 21 組&#10;&#10;* min_samples 未另行指定，依套件預設隨 min_cluster_size 變動。" data-note-kind="cluster-settings" data-note-stages="[{&quot;label&quot;: &quot;UMAP&quot;, &quot;text&quot;: &quot;固定&quot;}, {&quot;label&quot;: &quot;HDBSCAN&quot;, &quot;text&quot;: &quot;僅變動 min_cluster_size，其他固定*&quot;}]" data-note-items="[&quot;50–400，每次增加 25&quot;, &quot;再加 500、600、700、800、900、1000&quot;]" data-note-summary="共 21 組" data-note-footnote="* min_samples 未另行指定，依套件預設隨 min_cluster_size 變動。" tabindex="0" role="link" aria-label="A03 min_cluster_size 實驗設定與搜尋範圍" aria-describedby="map-hint-1" aria-keyshortcuts="ArrowUp ArrowDown PageUp PageDown Home End">
+<title data-hint-fallback="true">UMAP｜固定
+HDBSCAN｜僅變動 min_cluster_size，其他固定*
+- 50–400，每次增加 25
+- 再加 500、600、700、800、900、1000
+共 21 組
+
+* min_samples 未另行指定，依套件預設隨 min_cluster_size 變動。</title>
+<desc id="map-hint-1">UMAP｜固定
+HDBSCAN｜僅變動 min_cluster_size，其他固定*
+- 50–400，每次增加 25
+- 再加 500、600、700、800、900、1000
+共 21 組
+
+* min_samples 未另行指定，依套件預設隨 min_cluster_size 變動。</desc>
 <rect x="47.0" y="19.0" width="230.0" height="40.0" fill="#ff4d00" stroke="#FF0000"/>
 <text x="65.0" y="45.5" fill="#ffffff" font-size="15.5">
 <tspan x="65.0" dy="0.0">A03：min_cluster_size</tspan>
 </text>
 </g>
-<g class="node dataset-node" data-id="mRq0KLDsOoRAvhbJz9B0-3" data-label="2 (del)_tok">
+<g class="node dataset-node" data-id="mRq0KLDsOoRAvhbJz9B0-3" data-label="2 (del)_tok" data-node-note="廠商與型號：刪除&#10;斷句：自動切分之單句" data-note-kind="sentence" tabindex="0" role="link" aria-label="2 (del)_tok" aria-describedby="map-hint-3">
+<title data-hint-fallback="true">廠商與型號：刪除
+斷句：自動切分之單句</title>
+<desc id="map-hint-3">廠商與型號：刪除
+斷句：自動切分之單句</desc>
 <rect x="47.0" y="125.0" width="110.0" height="32.0" fill="#ffe6cc" stroke="#d79b00"/>
 <text x="65.0" y="146.5" fill="#1f2937" font-size="13.0">
 <tspan x="65.0" dy="0.0">2 (del)_tok</tspan>
 </text>
 </g>
-<g class="node dataset-node" data-id="mRq0KLDsOoRAvhbJz9B0-5" data-label="3 (del)_tok(para12-80)">
+<g class="node dataset-node" data-id="mRq0KLDsOoRAvhbJz9B0-5" data-label="3 (del)_tok(para12-80)" data-node-note="廠商與型號：刪除&#10;斷句：將句子合成小段落，最多 3 句、目標 12–80 個字詞" data-note-kind="paragraph" tabindex="0" role="link" aria-label="3 (del)_tok(para12-80)" aria-describedby="map-hint-5">
+<title data-hint-fallback="true">廠商與型號：刪除
+斷句：將句子合成小段落，最多 3 句、目標 12–80 個字詞</title>
+<desc id="map-hint-5">廠商與型號：刪除
+斷句：將句子合成小段落，最多 3 句、目標 12–80 個字詞</desc>
 <rect x="47.0" y="170.0" width="190.0" height="32.0" fill="#ffe6cc" stroke="#d79b00"/>
 <text x="65.0" y="190.8" fill="#1f2937" font-size="11.5">
 <tspan x="65.0" dy="0.0">3 (del)_tok(para12-80)</tspan>
 </text>
 </g>
-<g class="node dataset-node" data-id="mRq0KLDsOoRAvhbJz9B0-6" data-label="4 (repl)">
+<g class="node dataset-node" data-id="mRq0KLDsOoRAvhbJz9B0-6" data-label="4 (repl)" data-node-note="文本集不跑 BERTopic" data-note-kind="text" tabindex="0" role="button" aria-label="4 (repl)" aria-describedby="map-hint-6">
+<title data-hint-fallback="true">文本集不跑 BERTopic</title>
+<desc id="map-hint-6">文本集不跑 BERTopic</desc>
 <rect x="47.0" y="215.0" width="90.0" height="32.0" fill="#ffe6cc" stroke="#d79b00"/>
 <text x="65.0" y="236.9" fill="#1f2937" font-size="14.0">
 <tspan x="65.0" dy="0.0">4 (repl)</tspan>
 </text>
 </g>
-<g class="node dataset-node" data-id="mRq0KLDsOoRAvhbJz9B0-9" data-label="6 (repl)_tok(para12-80)">
+<g class="node dataset-node" data-id="mRq0KLDsOoRAvhbJz9B0-9" data-label="6 (repl)_tok(para12-80)" data-node-note="廠商與型號：替換&#10;斷句：將句子合成小段落，最多 3 句、目標 12–80 個字詞" data-note-kind="paragraph" tabindex="0" role="link" aria-label="6 (repl)_tok(para12-80)" aria-describedby="map-hint-9">
+<title data-hint-fallback="true">廠商與型號：替換
+斷句：將句子合成小段落，最多 3 句、目標 12–80 個字詞</title>
+<desc id="map-hint-9">廠商與型號：替換
+斷句：將句子合成小段落，最多 3 句、目標 12–80 個字詞</desc>
 <rect x="47.0" y="349.0" width="200.0" height="32.0" fill="#ffe6cc" stroke="#d79b00"/>
 <text x="65.0" y="370.0" fill="#1f2937" font-size="12.0">
 <tspan x="65.0" dy="0.0">6 (repl)_tok(para12-80)</tspan>
 </text>
 </g>
-<g class="node dataset-node" data-id="mRq0KLDsOoRAvhbJz9B0-11" data-label="7 (orig)_tok">
+<g class="node dataset-node" data-id="mRq0KLDsOoRAvhbJz9B0-11" data-label="7 (orig)_tok" data-node-note="廠商與型號：維持來源&#10;斷句：自動切分之單句" data-note-kind="sentence" tabindex="0" role="link" aria-label="7 (orig)_tok" aria-describedby="map-hint-11">
+<title data-hint-fallback="true">廠商與型號：維持來源
+斷句：自動切分之單句</title>
+<desc id="map-hint-11">廠商與型號：維持來源
+斷句：自動切分之單句</desc>
 <rect x="47.0" y="484.5" width="120.0" height="32.0" fill="#ffe6cc" stroke="#d79b00"/>
 <text x="65.0" y="506.0" fill="#1f2937" font-size="13.0">
 <tspan x="65.0" dy="0.0">7 (orig)_tok</tspan>
 </text>
 </g>
-<g class="node dataset-node" data-id="mRq0KLDsOoRAvhbJz9B0-13" data-label="8 (orig)_tok(para12-80)">
+<g class="node dataset-node" data-id="mRq0KLDsOoRAvhbJz9B0-13" data-label="8 (orig)_tok(para12-80)" data-node-note="廠商與型號：維持來源&#10;斷句：將句子合成小段落，最多 3 句、目標 12–80 個字詞" data-note-kind="paragraph" tabindex="0" role="link" aria-label="8 (orig)_tok(para12-80)" aria-describedby="map-hint-13">
+<title data-hint-fallback="true">廠商與型號：維持來源
+斷句：將句子合成小段落，最多 3 句、目標 12–80 個字詞</title>
+<desc id="map-hint-13">廠商與型號：維持來源
+斷句：將句子合成小段落，最多 3 句、目標 12–80 個字詞</desc>
 <rect x="47.0" y="527.0" width="200.0" height="32.0" fill="#ffe6cc" stroke="#d79b00"/>
 <text x="65.0" y="548.0" fill="#1f2937" font-size="12.0">
 <tspan x="65.0" dy="0.0">8 (orig)_tok(para12-80)</tspan>
 </text>
 </g>
-<g class="node" data-id="mRq0KLDsOoRAvhbJz9B0-14" data-label="A04：UMAP">
+<g class="node" data-id="mRq0KLDsOoRAvhbJz9B0-14" data-label="A04：UMAP" data-node-note="- 同時探索 UMAP 降維與 HDBSCAN 分群設定&#10;- 候選策略：最低雜訊、最多主題、最佳平衡&#10;&#10;第一階段｜84 組 UMAP × HDBSCAN 30 組，共 2,520 組&#10;第二階段｜10 組候選 UMAP × HDBSCAN 1,344 組，共 13,440 組&#10;穩定性檢查｜分數前 10 組設定，5 個隨機種子，共 50 次" data-note-kind="umap-settings" data-note-items="[&quot;同時探索 UMAP 降維與 HDBSCAN 分群設定&quot;, &quot;候選策略：最低雜訊、最多主題、最佳平衡&quot;]" data-note-stages="[{&quot;label&quot;: &quot;第一階段&quot;, &quot;text&quot;: &quot;84 組 UMAP × HDBSCAN 30 組，共 2,520 組&quot;}, {&quot;label&quot;: &quot;第二階段&quot;, &quot;text&quot;: &quot;10 組候選 UMAP × HDBSCAN 1,344 組，共 13,440 組&quot;}, {&quot;label&quot;: &quot;穩定性檢查&quot;, &quot;text&quot;: &quot;分數前 10 組設定，5 個隨機種子，共 50 次&quot;}]" tabindex="0" role="link" aria-label="A04 UMAP 實驗設定與搜尋流程" aria-describedby="map-hint-14" aria-keyshortcuts="ArrowUp ArrowDown PageUp PageDown Home End">
+<title data-hint-fallback="true">- 同時探索 UMAP 降維與 HDBSCAN 分群設定
+- 候選策略：最低雜訊、最多主題、最佳平衡
+
+第一階段｜84 組 UMAP × HDBSCAN 30 組，共 2,520 組
+第二階段｜10 組候選 UMAP × HDBSCAN 1,344 組，共 13,440 組
+穩定性檢查｜分數前 10 組設定，5 個隨機種子，共 50 次</title>
+<desc id="map-hint-14">- 同時探索 UMAP 降維與 HDBSCAN 分群設定
+- 候選策略：最低雜訊、最多主題、最佳平衡
+
+第一階段｜84 組 UMAP × HDBSCAN 30 組，共 2,520 組
+第二階段｜10 組候選 UMAP × HDBSCAN 1,344 組，共 13,440 組
+穩定性檢查｜分數前 10 組設定，5 個隨機種子，共 50 次</desc>
 <rect x="317.0" y="19.0" width="100.0" height="40.5" fill="#6a00ff" stroke="#3700CC"/>
 <text x="367.0" y="45.5" fill="#ffffff" font-size="15.0">
 <tspan x="367.0" dy="0.0">A04：UMAP</tspan>
 </text>
 </g>
-<g class="node dataset-node" data-id="mRq0KLDsOoRAvhbJz9B0-17" data-label="5 (repl)_tok">
+<g class="node dataset-node" data-id="mRq0KLDsOoRAvhbJz9B0-17" data-label="5 (repl)_tok" data-node-note="廠商與型號：替換&#10;斷句：自動切分之單句" data-note-kind="sentence" tabindex="0" role="link" aria-label="5 (repl)_tok" aria-describedby="map-hint-17">
+<title data-hint-fallback="true">廠商與型號：替換
+斷句：自動切分之單句</title>
+<desc id="map-hint-17">廠商與型號：替換
+斷句：自動切分之單句</desc>
 <rect x="47.0" y="260.0" width="120.0" height="32.0" fill="#ffe6cc" stroke="#d79b00"/>
 <text x="65.0" y="281.5" fill="#1f2937" font-size="13.0">
 <tspan x="65.0" dy="0.0">5 (repl)_tok</tspan>
 </text>
 </g>
-<g class="node dataset-node" data-id="mRq0KLDsOoRAvhbJz9B0-18" data-label="1 (del)">
+<g class="node dataset-node" data-id="mRq0KLDsOoRAvhbJz9B0-18" data-label="1 (del)" data-node-note="文本集不跑 BERTopic" data-note-kind="text" tabindex="0" role="button" aria-label="1 (del)" aria-describedby="map-hint-18">
+<title data-hint-fallback="true">文本集不跑 BERTopic</title>
+<desc id="map-hint-18">文本集不跑 BERTopic</desc>
 <rect x="47.0" y="79.0" width="90.0" height="32.0" fill="#ffe6cc" stroke="#d79b00"/>
 <text x="65.0" y="100.9" fill="#1f2937" font-size="14.0">
 <tspan x="65.0" dy="0.0">1 (del)</tspan>
 </text>
 </g>
-<g class="node" data-id="mRq0KLDsOoRAvhbJz9B0-19" data-label="2">
+<g class="node" data-id="mRq0KLDsOoRAvhbJz9B0-19" data-label="2" data-node-note="【參數選擇】-最佳平衡&#10;- 主題數：148&#10;- noise ratio：34.16%&#10;- 最大主題比例：2.76%" data-note-kind="umap" data-selection-title="【參數選擇】-最佳平衡" data-topic-count="148" data-noise-ratio="34.16%" data-largest-topic-ratio="2.76%" tabindex="0" role="link" aria-label="UMAP 節點 2，最佳平衡參數" aria-describedby="map-hint-19">
+<title data-hint-fallback="true">【參數選擇】-最佳平衡
+- 主題數：148
+- noise ratio：34.16%
+- 最大主題比例：2.76%</title>
+<desc id="map-hint-19">【參數選擇】-最佳平衡
+- 主題數：148
+- noise ratio：34.16%
+- 最大主題比例：2.76%</desc>
 <rect x="317.0" y="125.5" width="82.5" height="32.0" fill="#e1d5e7" stroke="#9673a6"/>
 <text x="358.2" y="147.4" fill="#1f2937" font-size="14.0">
 <tspan x="358.2" dy="0.0">2</tspan>
 </text>
 </g>
-<g class="node" data-id="mRq0KLDsOoRAvhbJz9B0-21" data-label="3">
+<g class="node" data-id="mRq0KLDsOoRAvhbJz9B0-21" data-label="3" data-node-note="【參數選擇】-最佳平衡&#10;- 主題數：36&#10;- noise ratio：26.81%&#10;- 最大主題比例：6.67%" data-note-kind="umap" data-selection-title="【參數選擇】-最佳平衡" data-topic-count="36" data-noise-ratio="26.81%" data-largest-topic-ratio="6.67%" tabindex="0" role="link" aria-label="UMAP 節點 3，最佳平衡參數" aria-describedby="map-hint-21">
+<title data-hint-fallback="true">【參數選擇】-最佳平衡
+- 主題數：36
+- noise ratio：26.81%
+- 最大主題比例：6.67%</title>
+<desc id="map-hint-21">【參數選擇】-最佳平衡
+- 主題數：36
+- noise ratio：26.81%
+- 最大主題比例：6.67%</desc>
 <rect x="317.0" y="170.5" width="82.5" height="32.0" fill="#e1d5e7" stroke="#9673a6"/>
 <text x="358.2" y="192.4" fill="#1f2937" font-size="14.0">
 <tspan x="358.2" dy="0.0">3</tspan>
 </text>
 </g>
-<g class="node" data-id="mRq0KLDsOoRAvhbJz9B0-23" data-label="6">
+<g class="node" data-id="mRq0KLDsOoRAvhbJz9B0-23" data-label="6" data-node-note="【參數選擇】-最佳平衡&#10;- 主題數：40&#10;- noise ratio：28.38%&#10;- 最大主題比例：6.29%" data-note-kind="umap" data-selection-title="【參數選擇】-最佳平衡" data-topic-count="40" data-noise-ratio="28.38%" data-largest-topic-ratio="6.29%" tabindex="0" role="link" aria-label="UMAP 節點 6，最佳平衡參數" aria-describedby="map-hint-23">
+<title data-hint-fallback="true">【參數選擇】-最佳平衡
+- 主題數：40
+- noise ratio：28.38%
+- 最大主題比例：6.29%</title>
+<desc id="map-hint-23">【參數選擇】-最佳平衡
+- 主題數：40
+- noise ratio：28.38%
+- 最大主題比例：6.29%</desc>
 <rect x="317.0" y="349.5" width="82.5" height="32.0" fill="#e1d5e7" stroke="#9673a6"/>
 <text x="358.2" y="371.4" fill="#1f2937" font-size="14.0">
 <tspan x="358.2" dy="0.0">6</tspan>
 </text>
 </g>
-<g class="node" data-id="mRq0KLDsOoRAvhbJz9B0-24" data-label="7">
+<g class="node" data-id="mRq0KLDsOoRAvhbJz9B0-24" data-label="7" data-node-note="【參數選擇】-最佳平衡&#10;- 主題數：130&#10;- noise ratio：31.36%&#10;- 最大主題比例：3.01%" data-note-kind="umap" data-selection-title="【參數選擇】-最佳平衡" data-topic-count="130" data-noise-ratio="31.36%" data-largest-topic-ratio="3.01%" tabindex="0" role="link" aria-label="UMAP 節點 7，最佳平衡參數" aria-describedby="map-hint-24">
+<title data-hint-fallback="true">【參數選擇】-最佳平衡
+- 主題數：130
+- noise ratio：31.36%
+- 最大主題比例：3.01%</title>
+<desc id="map-hint-24">【參數選擇】-最佳平衡
+- 主題數：130
+- noise ratio：31.36%
+- 最大主題比例：3.01%</desc>
 <rect x="317.0" y="485.0" width="82.5" height="32.0" fill="#e1d5e7" stroke="#9673a6"/>
 <text x="358.2" y="506.9" fill="#1f2937" font-size="14.0">
 <tspan x="358.2" dy="0.0">7</tspan>
 </text>
 </g>
-<g class="node" data-id="mRq0KLDsOoRAvhbJz9B0-26" data-label="8">
+<g class="node" data-id="mRq0KLDsOoRAvhbJz9B0-26" data-label="8" data-node-note="【參數選擇】-最佳平衡&#10;- 主題數：62&#10;- noise ratio：27.68%&#10;- 最大主題比例：4.07%" data-note-kind="umap" data-selection-title="【參數選擇】-最佳平衡" data-topic-count="62" data-noise-ratio="27.68%" data-largest-topic-ratio="4.07%" tabindex="0" role="link" aria-label="UMAP 節點 8，最佳平衡參數" aria-describedby="map-hint-26">
+<title data-hint-fallback="true">【參數選擇】-最佳平衡
+- 主題數：62
+- noise ratio：27.68%
+- 最大主題比例：4.07%</title>
+<desc id="map-hint-26">【參數選擇】-最佳平衡
+- 主題數：62
+- noise ratio：27.68%
+- 最大主題比例：4.07%</desc>
 <rect x="317.0" y="527.5" width="82.5" height="32.0" fill="#e1d5e7" stroke="#9673a6"/>
 <text x="358.2" y="549.4" fill="#1f2937" font-size="14.0">
 <tspan x="358.2" dy="0.0">8</tspan>
 </text>
 </g>
-<g class="node" data-id="mRq0KLDsOoRAvhbJz9B0-27" data-label="5">
+<g class="node" data-id="mRq0KLDsOoRAvhbJz9B0-27" data-label="5" data-node-note="【參數選擇】-最佳平衡&#10;- 主題數：155&#10;- noise ratio：34.30%&#10;- 最大主題比例：2.61%" data-note-kind="umap" data-selection-title="【參數選擇】-最佳平衡" data-topic-count="155" data-noise-ratio="34.30%" data-largest-topic-ratio="2.61%" tabindex="0" role="link" aria-label="UMAP 節點 5，最佳平衡參數" aria-describedby="map-hint-27">
+<title data-hint-fallback="true">【參數選擇】-最佳平衡
+- 主題數：155
+- noise ratio：34.30%
+- 最大主題比例：2.61%</title>
+<desc id="map-hint-27">【參數選擇】-最佳平衡
+- 主題數：155
+- noise ratio：34.30%
+- 最大主題比例：2.61%</desc>
 <rect x="317.0" y="260.5" width="82.5" height="32.0" fill="#e1d5e7" stroke="#9673a6"/>
 <text x="358.2" y="282.4" fill="#1f2937" font-size="14.0">
 <tspan x="358.2" dy="0.0">5</tspan>
 </text>
 </g>
-<g class="node" data-id="mRq0KLDsOoRAvhbJz9B0-28" data-label="A05：停用詞">
+<g class="node" data-id="mRq0KLDsOoRAvhbJz9B0-28" data-label="A05：停用詞" data-node-note="停用詞設定：&#10;- 依殘留詞反覆修訂客製停用詞&#10;- 逐輪壓低非 EV 核心的產品展示、車機、賽道與銷售語境&#10;- 保留的 EV 核心詞&#10;&#10;*A05-8 repl 為錯誤運行產生的資料，不納入呈現" data-note-kind="stopword-settings" data-note-title="停用詞設定：" data-note-items="[&quot;依殘留詞反覆修訂客製停用詞&quot;, &quot;逐輪壓低非 EV 核心的產品展示、車機、賽道與銷售語境&quot;, &quot;保留的 EV 核心詞&quot;]" data-note-footnote="*A05-8 repl 為錯誤運行產生的資料，不納入呈現" tabindex="0" role="link" aria-label="A05 停用詞設定說明" aria-describedby="map-hint-28" aria-keyshortcuts="ArrowUp ArrowDown PageUp PageDown Home End">
+<title data-hint-fallback="true">停用詞設定：
+- 依殘留詞反覆修訂客製停用詞
+- 逐輪壓低非 EV 核心的產品展示、車機、賽道與銷售語境
+- 保留的 EV 核心詞
+
+*A05-8 repl 為錯誤運行產生的資料，不納入呈現</title>
+<desc id="map-hint-28">停用詞設定：
+- 依殘留詞反覆修訂客製停用詞
+- 逐輪壓低非 EV 核心的產品展示、車機、賽道與銷售語境
+- 保留的 EV 核心詞
+
+*A05-8 repl 為錯誤運行產生的資料，不納入呈現</desc>
 <rect x="457.0" y="20.0" width="130.0" height="39.5" fill="#0050ef" stroke="#001DBC"/>
 <text x="522.0" y="46.5" fill="#ffffff" font-size="16.0">
 <tspan x="522.0" dy="0.0">A05：停用詞</tspan>
 </text>
 </g>
-<g class="node" data-id="mRq0KLDsOoRAvhbJz9B0-29" data-label="6">
+<g class="node" data-id="mRq0KLDsOoRAvhbJz9B0-29" data-label="6" data-node-note="【停用詞迭代】&#10;A05-6 基礎詞表&#10;建立 EV 核心詞保留與一般雜訊移除原則&#10;&#10;A05-6.1 第一次增補&#10;加入車機、展演與非 EV 性能殘留詞&#10;&#10;A05-6.2 第二次增補&#10;處理連線服務、銷售金融與賽道性能語境&#10;&#10;A05-6.3 積極版本&#10;進一步移除舒適、設計、維修與聲學等非核心語境" data-note-kind="stopwords" data-note-title="【停用詞迭代】" data-note-iterations="[{&quot;version&quot;:&quot;A05-6&quot;,&quot;label&quot;:&quot;基礎詞表&quot;,&quot;summary&quot;:&quot;建立 EV 核心詞保留與一般雜訊移除原則&quot;},{&quot;version&quot;:&quot;A05-6.1&quot;,&quot;label&quot;:&quot;第一次增補&quot;,&quot;summary&quot;:&quot;加入車機、展演與非 EV 性能殘留詞&quot;},{&quot;version&quot;:&quot;A05-6.2&quot;,&quot;label&quot;:&quot;第二次增補&quot;,&quot;summary&quot;:&quot;處理連線服務、銷售金融與賽道性能語境&quot;},{&quot;version&quot;:&quot;A05-6.3&quot;,&quot;label&quot;:&quot;積極版本&quot;,&quot;summary&quot;:&quot;進一步移除舒適、設計、維修與聲學等非核心語境&quot;}]" tabindex="0" role="link" aria-label="A05 停用詞節點 6，迭代紀錄" aria-describedby="map-hint-29" aria-keyshortcuts="ArrowUp ArrowDown PageUp PageDown Home End">
+<title data-hint-fallback="true">【停用詞迭代】
+A05-6 基礎詞表
+建立 EV 核心詞保留與一般雜訊移除原則
+
+A05-6.1 第一次增補
+加入車機、展演與非 EV 性能殘留詞
+
+A05-6.2 第二次增補
+處理連線服務、銷售金融與賽道性能語境
+
+A05-6.3 積極版本
+進一步移除舒適、設計、維修與聲學等非核心語境</title>
+<desc id="map-hint-29">【停用詞迭代】
+A05-6 基礎詞表
+建立 EV 核心詞保留與一般雜訊移除原則
+
+A05-6.1 第一次增補
+加入車機、展演與非 EV 性能殘留詞
+
+A05-6.2 第二次增補
+處理連線服務、銷售金融與賽道性能語境
+
+A05-6.3 積極版本
+進一步移除舒適、設計、維修與聲學等非核心語境</desc>
 <rect x="457.0" y="349.5" width="80.0" height="32.0" fill="#dae8fc" stroke="#6c8ebf"/>
 <text x="497.0" y="371.4" fill="#1f2937" font-size="14.0">
 <tspan x="497.0" dy="0.0">6</tspan>
 </text>
 </g>
-<g class="node" data-id="mRq0KLDsOoRAvhbJz9B0-45" data-label="8">
+<g class="node" data-id="mRq0KLDsOoRAvhbJz9B0-45" data-label="8" data-node-note="【停用詞迭代】&#10;A05-8 REV 基礎詞表&#10;以 A05-8 原則重新套用於 orig REV 語料&#10;&#10;A05-8.1 REV 第一次增補&#10;補入品牌車款、流程詞與外觀、車機、ADAS 殘留&#10;&#10;A05-8.2 REV 第二次增補&#10;補入駕乘、便利配備與市場展示殘留&#10;&#10;A05-8.3 REV 第三次增補&#10;僅依 default topic words 補入低解釋力殘留&#10;&#10;A05-8.4 all 完整彙整&#10;彙整各輪建議，保留完整的 36 類參考&#10;&#10;A05-8.4 human 人工精選&#10;人工收斂為較易維護的 12 類建議版" data-note-kind="stopwords" data-note-title="【停用詞迭代】" data-note-iterations="[{&quot;version&quot;:&quot;A05-8 REV&quot;,&quot;label&quot;:&quot;基礎詞表&quot;,&quot;summary&quot;:&quot;以 A05-8 原則重新套用於 orig REV 語料&quot;},{&quot;version&quot;:&quot;A05-8.1 REV&quot;,&quot;label&quot;:&quot;第一次增補&quot;,&quot;summary&quot;:&quot;補入品牌車款、流程詞與外觀、車機、ADAS 殘留&quot;},{&quot;version&quot;:&quot;A05-8.2 REV&quot;,&quot;label&quot;:&quot;第二次增補&quot;,&quot;summary&quot;:&quot;補入駕乘、便利配備與市場展示殘留&quot;},{&quot;version&quot;:&quot;A05-8.3 REV&quot;,&quot;label&quot;:&quot;第三次增補&quot;,&quot;summary&quot;:&quot;僅依 default topic words 補入低解釋力殘留&quot;},{&quot;version&quot;:&quot;A05-8.4 all&quot;,&quot;label&quot;:&quot;完整彙整&quot;,&quot;summary&quot;:&quot;彙整各輪建議，保留完整的 36 類參考&quot;},{&quot;version&quot;:&quot;A05-8.4 human&quot;,&quot;label&quot;:&quot;人工精選&quot;,&quot;summary&quot;:&quot;人工收斂為較易維護的 12 類建議版&quot;}]" tabindex="0" role="link" aria-label="A05 停用詞節點 8，迭代紀錄" aria-describedby="map-hint-45" aria-keyshortcuts="ArrowUp ArrowDown PageUp PageDown Home End">
+<title data-hint-fallback="true">【停用詞迭代】
+A05-8 REV 基礎詞表
+以 A05-8 原則重新套用於 orig REV 語料
+
+A05-8.1 REV 第一次增補
+補入品牌車款、流程詞與外觀、車機、ADAS 殘留
+
+A05-8.2 REV 第二次增補
+補入駕乘、便利配備與市場展示殘留
+
+A05-8.3 REV 第三次增補
+僅依 default topic words 補入低解釋力殘留
+
+A05-8.4 all 完整彙整
+彙整各輪建議，保留完整的 36 類參考
+
+A05-8.4 human 人工精選
+人工收斂為較易維護的 12 類建議版</title>
+<desc id="map-hint-45">【停用詞迭代】
+A05-8 REV 基礎詞表
+以 A05-8 原則重新套用於 orig REV 語料
+
+A05-8.1 REV 第一次增補
+補入品牌車款、流程詞與外觀、車機、ADAS 殘留
+
+A05-8.2 REV 第二次增補
+補入駕乘、便利配備與市場展示殘留
+
+A05-8.3 REV 第三次增補
+僅依 default topic words 補入低解釋力殘留
+
+A05-8.4 all 完整彙整
+彙整各輪建議，保留完整的 36 類參考
+
+A05-8.4 human 人工精選
+人工收斂為較易維護的 12 類建議版</desc>
 <rect x="457.0" y="527.5" width="80.0" height="32.0" fill="#dae8fc" stroke="#6c8ebf"/>
 <text x="497.0" y="549.4" fill="#1f2937" font-size="14.0">
 <tspan x="497.0" dy="0.0">8</tspan>
@@ -293,14 +469,30 @@
 </text>
 </g>
 <a href="../../results/m03-2020-before.html" target="_top">
-<g class="node" data-id="mRq0KLDsOoRAvhbJz9B0-75" data-label="2020 前">
+<g class="node" data-id="mRq0KLDsOoRAvhbJz9B0-75" data-label="2020 前" data-node-note="【參數選擇】-最佳平衡&#10;- 主題數：66&#10;- noise ratio：28.87%&#10;- 最大主題比例：3.24%" data-note-kind="umap" data-selection-title="【參數選擇】-最佳平衡" data-topic-count="66" data-noise-ratio="28.87%" data-largest-topic-ratio="3.24%" tabindex="0" role="link" aria-label="UMAP 節點 2020 前，最佳平衡參數" aria-describedby="map-hint-75">
+<title data-hint-fallback="true">【參數選擇】-最佳平衡
+- 主題數：66
+- noise ratio：28.87%
+- 最大主題比例：3.24%</title>
+<desc id="map-hint-75">【參數選擇】-最佳平衡
+- 主題數：66
+- noise ratio：28.87%
+- 最大主題比例：3.24%</desc>
 <rect x="317.0" y="646.5" width="82.5" height="32.0" fill="#e1d5e7" stroke="#9673a6"/>
 <text x="358.2" y="668.4" fill="#1f2937" font-size="14.0">
 <tspan x="358.2" dy="0.0">2020 前</tspan>
 </text>
 </g>
 </a>
-<g class="node" data-id="mRq0KLDsOoRAvhbJz9B0-80" data-label="2020 後">
+<g class="node" data-id="mRq0KLDsOoRAvhbJz9B0-80" data-label="2020 後" data-node-note="【參數選擇】-最佳平衡&#10;- 主題數：59&#10;- noise ratio：21.60%&#10;- 最大主題比例：4.49%" data-note-kind="umap" data-selection-title="【參數選擇】-最佳平衡" data-topic-count="59" data-noise-ratio="21.60%" data-largest-topic-ratio="4.49%" tabindex="0" role="link" aria-label="UMAP 節點 2020 後，最佳平衡參數" aria-describedby="map-hint-80">
+<title data-hint-fallback="true">【參數選擇】-最佳平衡
+- 主題數：59
+- noise ratio：21.60%
+- 最大主題比例：4.49%</title>
+<desc id="map-hint-80">【參數選擇】-最佳平衡
+- 主題數：59
+- noise ratio：21.60%
+- 最大主題比例：4.49%</desc>
 <rect x="317.0" y="692.5" width="82.5" height="32.0" fill="#e1d5e7" stroke="#9673a6"/>
 <text x="358.2" y="714.4" fill="#1f2937" font-size="14.0">
 <tspan x="358.2" dy="0.0">2020 後</tspan>
@@ -440,7 +632,11 @@
 <tspan x="1552.0" dy="18.6">（repl停）</tspan>
 </text>
 </g>
-<g class="node dataset-node" data-id="mRq0KLDsOoRAvhbJz9B0-99" data-label="5.1 (repl-y)_tok">
+<g class="node dataset-node" data-id="mRq0KLDsOoRAvhbJz9B0-99" data-label="5.1 (repl-y)_tok" data-node-note="廠商與型號：替換（於停用詞移除）&#10;斷句：自動切分之單句" data-note-kind="sentence" tabindex="0" role="link" aria-label="5.1 (repl-y)_tok" aria-describedby="map-hint-99">
+<title data-hint-fallback="true">廠商與型號：替換（於停用詞移除）
+斷句：自動切分之單句</title>
+<desc id="map-hint-99">廠商與型號：替換（於停用詞移除）
+斷句：自動切分之單句</desc>
 <rect x="47.0" y="306.0" width="150.0" height="32.0" fill="#ffe6cc" stroke="#d79b00"/>
 <text x="65.0" y="327.2" fill="#1f2937" font-size="12.5">
 <tspan x="65.0" dy="0.0">5.1 (repl-y)_tok</tspan>
@@ -452,13 +648,19 @@
 <tspan x="1552.0" dy="0.0">5.1</tspan>
 </text>
 </g>
-<g class="node dataset-node" data-id="mRq0KLDsOoRAvhbJz9B0-103" data-label="6.1 (repl-y)_tok(para12-80)">
+<g class="node dataset-node" data-id="mRq0KLDsOoRAvhbJz9B0-103" data-label="6.1 (repl-y)_tok(para12-80)" data-node-note="廠商與型號：替換（於停用詞移除）&#10;斷句：將句子合成小段落，最多 3 句、目標 12–80 個字詞" data-note-kind="paragraph" tabindex="0" role="link" aria-label="6.1 (repl-y)_tok(para12-80)" aria-describedby="map-hint-103">
+<title data-hint-fallback="true">廠商與型號：替換（於停用詞移除）
+斷句：將句子合成小段落，最多 3 句、目標 12–80 個字詞</title>
+<desc id="map-hint-103">廠商與型號：替換（於停用詞移除）
+斷句：將句子合成小段落，最多 3 句、目標 12–80 個字詞</desc>
 <rect x="47.0" y="393.0" width="225.0" height="32.0" fill="#ffe6cc" stroke="#d79b00"/>
 <text x="65.0" y="413.8" fill="#1f2937" font-size="11.5">
 <tspan x="65.0" dy="0.0">6.1 (repl-y)_tok(para12-80)</tspan>
 </text>
 </g>
-<g class="node dataset-node" data-id="mRq0KLDsOoRAvhbJz9B0-106" data-label="0 (orig)">
+<g class="node dataset-node" data-id="mRq0KLDsOoRAvhbJz9B0-106" data-label="0 (orig)" data-node-note="文本集不跑 BERTopic" data-note-kind="text" tabindex="0" role="button" aria-label="0 (orig)" aria-describedby="map-hint-106">
+<title data-hint-fallback="true">文本集不跑 BERTopic</title>
+<desc id="map-hint-106">文本集不跑 BERTopic</desc>
 <rect x="47.0" y="438.0" width="93.0" height="32.0" fill="#ffe6cc" stroke="#d79b00"/>
 <text x="65.0" y="459.9" fill="#1f2937" font-size="14.0">
 <tspan x="65.0" dy="0.0">0 (orig)</tspan>

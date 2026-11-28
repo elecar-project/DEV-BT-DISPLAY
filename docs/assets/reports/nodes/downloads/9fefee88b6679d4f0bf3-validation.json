@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "config": {
+    "umap_n_neighbors": 5,
+    "umap_n_components": 5,
+    "umap_min_dist": 0.0,
+    "umap_random_state": 42,
+    "hdbscan_min_cluster_size": 50,
+    "hdbscan_min_samples": 5,
+    "hdbscan_cluster_selection_method": "leaf",
+    "hdbscan_cluster_selection_epsilon": 0.2
+  },
+  "corpus_sha256": "cd245394614a5cd6356d057ce6301ca8c6cd784518614189f9e286dc0915a111",
+  "paragraphs": 1311,
+  "unchanged_source_order": true,
+  "initial_and_reduced_labels_separated": true,
+  "outputs_sha256": {
+    "document_topics.csv": "3e97a9dbf233494d66796bc8fb7d0e25a6be31ccd129e2c1eff46e882da88310",
+    "final_labels.npy": "9edf6a8cc0feb2c64a9090d9a4132b91b968c2a9b716fd4622bf8bfde983abc5",
+    "initial_bertopic_labels.npy": "9edf6a8cc0feb2c64a9090d9a4132b91b968c2a9b716fd4622bf8bfde983abc5",
+    "initial_cluster_labels.npy": "7a420c41f2ae6c545b8fda18e7fcd44d7a037efff719380a10521e6c0b0a5a7f",
+    "initial_topic_info.csv": "7423156f812a6ff0aed44a973698a7071d6ffd968877454dd77902c38d9f4788",
+    "representative_docs.csv": "aa65e54a0c94e31b064f52e1a7a55624765676595b83286c625e118175197e07",
+    "stopwords_used.txt": "0a9662d0b88e0a5e9d878d7a7dcfc60cdace6eab6152ad66e6aa6ebe0136be54",
+    "summary.json": "4026413cc152ada4e4a6e5c4a54b61ee2859b14f211924b0b48f69fdc397a11b",
+    "topic_info.csv": "7423156f812a6ff0aed44a973698a7071d6ffd968877454dd77902c38d9f4788",
+    "topic_words.csv": "d250f23e583b8cd519263d38655039605529e06a940f91b59fdd45d95207e066",
+    "year_topic_comparison.csv": "b1a5734082097218389c575c35c69e8c30fa45d526ac08bcc55d7e9b249205f9",
+    "model/config.json": "89d31f409fc0ee314f9a2214ef8b8f662a8999329b6d80799f98d26200e22f34",
+    "model/ctfidf.safetensors": "adb17deb7ef5a05cea9cfa9fcb513901ea934b1cde98e983fade2068b7388c34",
+    "model/ctfidf_config.json": "16404748a1936726ff26063b96a5359e692de402a4ce47ddc7cf21102f4d7ef4",
+    "model/topics.json": "2ff035e41bfe25d8a3f468867635696010447022a93d4fe587bde0a27166c291",
+    "model/topic_embeddings.safetensors": "ab9aceb03e4c80fc334de7b8fc923bbc9f137540a86495001404ec68b460ebf7"
+  }
+}

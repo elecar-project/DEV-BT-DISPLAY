@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "topics": 31,
+  "trials": 1550,
+  "trials_per_topic": 50,
+  "model_validation_sha256": "38f1097736134be24d564f64271f3611951c91eda5ad14d485befc4c9579d01c",
+  "main_model_unchanged": true,
+  "method": "normalized lexical name distribution and pairwise agreement; separate from cluster stability",
+  "usage": {
+    "attempts_recorded": 1550,
+    "recorded_cost": 2.31506,
+    "prompt_tokens": 386650,
+    "completion_tokens": 12727,
+    "attempts_without_reported_cost": 0,
+    "unresolved_attempts": 0
+  },
+  "outputs_sha256": {
+    "names.csv": "8fa834db8546a64e935f9c235d23102013147cb9b28e51305a6179f213d3c549",
+    "naming_consistency.csv": "584db4bc9987a369d455a4d071f588144f767b9d44ebc5c39b1a8ad425f813a5",
+    "request_plan.json": "5e144a03b658c7b38aa82d9cd0b4420d5b6551a25a75cf55b861b8af626e1ede",
+    "effective_request_settings.json": "36cc8d71f0255ebeed9d1bdff752258c81e13e8781fc0af7b0bb37ad4eb3a18b",
+    "request_tasks.json": "3c26cf90c4be1eba9ca6b9ea7b8beb43f10d0fc8170699bb6cbcb31288f67fe2"
+  }
+}

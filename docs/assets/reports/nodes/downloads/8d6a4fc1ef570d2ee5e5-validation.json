@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "config": {
+    "umap_n_neighbors": 30,
+    "umap_n_components": 10,
+    "umap_min_dist": 0.0,
+    "umap_random_state": 42,
+    "hdbscan_min_cluster_size": 50,
+    "hdbscan_min_samples": null,
+    "hdbscan_cluster_selection_method": "eom",
+    "hdbscan_cluster_selection_epsilon": 0.0
+  },
+  "corpus_sha256": "86e03bf25443086e670d754fadd95197e61a0a4b4c9420f96ff80d73b16ce7d8",
+  "paragraphs": 6317,
+  "unchanged_source_order": true,
+  "initial_and_reduced_labels_separated": true,
+  "outputs_sha256": {
+    "document_topics.csv": "e00c47d12ce9ba82a585625c7fa9742c01dac4184a2b1a134a765fa34e0e834f",
+    "final_labels.npy": "4e1c0cffbff2d5f67320c7909f274fa6fb2d6b1b723d59793f02451fefc0d868",
+    "initial_bertopic_labels.npy": "4e1c0cffbff2d5f67320c7909f274fa6fb2d6b1b723d59793f02451fefc0d868",
+    "initial_cluster_labels.npy": "2d67bdf6a15ee8f1e808365dc526dcab363f6eedc15b78cb8430073507e4ab27",
+    "initial_topic_info.csv": "f4cb0ad6af1a3ae72a276c2991145b7612d45e0c915c8d11b718db3e2740c672",
+    "representative_docs.csv": "205d9a6472bb6cfc214e5af561d6d8aaa52cfa883e9a88625bd6739ec300f74f",
+    "stopwords_used.txt": "0a9662d0b88e0a5e9d878d7a7dcfc60cdace6eab6152ad66e6aa6ebe0136be54",
+    "summary.json": "b61d7eb20fb52b744a8837bb5eecffbecb866153f349134d6194308661a35dd1",
+    "topic_info.csv": "f4cb0ad6af1a3ae72a276c2991145b7612d45e0c915c8d11b718db3e2740c672",
+    "topic_words.csv": "b43ac8e16f38e236aea7b65e8a27b83a02fea3c7101671ee663ba4dcdf4b5fe6",
+    "year_topic_comparison.csv": "6b47b83b4a2e7426f2ad45efe73b944f4df2a91a260b3f43bce72446161eabde",
+    "model/config.json": "89d31f409fc0ee314f9a2214ef8b8f662a8999329b6d80799f98d26200e22f34",
+    "model/ctfidf.safetensors": "910a4f07330179dc8271f701a1d2cba177433c06161bf9e6f4a41680107f92aa",
+    "model/ctfidf_config.json": "93cc9905df86c4ff7eafef760194a85c58bc7736c266af2555ad763401ce84a4",
+    "model/topics.json": "ade05bf72d87b087991dc6ddf0d16d4715c8a9b491b50d0033c4ebb1b0febce6",
+    "model/topic_embeddings.safetensors": "758138bc432bfe4c88de6f57efc7b9028212c4b9f2bd0ee1f9d6adcd5395f6fc"
+  }
+}

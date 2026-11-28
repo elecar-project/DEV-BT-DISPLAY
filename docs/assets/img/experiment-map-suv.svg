@@ -1,0 +1,473 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1654" height="755" viewBox="0 0 1654 755" role="group" aria-label="suv 研究節點地圖"><style>
+    .edge { fill: none; stroke: #a8b1c1; stroke-width: 1.5; stroke-linejoin: round; stroke-linecap: round; }
+    .edge.active { stroke-width: 2.4; stroke-dasharray: 7 5; animation: flow 0.9s linear infinite; }
+    .node rect { stroke-width: 1.1; }
+    .node text { font-family: "Noto Serif TC", "PMingLiU", serif; text-anchor: middle; dominant-baseline: alphabetic; }
+    .dataset-node text { text-anchor: start; }
+    .node.is-empty { filter: grayscale(1); opacity: 0.58; }
+    a .node:hover rect { stroke: #0f766e; stroke-width: 3; }
+    a .node:hover text { fill: #0f766e; font-weight: 700; }
+    .node:hover rect { stroke-width: 2.6; }
+    .node[data-node-note]:focus { outline: none; }
+    .node[data-node-note]:focus-visible rect { stroke: #12665b; stroke-width: 3; }
+    @keyframes flow { to { stroke-dashoffset: -12; } }
+  .node.is-pending {filter:grayscale(1);opacity:1;cursor:help}.node.is-reference,.node.is-stage{cursor:help}.node.is-pending:focus-visible rect{stroke:#525252;stroke-width:3}@media(prefers-reduced-motion:reduce){.edge.active{animation:none}}[data-result-url]{cursor:pointer!important}</style><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="context-stroke"/></marker></defs><path d="M 277 128.5 L 297 128.5 L 317 128.5" class="edge" data-source="suv-version" data-target="suv-search" data-color="#3399FF" marker-end="url(#arrow)"/><path d="M 399.5 128.5 L 428.2 128.5 L 457 128.5" class="edge" data-source="suv-search" data-target="suv-stop" data-color="#3399FF" marker-end="url(#arrow)"/><path d="M 537 128.5 L 582 128.5 L 627 128.5" class="edge" data-source="suv-stop" data-target="suv-strategies" data-color="#3399FF" marker-end="url(#arrow)"/><path d="M 707 128.5 L 742 128.5 L 777 128.5" class="edge" data-source="suv-strategies" data-target="suv-model" data-color="#3399FF" marker-end="url(#arrow)"/><path d="M 877 128.5 L 977 128.5 L 1077 128.5" class="edge" data-source="suv-model" data-target="suv-comparison" data-color="#3399FF" marker-end="url(#arrow)"/><path d="M 1187 128.5 L 1195 128.5 L 1195 174 L 1187 174" class="edge" data-source="suv-comparison" data-target="suv-naming" data-color="#3399FF" marker-end="url(#arrow)"/><path d="M 1187 128.5 L 1342 128.5 L 1497 128.5" class="edge" data-source="suv-comparison" data-target="suv-other-versions" data-color="#3399FF" marker-end="url(#arrow)"/><path d="M 877 128.5 L 902 128.5 L 902 247.5 L 927 247.5" class="edge" data-source="suv-model" data-target="suv-year-before" data-color="#3399FF" marker-end="url(#arrow)"/><path d="M 877 128.5 L 902 128.5 L 902 294.5 L 927 294.5" class="edge" data-source="suv-model" data-target="suv-year-after" data-color="#3399FF" marker-end="url(#arrow)"/><path d="M 877 128.5 L 915 128.5 L 915 175 L 927 175" class="edge" data-source="suv-model" data-target="suv-independent" data-color="#3399FF" marker-end="url(#arrow)"/><path d="M 207 247 L 262 247 L 262 247.5 L 317 247.5" class="edge" data-source="suv-cut-20-before" data-target="suv-year-params-20-before" data-color="#475569" marker-end="url(#arrow)"/><path d="M 207 293 L 262 293 L 262 293.5 L 317 293.5" class="edge" data-source="suv-cut-20-after" data-target="suv-year-params-20-after" data-color="#475569" marker-end="url(#arrow)"/><path d="M 207 338 L 712 338 L 1217 338" class="edge" data-source="suv-cut-18-before" data-target="suv-validation-18-before" data-color="#475569" marker-end="url(#arrow)"/><path d="M 877 128.5 L 1199 128.5 L 1199 338 L 1217 338" class="edge" data-source="suv-model" data-target="suv-validation-18-before" data-color="#3399FF" marker-end="url(#arrow)"/><path d="M 207 383 L 712 383 L 1217 383" class="edge" data-source="suv-cut-18-after" data-target="suv-validation-18-after" data-color="#475569" marker-end="url(#arrow)"/><path d="M 877 128.5 L 1199 128.5 L 1199 383 L 1217 383" class="edge" data-source="suv-model" data-target="suv-validation-18-after" data-color="#3399FF" marker-end="url(#arrow)"/><path d="M 207 428 L 712 428 L 1217 428" class="edge" data-source="suv-cut-19-before" data-target="suv-validation-19-before" data-color="#475569" marker-end="url(#arrow)"/><path d="M 877 128.5 L 1199 128.5 L 1199 428 L 1217 428" class="edge" data-source="suv-model" data-target="suv-validation-19-before" data-color="#3399FF" marker-end="url(#arrow)"/><path d="M 207 474 L 712 474 L 1217 474" class="edge" data-source="suv-cut-19-after" data-target="suv-validation-19-after" data-color="#475569" marker-end="url(#arrow)"/><path d="M 877 128.5 L 1199 128.5 L 1199 474 L 1217 474" class="edge" data-source="suv-model" data-target="suv-validation-19-after" data-color="#3399FF" marker-end="url(#arrow)"/><path d="M 207 518 L 712 518 L 1217 518" class="edge" data-source="suv-cut-21-before" data-target="suv-validation-21-before" data-color="#475569" marker-end="url(#arrow)"/><path d="M 877 128.5 L 1199 128.5 L 1199 518 L 1217 518" class="edge" data-source="suv-model" data-target="suv-validation-21-before" data-color="#3399FF" marker-end="url(#arrow)"/><path d="M 207 560 L 712 560 L 1217 560" class="edge" data-source="suv-cut-21-after" data-target="suv-validation-21-after" data-color="#475569" marker-end="url(#arrow)"/><path d="M 877 128.5 L 1199 128.5 L 1199 560 L 1217 560" class="edge" data-source="suv-model" data-target="suv-validation-21-after" data-color="#3399FF" marker-end="url(#arrow)"/><path d="M 310 673 L 833.5 673 L 1357 673" class="edge" data-source="suv-input-independent-segments" data-target="suv-test-independent-segments" data-color="#475569" marker-end="url(#arrow)"/><path d="M 877 128.5 L 1340 128.5 L 1340 673 L 1357 673" class="edge" data-source="suv-model" data-target="suv-test-independent-segments" data-color="#3399FF" marker-end="url(#arrow)"/><path d="M 310 719 L 833.5 719 L 1357 719" class="edge" data-source="suv-input-loose" data-target="suv-test-loose" data-color="#475569" marker-end="url(#arrow)"/><path d="M 877 128.5 L 1340 128.5 L 1340 719 L 1357 719" class="edge" data-source="suv-model" data-target="suv-test-loose" data-color="#3399FF" marker-end="url(#arrow)"/><g class="node dataset-node is-stage" data-id="suv-stage-1" data-label="A03：min_cluster_size" data-node-note="【已確認流程】
+新版參數敏感度尚未執行。固定 UMAP，掃描 min_cluster_size：50–400 每次增加 25，再加 500–1000 每次增加 100，共 21 組；需明列 min_samples。此項保留作後續補驗。" data-note-kind="planned" data-note-title="A03：min_cluster_size" data-status="已確認流程" tabindex="0" role="button" aria-label="A03：min_cluster_size，已確認流程" aria-describedby="suv-stage-1-description"><title data-hint-fallback="true">【已確認流程】
+新版參數敏感度尚未執行。固定 UMAP，掃描 min_cluster_size：50–400 每次增加 25，再加 500–1000 每次增加 100，共 21 組；需明列 min_samples。此項保留作後續補驗。</title><desc id="suv-stage-1-description">【已確認流程】
+新版參數敏感度尚未執行。固定 UMAP，掃描 min_cluster_size：50–400 每次增加 25，再加 500–1000 每次增加 100，共 21 組；需明列 min_samples。此項保留作後續補驗。</desc><rect x="47.0" y="19" width="230.0" height="40.0" fill="#ff4d00" stroke="#FF0000"/><text x="65.0" y="44.425" fill="#ffffff" font-size="15.5"><tspan x="65.0" dy="0">A03：min_cluster_size</tspan></text></g><g class="node is-stage" data-id="suv-stage-14" data-label="A04：UMAP" data-node-note="【已確認流程】
+此分支先使用選定主文字版本；參數來源與是否另行搜尋需記錄。尚未執行新版範圍模型。" data-note-kind="planned" data-note-title="A04：UMAP" data-status="已確認流程" tabindex="0" role="button" aria-label="A04：UMAP，已確認流程" aria-describedby="suv-stage-14-description"><title data-hint-fallback="true">【已確認流程】
+此分支先使用選定主文字版本；參數來源與是否另行搜尋需記錄。尚未執行新版範圍模型。</title><desc id="suv-stage-14-description">【已確認流程】
+此分支先使用選定主文字版本；參數來源與是否另行搜尋需記錄。尚未執行新版範圍模型。</desc><rect x="317.0" y="19" width="100.0" height="40.5" fill="#6a00ff" stroke="#3700CC"/><text x="367.0" y="44.5" fill="#ffffff" font-size="15.0"><tspan x="367.0" dy="0">A04：UMAP</tspan></text></g><g class="node is-stage" data-id="suv-stage-28" data-label="A05：停用詞" data-node-note="【已確認流程】
+沿用 M02 的 170 詞加英文停用詞為共同基準，需鎖定版本與雜湊；repl-y 另加 brand、model。A05-8 repl 錯誤運行結果不納入。" data-note-kind="planned" data-note-title="A05：停用詞" data-status="已確認流程" tabindex="0" role="button" aria-label="A05：停用詞，已確認流程" aria-describedby="suv-stage-28-description"><title data-hint-fallback="true">【已確認流程】
+沿用 M02 的 170 詞加英文停用詞為共同基準，需鎖定版本與雜湊；repl-y 另加 brand、model。A05-8 repl 錯誤運行結果不納入。</title><desc id="suv-stage-28-description">【已確認流程】
+沿用 M02 的 170 詞加英文停用詞為共同基準，需鎖定版本與雜湊；repl-y 另加 brand、model。A05-8 repl 錯誤運行結果不納入。</desc><rect x="457.0" y="20" width="130.0" height="39.5" fill="#0050ef" stroke="#001DBC"/><text x="522.0" y="45.35" fill="#ffffff" font-size="16.0"><tspan x="522.0" dy="0">A05：停用詞</tspan></text></g><g class="node is-stage" data-id="suv-stage-46" data-label="M01：主程式 （三策略）" data-node-note="【已確認流程】
+新版三策略結果尚未產出：最低雜訊、最多主題、最佳平衡。" data-note-kind="planned" data-note-title="M01：主程式 （三策略）" data-status="已確認流程" tabindex="0" role="button" aria-label="M01：主程式 （三策略），已確認流程" aria-describedby="suv-stage-46-description"><title data-hint-fallback="true">【已確認流程】
+新版三策略結果尚未產出：最低雜訊、最多主題、最佳平衡。</title><desc id="suv-stage-46-description">【已確認流程】
+新版三策略結果尚未產出：最低雜訊、最多主題、最佳平衡。</desc><rect x="627.0" y="20" width="120.0" height="59.5" fill="#333333" stroke="#FFFFFF"/><text x="687.0" y="46.07" fill="#FFFFFF" font-size="16.0"><tspan x="687.0" dy="0">M01：主程式</tspan><tspan x="687.0" dy="18.56">（三策略）</tspan></text></g><g class="node is-stage" data-id="suv-stage-47" data-label="M02：主程式 （單一參數）" data-node-note="【已確認流程】
+此分支先使用主比較選定的文字版本建立範圍模型；不預設另外跑四個文字版本或 50 次命名。" data-note-kind="planned" data-note-title="M02：主程式 （單一參數）" data-status="已確認流程" tabindex="0" role="button" aria-label="M02：主程式 （單一參數），已確認流程" aria-describedby="suv-stage-47-description"><title data-hint-fallback="true">【已確認流程】
+此分支先使用主比較選定的文字版本建立範圍模型；不預設另外跑四個文字版本或 50 次命名。</title><desc id="suv-stage-47-description">【已確認流程】
+此分支先使用主比較選定的文字版本建立範圍模型；不預設另外跑四個文字版本或 50 次命名。</desc><rect x="777.0" y="19" width="120.0" height="59.5" fill="#e51400" stroke="#B20000"/><text x="837.0" y="45.07" fill="#FFFFFF" font-size="16.0"><tspan x="837.0" dy="0">M02：主程式</tspan><tspan x="837.0" dy="18.56">（單一參數）</tspan></text></g><g class="node is-stage" data-id="suv-stage-70" data-label="M03：主程式 （年份切分）" data-node-note="【已確認流程】
+年份比較以共同主題空間為主；各年代獨立建模作補充驗證。兩段為 2008–2019 與 2020–2025。" data-note-kind="planned" data-note-title="M03：主程式 （年份切分）" data-status="已確認流程" tabindex="0" role="button" aria-label="M03：主程式 （年份切分），已確認流程" aria-describedby="suv-stage-70-description"><title data-hint-fallback="true">【已確認流程】
+年份比較以共同主題空間為主；各年代獨立建模作補充驗證。兩段為 2008–2019 與 2020–2025。</title><desc id="suv-stage-70-description">【已確認流程】
+年份比較以共同主題空間為主；各年代獨立建模作補充驗證。兩段為 2008–2019 與 2020–2025。</desc><rect x="927.0" y="19" width="120.0" height="59.5" fill="#e51400" stroke="#B20000"/><text x="987.0" y="45.07" fill="#FFFFFF" font-size="16.0"><tspan x="987.0" dy="0">M03：主程式</tspan><tspan x="987.0" dy="18.56">（年份切分）</tspan></text></g><g class="node is-stage" data-id="suv-stage-84" data-label="T01：驗證 （範圍）" data-node-note="【已確認流程】
+與基本主分析比較範圍改變後的主題語意、分布、雜訊與集中度；新版結果尚未建立。" data-note-kind="planned" data-note-title="T01：驗證 （範圍）" data-status="已確認流程" tabindex="0" role="button" aria-label="T01：驗證 （範圍），已確認流程" aria-describedby="suv-stage-84-description"><title data-hint-fallback="true">【已確認流程】
+與基本主分析比較範圍改變後的主題語意、分布、雜訊與集中度；新版結果尚未建立。</title><desc id="suv-stage-84-description">【已確認流程】
+與基本主分析比較範圍改變後的主題語意、分布、雜訊與集中度；新版結果尚未建立。</desc><rect x="1077.0" y="20" width="110.0" height="59.5" fill="#008a00" stroke="#005700"/><text x="1132.0" y="46.07" fill="#ffffff" font-size="16.0"><tspan x="1132.0" dy="0">T01：驗證</tspan><tspan x="1132.0" dy="18.56">（範圍）</tspan></text></g><g class="node is-stage" data-id="suv-stage-88" data-label="T02：驗證 （年份切）" data-node-note="【已確認流程】
+替代年份切點保留為必要時的補充驗證，本分支尚未執行。" data-note-kind="planned" data-note-title="T02：驗證 （年份切）" data-status="已確認流程" tabindex="0" role="button" aria-label="T02：驗證 （年份切），已確認流程" aria-describedby="suv-stage-88-description"><title data-hint-fallback="true">【已確認流程】
+替代年份切點保留為必要時的補充驗證，本分支尚未執行。</title><desc id="suv-stage-88-description">【已確認流程】
+替代年份切點保留為必要時的補充驗證，本分支尚未執行。</desc><rect x="1217.0" y="21" width="110.0" height="59.5" fill="#008a00" stroke="#005700"/><text x="1272.0" y="47.07" fill="#ffffff" font-size="16.0"><tspan x="1272.0" dy="0">T02：驗證</tspan><tspan x="1272.0" dy="18.56">（年份切）</tspan></text></g><g class="node is-stage" data-id="suv-stage-95" data-label="T03：驗證 （分段）" data-node-note="【已確認流程】
+分段流程與寬鬆分段保留為必要時的補驗，不預設本分支全部追加執行。" data-note-kind="planned" data-note-title="T03：驗證 （分段）" data-status="已確認流程" tabindex="0" role="button" aria-label="T03：驗證 （分段），已確認流程" aria-describedby="suv-stage-95-description"><title data-hint-fallback="true">【已確認流程】
+分段流程與寬鬆分段保留為必要時的補驗，不預設本分支全部追加執行。</title><desc id="suv-stage-95-description">【已確認流程】
+分段流程與寬鬆分段保留為必要時的補驗，不預設本分支全部追加執行。</desc><rect x="1357.0" y="20" width="110.0" height="59.5" fill="#008a00" stroke="#005700"/><text x="1412.0" y="46.07" fill="#ffffff" font-size="16.0"><tspan x="1412.0" dy="0">T03：驗證</tspan><tspan x="1412.0" dy="18.56">（分段）</tspan></text></g><g class="node is-stage" data-id="suv-stage-98" data-label="T04：補驗 （版本）" data-node-note="【已確認流程】
+先使用主比較選定的文字版本，只有必要時才補其他前處理版本；尚未執行。" data-note-kind="planned" data-note-title="T04：補驗 （版本）" data-status="已確認流程" tabindex="0" role="button" aria-label="T04：補驗 （版本），已確認流程" aria-describedby="suv-stage-98-description"><title data-hint-fallback="true">【已確認流程】
+先使用主比較選定的文字版本，只有必要時才補其他前處理版本；尚未執行。</title><desc id="suv-stage-98-description">【已確認流程】
+先使用主比較選定的文字版本，只有必要時才補其他前處理版本；尚未執行。</desc><rect x="1497.0" y="21" width="110.0" height="59.5" fill="#008a00" stroke="#005700"/><text x="1552.0" y="47.07" fill="#ffffff" font-size="16.0"><tspan x="1552.0" dy="0">T04：補驗</tspan><tspan x="1552.0" dy="18.56">（版本）</tspan></text></g><g class="node dataset-node is-pending" data-id="suv-version" data-label="主版本_tok(para12-80)" data-node-note="【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+主比較尚未選定勝出版本。先使用選出的 orig／del／repl／repl-y 之一；必要時再補其他版本。" data-note-kind="planned" data-note-title="主版本_tok(para12-80)" data-status="資料暫緩" tabindex="0" role="button" aria-label="主版本_tok(para12-80)，資料暫緩" aria-describedby="suv-version-description"><title data-hint-fallback="true">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+主比較尚未選定勝出版本。先使用選出的 orig／del／repl／repl-y 之一；必要時再補其他版本。</title><desc id="suv-version-description">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+主比較尚未選定勝出版本。先使用選出的 orig／del／repl／repl-y 之一；必要時再補其他版本。</desc><rect x="47" y="112.5" width="230" height="32" fill="#e7e7e7" stroke="#969696"/><text x="65" y="133.05" fill="#424242" font-size="13"><tspan x="65" dy="0">主版本_tok(para12-80)</tspan></text></g><g class="node is-pending" data-id="suv-search" data-label="主版本" data-node-note="【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+本範圍的新版模型與參數檢查尚未執行。記錄沿用設定與另行調參的結果。
+
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。" data-note-kind="planned" data-note-title="主版本" data-status="資料暫緩" tabindex="0" role="button" aria-label="主版本，資料暫緩" aria-describedby="suv-search-description"><title data-hint-fallback="true">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+本範圍的新版模型與參數檢查尚未執行。記錄沿用設定與另行調參的結果。
+
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。</title><desc id="suv-search-description">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+本範圍的新版模型與參數檢查尚未執行。記錄沿用設定與另行調參的結果。
+
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。</desc><rect x="317" y="112.5" width="82.5" height="32" fill="#e7e7e7" stroke="#969696"/><text x="358.25" y="133.05" fill="#424242" font-size="13"><tspan x="358.25" dy="0">主版本</tspan></text></g><g class="node is-pending" data-id="suv-stop" data-label="主版本" data-node-note="【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+尚未按選定主版本鎖定此分支的停用詞清單與配置。
+
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。" data-note-kind="planned" data-note-title="主版本" data-status="資料暫緩" tabindex="0" role="button" aria-label="主版本，資料暫緩" aria-describedby="suv-stop-description"><title data-hint-fallback="true">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+尚未按選定主版本鎖定此分支的停用詞清單與配置。
+
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。</title><desc id="suv-stop-description">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+尚未按選定主版本鎖定此分支的停用詞清單與配置。
+
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。</desc><rect x="457" y="112.5" width="80" height="32" fill="#e7e7e7" stroke="#969696"/><text x="497.0" y="133.05" fill="#424242" font-size="13"><tspan x="497.0" dy="0">主版本</tspan></text></g><g class="node is-pending" data-id="suv-strategies" data-label="主版本" data-node-note="【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+本分支的候選模型尚未建立。保留三策略與穩定性設定來源，區分固定參數及另行調參的結果。
+
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。" data-note-kind="planned" data-note-title="主版本" data-status="資料暫緩" tabindex="0" role="button" aria-label="主版本，資料暫緩" aria-describedby="suv-strategies-description"><title data-hint-fallback="true">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+本分支的候選模型尚未建立。保留三策略與穩定性設定來源，區分固定參數及另行調參的結果。
+
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。</title><desc id="suv-strategies-description">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+本分支的候選模型尚未建立。保留三策略與穩定性設定來源，區分固定參數及另行調參的結果。
+
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。</desc><rect x="627" y="112.5" width="80" height="32" fill="#e7e7e7" stroke="#969696"/><text x="667.0" y="133.05" fill="#424242" font-size="13"><tspan x="667.0" dy="0">主版本</tspan></text></g><g class="node is-pending" data-id="suv-model" data-label="主版本" data-node-note="【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+本分支的新版範圍模型尚未執行。先使用主比較選定的文字版本。
+
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。" data-note-kind="planned" data-note-title="主版本" data-status="資料暫緩" tabindex="0" role="button" aria-label="主版本，資料暫緩" aria-describedby="suv-model-description"><title data-hint-fallback="true">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+本分支的新版範圍模型尚未執行。先使用主比較選定的文字版本。
+
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。</title><desc id="suv-model-description">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+本分支的新版範圍模型尚未執行。先使用主比較選定的文字版本。
+
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。</desc><rect x="777" y="112.5" width="100" height="32" fill="#e7e7e7" stroke="#969696"/><text x="827.0" y="133.05" fill="#424242" font-size="13"><tspan x="827.0" dy="0">主版本</tspan></text></g><g class="node is-pending" data-id="suv-comparison" data-label="範圍對照" data-node-note="【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+基本主模型及本分支模型尚未完成，尚無範圍對照結果。以代表詞與文本對照語意，不直接對齊不同模型的 topic 編號。
+
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。" data-note-kind="planned" data-note-title="範圍對照" data-status="資料暫緩" tabindex="0" role="button" aria-label="範圍對照，資料暫緩" aria-describedby="suv-comparison-description"><title data-hint-fallback="true">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+基本主模型及本分支模型尚未完成，尚無範圍對照結果。以代表詞與文本對照語意，不直接對齊不同模型的 topic 編號。
+
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。</title><desc id="suv-comparison-description">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+基本主模型及本分支模型尚未完成，尚無範圍對照結果。以代表詞與文本對照語意，不直接對齊不同模型的 topic 編號。
+
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。</desc><rect x="1077" y="112.5" width="110" height="32" fill="#e7e7e7" stroke="#969696"/><text x="1132.0" y="133.05" fill="#424242" font-size="13"><tspan x="1132.0" dy="0">範圍對照</tspan></text></g><g class="node is-pending" data-id="suv-naming" data-label="候選命名" data-node-note="【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+尚未建立新版主題，因此尚未呼叫 LLM 作對應命名。" data-note-kind="planned" data-note-title="候選命名" data-status="資料暫緩" tabindex="0" role="button" aria-label="候選命名，資料暫緩" aria-describedby="suv-naming-description"><title data-hint-fallback="true">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+尚未建立新版主題，因此尚未呼叫 LLM 作對應命名。</title><desc id="suv-naming-description">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+尚未建立新版主題，因此尚未呼叫 LLM 作對應命名。</desc><rect x="1077" y="158" width="110" height="32" fill="#e7e7e7" stroke="#969696"/><text x="1132.0" y="178.55" fill="#424242" font-size="13"><tspan x="1132.0" dy="0">候選命名</tspan></text></g><g class="node is-pending" data-id="suv-other-versions" data-label="必要時補其他版" data-node-note="【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+主比較尚未選定版本；此分支先使用主版本，其他文字版本僅在需要時補做。" data-note-kind="planned" data-note-title="必要時補其他版" data-status="資料暫緩" tabindex="0" role="button" aria-label="必要時補其他版，資料暫緩" aria-describedby="suv-other-versions-description"><title data-hint-fallback="true">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+主比較尚未選定版本；此分支先使用主版本，其他文字版本僅在需要時補做。</title><desc id="suv-other-versions-description">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+主比較尚未選定版本；此分支先使用主版本，其他文字版本僅在需要時補做。</desc><rect x="1497" y="112.5" width="110" height="32" fill="#e7e7e7" stroke="#969696"/><text x="1552.0" y="133.05" fill="#424242" font-size="13"><tspan x="1552.0" dy="0">必要時補其他版</tspan></text></g><g class="node is-pending" data-id="suv-year-before" data-label="2020 前" data-node-note="【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+新版全年主模型尚未建立；兩段沿用同一主題空間，不能引用舊模型的數值。
+
+2008–2019／2020–2025。分別呈現段落占比與影片等權重統計，明列 noise 與分母。" data-note-kind="planned" data-note-title="2020 前" data-status="資料暫緩" tabindex="0" role="button" aria-label="2020 前，資料暫緩" aria-describedby="suv-year-before-description"><title data-hint-fallback="true">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+新版全年主模型尚未建立；兩段沿用同一主題空間，不能引用舊模型的數值。
+
+2008–2019／2020–2025。分別呈現段落占比與影片等權重統計，明列 noise 與分母。</title><desc id="suv-year-before-description">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+新版全年主模型尚未建立；兩段沿用同一主題空間，不能引用舊模型的數值。
+
+2008–2019／2020–2025。分別呈現段落占比與影片等權重統計，明列 noise 與分母。</desc><rect x="927" y="231.5" width="100" height="32" fill="#e7e7e7" stroke="#969696"/><text x="977.0" y="252.05" fill="#424242" font-size="13"><tspan x="977.0" dy="0">2020 前</tspan></text></g><g class="node is-pending" data-id="suv-year-after" data-label="2020 後" data-node-note="【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+新版全年主模型尚未建立；兩段沿用同一主題空間，不能引用舊模型的數值。
+
+2008–2019／2020–2025。分別呈現段落占比與影片等權重統計，明列 noise 與分母。" data-note-kind="planned" data-note-title="2020 後" data-status="資料暫緩" tabindex="0" role="button" aria-label="2020 後，資料暫緩" aria-describedby="suv-year-after-description"><title data-hint-fallback="true">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+新版全年主模型尚未建立；兩段沿用同一主題空間，不能引用舊模型的數值。
+
+2008–2019／2020–2025。分別呈現段落占比與影片等權重統計，明列 noise 與分母。</title><desc id="suv-year-after-description">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+新版全年主模型尚未建立；兩段沿用同一主題空間，不能引用舊模型的數值。
+
+2008–2019／2020–2025。分別呈現段落占比與影片等權重統計，明列 noise 與分母。</desc><rect x="927" y="278.5" width="100" height="32" fill="#e7e7e7" stroke="#969696"/><text x="977.0" y="299.05" fill="#424242" font-size="13"><tspan x="977.0" dy="0">2020 後</tspan></text></g><g class="node is-pending" data-id="suv-independent" data-label="獨立建模補驗" data-node-note="【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+新版兩年代獨立模型尚未執行。
+
+不同模型的同號主題不直接視為同一主題，需以代表詞與代表文本做語意對應。" data-note-kind="planned" data-note-title="獨立建模補驗" data-status="資料暫緩" tabindex="0" role="button" aria-label="獨立建模補驗，資料暫緩" aria-describedby="suv-independent-description"><title data-hint-fallback="true">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+新版兩年代獨立模型尚未執行。
+
+不同模型的同號主題不直接視為同一主題，需以代表詞與代表文本做語意對應。</title><desc id="suv-independent-description">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+新版兩年代獨立模型尚未執行。
+
+不同模型的同號主題不直接視為同一主題，需以代表詞與代表文本做語意對應。</desc><rect x="927" y="159" width="120" height="32" fill="#e7e7e7" stroke="#969696"/><text x="987.0" y="179.55" fill="#424242" font-size="13"><tspan x="987.0" dy="0">獨立建模補驗</tspan></text></g><g class="node is-pending" data-id="suv-year-datasets" data-label="[C]_min" data-node-note="【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+年份版本由同一套母資料分組，不重複合併不同切點；新版歸組與模型尚未執行。" data-note-kind="planned" data-note-title="[C]_min" data-status="資料暫緩" tabindex="0" role="button" aria-label="[C]_min，資料暫緩" aria-describedby="suv-year-datasets-description"><title data-hint-fallback="true">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+年份版本由同一套母資料分組，不重複合併不同切點；新版歸組與模型尚未執行。</title><desc id="suv-year-datasets-description">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+年份版本由同一套母資料分組，不重複合併不同切點；新版歸組與模型尚未執行。</desc><rect x="47" y="171" width="230" height="40" fill="#e7e7e7" stroke="#969696"/><text x="162.0" y="195.55" fill="#424242" font-size="13"><tspan x="162.0" dy="0">[C]_min</tspan></text></g><g class="node is-pending" data-id="suv-cut-20-before" data-label="2020 前 (08–19)" data-node-note="【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+此分支的新資料範圍與主模型尚未就緒；尚未建立對應年份分組。
+
+從同一套嚴格母資料分組，保留原始上傳年份與分析年份映射。" data-note-kind="planned" data-note-title="2020 前 (08–19)" data-status="資料暫緩" tabindex="0" role="button" aria-label="2020 前 (08–19)，資料暫緩" aria-describedby="suv-cut-20-before-description"><title data-hint-fallback="true">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+此分支的新資料範圍與主模型尚未就緒；尚未建立對應年份分組。
+
+從同一套嚴格母資料分組，保留原始上傳年份與分析年份映射。</title><desc id="suv-cut-20-before-description">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+此分支的新資料範圍與主模型尚未就緒；尚未建立對應年份分組。
+
+從同一套嚴格母資料分組，保留原始上傳年份與分析年份映射。</desc><rect x="47" y="231" width="160" height="32" fill="#e7e7e7" stroke="#969696"/><text x="127.0" y="251.55" fill="#424242" font-size="13"><tspan x="127.0" dy="0">2020 前 (08–19)</tspan></text></g><g class="node is-pending" data-id="suv-year-params-20-before" data-label="2020 前" data-node-note="【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+新版年代參數與補充驗證尚未執行；主分析先沿用全年共同主題空間。" data-note-kind="planned" data-note-title="2020 前" data-status="資料暫緩" tabindex="0" role="button" aria-label="2020 前，資料暫緩" aria-describedby="suv-year-params-20-before-description"><title data-hint-fallback="true">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+新版年代參數與補充驗證尚未執行；主分析先沿用全年共同主題空間。</title><desc id="suv-year-params-20-before-description">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+新版年代參數與補充驗證尚未執行；主分析先沿用全年共同主題空間。</desc><rect x="317" y="231.5" width="82.5" height="32" fill="#e7e7e7" stroke="#969696"/><text x="358.25" y="252.05" fill="#424242" font-size="13"><tspan x="358.25" dy="0">2020 前</tspan></text></g><g class="node is-pending" data-id="suv-cut-20-after" data-label="2020 後 (20–25)" data-node-note="【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+此分支的新資料範圍與主模型尚未就緒；尚未建立對應年份分組。
+
+從同一套嚴格母資料分組，保留原始上傳年份與分析年份映射。" data-note-kind="planned" data-note-title="2020 後 (20–25)" data-status="資料暫緩" tabindex="0" role="button" aria-label="2020 後 (20–25)，資料暫緩" aria-describedby="suv-cut-20-after-description"><title data-hint-fallback="true">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+此分支的新資料範圍與主模型尚未就緒；尚未建立對應年份分組。
+
+從同一套嚴格母資料分組，保留原始上傳年份與分析年份映射。</title><desc id="suv-cut-20-after-description">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+此分支的新資料範圍與主模型尚未就緒；尚未建立對應年份分組。
+
+從同一套嚴格母資料分組，保留原始上傳年份與分析年份映射。</desc><rect x="47" y="277" width="160" height="32" fill="#e7e7e7" stroke="#969696"/><text x="127.0" y="297.55" fill="#424242" font-size="13"><tspan x="127.0" dy="0">2020 後 (20–25)</tspan></text></g><g class="node is-pending" data-id="suv-year-params-20-after" data-label="2020 後" data-node-note="【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+新版年代參數與補充驗證尚未執行；主分析先沿用全年共同主題空間。" data-note-kind="planned" data-note-title="2020 後" data-status="資料暫緩" tabindex="0" role="button" aria-label="2020 後，資料暫緩" aria-describedby="suv-year-params-20-after-description"><title data-hint-fallback="true">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+新版年代參數與補充驗證尚未執行；主分析先沿用全年共同主題空間。</title><desc id="suv-year-params-20-after-description">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+新版年代參數與補充驗證尚未執行；主分析先沿用全年共同主題空間。</desc><rect x="317" y="277.5" width="82.5" height="32" fill="#e7e7e7" stroke="#969696"/><text x="358.25" y="298.05" fill="#424242" font-size="13"><tspan x="358.25" dy="0">2020 後</tspan></text></g><g class="node is-pending" data-id="suv-cut-18-before" data-label="2018 前 (08–17)" data-node-note="【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+此分支的新資料範圍與主模型尚未就緒；尚未建立對應年份分組。
+
+從同一套嚴格母資料分組，保留原始上傳年份與分析年份映射。" data-note-kind="planned" data-note-title="2018 前 (08–17)" data-status="資料暫緩" tabindex="0" role="button" aria-label="2018 前 (08–17)，資料暫緩" aria-describedby="suv-cut-18-before-description"><title data-hint-fallback="true">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+此分支的新資料範圍與主模型尚未就緒；尚未建立對應年份分組。
+
+從同一套嚴格母資料分組，保留原始上傳年份與分析年份映射。</title><desc id="suv-cut-18-before-description">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+此分支的新資料範圍與主模型尚未就緒；尚未建立對應年份分組。
+
+從同一套嚴格母資料分組，保留原始上傳年份與分析年份映射。</desc><rect x="47" y="322" width="160" height="32" fill="#e7e7e7" stroke="#969696"/><text x="127.0" y="342.55" fill="#424242" font-size="13"><tspan x="127.0" dy="0">2018 前 (08–17)</tspan></text></g><g class="node is-pending" data-id="suv-validation-18-before" data-label="2018 前" data-node-note="【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+新版替代年份切點驗證尚未執行。
+
+2018／2019／2021 切點從同一母資料分組；不是將不同切點資料再加總。" data-note-kind="planned" data-note-title="2018 前" data-status="資料暫緩" tabindex="0" role="button" aria-label="2018 前，資料暫緩" aria-describedby="suv-validation-18-before-description"><title data-hint-fallback="true">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+新版替代年份切點驗證尚未執行。
+
+2018／2019／2021 切點從同一母資料分組；不是將不同切點資料再加總。</title><desc id="suv-validation-18-before-description">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+新版替代年份切點驗證尚未執行。
+
+2018／2019／2021 切點從同一母資料分組；不是將不同切點資料再加總。</desc><rect x="1217" y="322" width="100" height="32" fill="#e7e7e7" stroke="#969696"/><text x="1267.0" y="342.55" fill="#424242" font-size="13"><tspan x="1267.0" dy="0">2018 前</tspan></text></g><g class="node is-pending" data-id="suv-cut-18-after" data-label="2018 後 (18–25)" data-node-note="【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+此分支的新資料範圍與主模型尚未就緒；尚未建立對應年份分組。
+
+從同一套嚴格母資料分組，保留原始上傳年份與分析年份映射。" data-note-kind="planned" data-note-title="2018 後 (18–25)" data-status="資料暫緩" tabindex="0" role="button" aria-label="2018 後 (18–25)，資料暫緩" aria-describedby="suv-cut-18-after-description"><title data-hint-fallback="true">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+此分支的新資料範圍與主模型尚未就緒；尚未建立對應年份分組。
+
+從同一套嚴格母資料分組，保留原始上傳年份與分析年份映射。</title><desc id="suv-cut-18-after-description">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+此分支的新資料範圍與主模型尚未就緒；尚未建立對應年份分組。
+
+從同一套嚴格母資料分組，保留原始上傳年份與分析年份映射。</desc><rect x="47" y="367" width="160" height="32" fill="#e7e7e7" stroke="#969696"/><text x="127.0" y="387.55" fill="#424242" font-size="13"><tspan x="127.0" dy="0">2018 後 (18–25)</tspan></text></g><g class="node is-pending" data-id="suv-validation-18-after" data-label="2018 後" data-node-note="【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+新版替代年份切點驗證尚未執行。
+
+2018／2019／2021 切點從同一母資料分組；不是將不同切點資料再加總。" data-note-kind="planned" data-note-title="2018 後" data-status="資料暫緩" tabindex="0" role="button" aria-label="2018 後，資料暫緩" aria-describedby="suv-validation-18-after-description"><title data-hint-fallback="true">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+新版替代年份切點驗證尚未執行。
+
+2018／2019／2021 切點從同一母資料分組；不是將不同切點資料再加總。</title><desc id="suv-validation-18-after-description">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+新版替代年份切點驗證尚未執行。
+
+2018／2019／2021 切點從同一母資料分組；不是將不同切點資料再加總。</desc><rect x="1217" y="367" width="100" height="32" fill="#e7e7e7" stroke="#969696"/><text x="1267.0" y="387.55" fill="#424242" font-size="13"><tspan x="1267.0" dy="0">2018 後</tspan></text></g><g class="node is-pending" data-id="suv-cut-19-before" data-label="2019 前 (08–18)" data-node-note="【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+此分支的新資料範圍與主模型尚未就緒；尚未建立對應年份分組。
+
+從同一套嚴格母資料分組，保留原始上傳年份與分析年份映射。" data-note-kind="planned" data-note-title="2019 前 (08–18)" data-status="資料暫緩" tabindex="0" role="button" aria-label="2019 前 (08–18)，資料暫緩" aria-describedby="suv-cut-19-before-description"><title data-hint-fallback="true">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+此分支的新資料範圍與主模型尚未就緒；尚未建立對應年份分組。
+
+從同一套嚴格母資料分組，保留原始上傳年份與分析年份映射。</title><desc id="suv-cut-19-before-description">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+此分支的新資料範圍與主模型尚未就緒；尚未建立對應年份分組。
+
+從同一套嚴格母資料分組，保留原始上傳年份與分析年份映射。</desc><rect x="47" y="412" width="160" height="32" fill="#e7e7e7" stroke="#969696"/><text x="127.0" y="432.55" fill="#424242" font-size="13"><tspan x="127.0" dy="0">2019 前 (08–18)</tspan></text></g><g class="node is-pending" data-id="suv-validation-19-before" data-label="2019 前" data-node-note="【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+新版替代年份切點驗證尚未執行。
+
+2018／2019／2021 切點從同一母資料分組；不是將不同切點資料再加總。" data-note-kind="planned" data-note-title="2019 前" data-status="資料暫緩" tabindex="0" role="button" aria-label="2019 前，資料暫緩" aria-describedby="suv-validation-19-before-description"><title data-hint-fallback="true">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+新版替代年份切點驗證尚未執行。
+
+2018／2019／2021 切點從同一母資料分組；不是將不同切點資料再加總。</title><desc id="suv-validation-19-before-description">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+新版替代年份切點驗證尚未執行。
+
+2018／2019／2021 切點從同一母資料分組；不是將不同切點資料再加總。</desc><rect x="1217" y="412" width="100" height="32" fill="#e7e7e7" stroke="#969696"/><text x="1267.0" y="432.55" fill="#424242" font-size="13"><tspan x="1267.0" dy="0">2019 前</tspan></text></g><g class="node is-pending" data-id="suv-cut-19-after" data-label="2019 後 (19–25)" data-node-note="【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+此分支的新資料範圍與主模型尚未就緒；尚未建立對應年份分組。
+
+從同一套嚴格母資料分組，保留原始上傳年份與分析年份映射。" data-note-kind="planned" data-note-title="2019 後 (19–25)" data-status="資料暫緩" tabindex="0" role="button" aria-label="2019 後 (19–25)，資料暫緩" aria-describedby="suv-cut-19-after-description"><title data-hint-fallback="true">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+此分支的新資料範圍與主模型尚未就緒；尚未建立對應年份分組。
+
+從同一套嚴格母資料分組，保留原始上傳年份與分析年份映射。</title><desc id="suv-cut-19-after-description">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+此分支的新資料範圍與主模型尚未就緒；尚未建立對應年份分組。
+
+從同一套嚴格母資料分組，保留原始上傳年份與分析年份映射。</desc><rect x="47" y="458" width="160" height="32" fill="#e7e7e7" stroke="#969696"/><text x="127.0" y="478.55" fill="#424242" font-size="13"><tspan x="127.0" dy="0">2019 後 (19–25)</tspan></text></g><g class="node is-pending" data-id="suv-validation-19-after" data-label="2019 後" data-node-note="【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+新版替代年份切點驗證尚未執行。
+
+2018／2019／2021 切點從同一母資料分組；不是將不同切點資料再加總。" data-note-kind="planned" data-note-title="2019 後" data-status="資料暫緩" tabindex="0" role="button" aria-label="2019 後，資料暫緩" aria-describedby="suv-validation-19-after-description"><title data-hint-fallback="true">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+新版替代年份切點驗證尚未執行。
+
+2018／2019／2021 切點從同一母資料分組；不是將不同切點資料再加總。</title><desc id="suv-validation-19-after-description">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+新版替代年份切點驗證尚未執行。
+
+2018／2019／2021 切點從同一母資料分組；不是將不同切點資料再加總。</desc><rect x="1217" y="458" width="100" height="32" fill="#e7e7e7" stroke="#969696"/><text x="1267.0" y="478.55" fill="#424242" font-size="13"><tspan x="1267.0" dy="0">2019 後</tspan></text></g><g class="node is-pending" data-id="suv-cut-21-before" data-label="2021 前 (08–20)" data-node-note="【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+此分支的新資料範圍與主模型尚未就緒；尚未建立對應年份分組。
+
+從同一套嚴格母資料分組，保留原始上傳年份與分析年份映射。" data-note-kind="planned" data-note-title="2021 前 (08–20)" data-status="資料暫緩" tabindex="0" role="button" aria-label="2021 前 (08–20)，資料暫緩" aria-describedby="suv-cut-21-before-description"><title data-hint-fallback="true">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+此分支的新資料範圍與主模型尚未就緒；尚未建立對應年份分組。
+
+從同一套嚴格母資料分組，保留原始上傳年份與分析年份映射。</title><desc id="suv-cut-21-before-description">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+此分支的新資料範圍與主模型尚未就緒；尚未建立對應年份分組。
+
+從同一套嚴格母資料分組，保留原始上傳年份與分析年份映射。</desc><rect x="47" y="502" width="160" height="32" fill="#e7e7e7" stroke="#969696"/><text x="127.0" y="522.55" fill="#424242" font-size="13"><tspan x="127.0" dy="0">2021 前 (08–20)</tspan></text></g><g class="node is-pending" data-id="suv-validation-21-before" data-label="2021 前" data-node-note="【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+新版替代年份切點驗證尚未執行。
+
+2018／2019／2021 切點從同一母資料分組；不是將不同切點資料再加總。" data-note-kind="planned" data-note-title="2021 前" data-status="資料暫緩" tabindex="0" role="button" aria-label="2021 前，資料暫緩" aria-describedby="suv-validation-21-before-description"><title data-hint-fallback="true">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+新版替代年份切點驗證尚未執行。
+
+2018／2019／2021 切點從同一母資料分組；不是將不同切點資料再加總。</title><desc id="suv-validation-21-before-description">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+新版替代年份切點驗證尚未執行。
+
+2018／2019／2021 切點從同一母資料分組；不是將不同切點資料再加總。</desc><rect x="1217" y="502" width="100" height="32" fill="#e7e7e7" stroke="#969696"/><text x="1267.0" y="522.55" fill="#424242" font-size="13"><tspan x="1267.0" dy="0">2021 前</tspan></text></g><g class="node is-pending" data-id="suv-cut-21-after" data-label="2021 後 (21–25)" data-node-note="【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+此分支的新資料範圍與主模型尚未就緒；尚未建立對應年份分組。
+
+從同一套嚴格母資料分組，保留原始上傳年份與分析年份映射。" data-note-kind="planned" data-note-title="2021 後 (21–25)" data-status="資料暫緩" tabindex="0" role="button" aria-label="2021 後 (21–25)，資料暫緩" aria-describedby="suv-cut-21-after-description"><title data-hint-fallback="true">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+此分支的新資料範圍與主模型尚未就緒；尚未建立對應年份分組。
+
+從同一套嚴格母資料分組，保留原始上傳年份與分析年份映射。</title><desc id="suv-cut-21-after-description">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+此分支的新資料範圍與主模型尚未就緒；尚未建立對應年份分組。
+
+從同一套嚴格母資料分組，保留原始上傳年份與分析年份映射。</desc><rect x="47" y="544" width="160" height="32" fill="#e7e7e7" stroke="#969696"/><text x="127.0" y="564.55" fill="#424242" font-size="13"><tspan x="127.0" dy="0">2021 後 (21–25)</tspan></text></g><g class="node is-pending" data-id="suv-validation-21-after" data-label="2021 後" data-node-note="【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+新版替代年份切點驗證尚未執行。
+
+2018／2019／2021 切點從同一母資料分組；不是將不同切點資料再加總。" data-note-kind="planned" data-note-title="2021 後" data-status="資料暫緩" tabindex="0" role="button" aria-label="2021 後，資料暫緩" aria-describedby="suv-validation-21-after-description"><title data-hint-fallback="true">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+新版替代年份切點驗證尚未執行。
+
+2018／2019／2021 切點從同一母資料分組；不是將不同切點資料再加總。</title><desc id="suv-validation-21-after-description">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+新版替代年份切點驗證尚未執行。
+
+2018／2019／2021 切點從同一母資料分組；不是將不同切點資料再加總。</desc><rect x="1217" y="544" width="100" height="32" fill="#e7e7e7" stroke="#969696"/><text x="1267.0" y="564.55" fill="#424242" font-size="13"><tspan x="1267.0" dy="0">2021 後</tspan></text></g><g class="node is-pending" data-id="suv-segment-datasets" data-label="[T3]_min" data-node-note="【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+方式二與寬鬆分段分別作後續驗證，尚未執行。" data-note-kind="planned" data-note-title="[T3]_min" data-status="資料暫緩" tabindex="0" role="button" aria-label="[T3]_min，資料暫緩" aria-describedby="suv-segment-datasets-description"><title data-hint-fallback="true">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+方式二與寬鬆分段分別作後續驗證，尚未執行。</title><desc id="suv-segment-datasets-description">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+方式二與寬鬆分段分別作後續驗證，尚未執行。</desc><rect x="47" y="602" width="230" height="40" fill="#e7e7e7" stroke="#969696"/><text x="162.0" y="626.55" fill="#424242" font-size="13"><tspan x="162.0" dy="0">[T3]_min</tspan></text></g><g class="node is-pending" data-id="suv-input-independent-segments" data-label="各版嚴格分段" data-node-note="【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+各文字版本各自從全文嚴格分段，允許段落邊界、段落數與模型可用影片數不同；尚未執行。" data-note-kind="planned" data-note-title="各版嚴格分段" data-status="資料暫緩" tabindex="0" role="button" aria-label="各版嚴格分段，資料暫緩" aria-describedby="suv-input-independent-segments-description"><title data-hint-fallback="true">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+各文字版本各自從全文嚴格分段，允許段落邊界、段落數與模型可用影片數不同；尚未執行。</title><desc id="suv-input-independent-segments-description">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+各文字版本各自從全文嚴格分段，允許段落邊界、段落數與模型可用影片數不同；尚未執行。</desc><rect x="47" y="657" width="263" height="32" fill="#e7e7e7" stroke="#969696"/><text x="178.5" y="677.55" fill="#424242" font-size="13"><tspan x="178.5" dy="0">各版嚴格分段</tspan></text></g><g class="node is-pending" data-id="suv-test-independent-segments" data-label="方式二" data-node-note="【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+各文字版本各自從全文嚴格分段，允許段落邊界、段落數與模型可用影片數不同；尚未執行。" data-note-kind="planned" data-note-title="方式二" data-status="資料暫緩" tabindex="0" role="button" aria-label="方式二，資料暫緩" aria-describedby="suv-test-independent-segments-description"><title data-hint-fallback="true">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+各文字版本各自從全文嚴格分段，允許段落邊界、段落數與模型可用影片數不同；尚未執行。</title><desc id="suv-test-independent-segments-description">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+各文字版本各自從全文嚴格分段，允許段落邊界、段落數與模型可用影片數不同；尚未執行。</desc><rect x="1357" y="657" width="123" height="32" fill="#e7e7e7" stroke="#969696"/><text x="1418.5" y="677.55" fill="#424242" font-size="13"><tspan x="1418.5" dy="0">方式二</tspan></text></g><g class="node is-pending" data-id="suv-input-loose" data-label="repl-y_tok（寬鬆段落）" data-node-note="【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+寬鬆分段驗證尚未執行。最多 3 句、以 12–80 字詞為目標，保留短尾段與原本過長單句；另報保留量及長度分布。" data-note-kind="planned" data-note-title="repl-y_tok（寬鬆段落）" data-status="資料暫緩" tabindex="0" role="button" aria-label="repl-y_tok（寬鬆段落），資料暫緩" aria-describedby="suv-input-loose-description"><title data-hint-fallback="true">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+寬鬆分段驗證尚未執行。最多 3 句、以 12–80 字詞為目標，保留短尾段與原本過長單句；另報保留量及長度分布。</title><desc id="suv-input-loose-description">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+寬鬆分段驗證尚未執行。最多 3 句、以 12–80 字詞為目標，保留短尾段與原本過長單句；另報保留量及長度分布。</desc><rect x="47" y="703" width="263" height="32" fill="#e7e7e7" stroke="#969696"/><text x="178.5" y="723.55" fill="#424242" font-size="13"><tspan x="178.5" dy="0">repl-y_tok（寬鬆段落）</tspan></text></g><g class="node is-pending" data-id="suv-test-loose" data-label="寬鬆分段" data-node-note="【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+寬鬆分段驗證尚未執行。最多 3 句、以 12–80 字詞為目標，保留短尾段與原本過長單句；另報保留量及長度分布。" data-note-kind="planned" data-note-title="寬鬆分段" data-status="資料暫緩" tabindex="0" role="button" aria-label="寬鬆分段，資料暫緩" aria-describedby="suv-test-loose-description"><title data-hint-fallback="true">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+寬鬆分段驗證尚未執行。最多 3 句、以 12–80 字詞為目標，保留短尾段與原本過長單句；另報保留量及長度分布。</title><desc id="suv-test-loose-description">【資料暫緩】
+本輪暫不新增跨界／SUV 資料，擴充版影片清單尚未建立；既有影片中的跨界／SUV 歸組也仍待核對。
+
+寬鬆分段驗證尚未執行。最多 3 句、以 12–80 字詞為目標，保留短尾段與原本過長單句；另報保留量及長度分布。</desc><rect x="1357" y="703" width="123" height="32" fill="#e7e7e7" stroke="#969696"/><text x="1418.5" y="723.55" fill="#424242" font-size="13"><tspan x="1418.5" dy="0">寬鬆分段</tspan></text></g><script><![CDATA[const edges=[...document.querySelectorAll('.edge')];const incoming=new Map();edges.forEach(e=>incoming.set(e.dataset.target,[...(incoming.get(e.dataset.target)||[]),e]));function clear(){edges.forEach(e=>{e.classList.remove('active');e.style.stroke='';});}function highlight(id){clear();const seen=new Set();function visit(k){(incoming.get(k)||[]).forEach(e=>{if(seen.has(e))return;seen.add(e);e.classList.add('active');e.style.stroke=e.dataset.color;visit(e.dataset.source);});}visit(id);}document.querySelectorAll('.node').forEach(n=>{n.addEventListener('mouseenter',()=>highlight(n.dataset.id));n.addEventListener('mouseleave',clear);n.addEventListener('focus',()=>highlight(n.dataset.id));n.addEventListener('blur',clear);});]]></script></svg>

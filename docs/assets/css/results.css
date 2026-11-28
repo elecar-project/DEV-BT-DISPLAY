@@ -17,11 +17,43 @@
 .process-overview-table th[scope="rowgroup"] { color: #254a32; background: #edf2e8; vertical-align: middle; }
 .process-title { color: #254a32; font-weight: 600; }
 .process-purpose { max-width: min(100%, calc(100vw - 68px)); }
+.result-node-tooltip { position: fixed; z-index: 2000; width: max-content; max-width: min(420px, calc(100vw - 24px)); padding: 12px 16px; border: 1px solid #7c9d8e; border-radius: 6px; background: #fff; color: #193f34; box-shadow: 0 6px 22px #183c3426; font-size: .82rem; line-height: 1.85; white-space: pre-line; overflow-wrap: anywhere; }
+.result-node-tooltip[hidden] { display: none; }
+.result-node-tooltip.is-result-preview { pointer-events: none; }
+.result-node-tooltip-heading { font-weight: 600; }
+.result-node-tooltip ul { list-style: none; margin: 7px 0 0; padding: 0; }
+.result-node-tooltip li { margin: 2px 0; padding: 0; }
+.result-node-tooltip strong { font-weight: 700; }
+.result-node-tooltip-note { margin: 12px 0 0; }
+.result-node-tooltip-divider { border: 0; border-top: 1px solid #cbd8d1; margin: 12px 0; }
+.result-node-tooltip-stage { margin: 10px 0 0; }
+.result-node-tooltip.is-iterations { box-sizing: border-box; width: min(420px, calc(100vw - 24px)); max-height: calc(100vh - 24px); max-height: calc(100dvh - 24px); overflow-y: auto; overscroll-behavior: contain; white-space: normal; }
+.result-node-iteration { margin-top: 12px; }
+.result-node-iteration p { margin: 0; }
 @media (max-width: 540px) {
   .results-tabs { gap: 0; margin-bottom: 22px; }
   .results-tabs [role="tab"] { flex: 1; padding: 10px 4px; font-size: .8rem; }
 }
 @media print {
+  .result-node-tooltip { display: none; }
   .results-tabs { display: none; }
   .results-panel[hidden] { display: block !important; }
 }
+
+/* Research maps use the same single-level tabs and SVG layout as the legacy view. */
+.results-tabs { max-width: 100%; overflow-x: auto; scrollbar-width: thin; }
+.results-tabs [role="tab"] { flex: 0 0 auto; white-space: nowrap; }
+.map-scope { font-size: .82rem; color: #50634e; }
+.map-toolbar .map-hints-toggle { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 14px; border-color: #7c9d8e; color: #193f34; font-size: .875rem; white-space: nowrap; }
+.map-toolbar .map-hints-toggle[aria-pressed="true"] { background: #e5efe8; border-color: #397453; }
+.map-toolbar .map-hints-toggle[aria-pressed="false"] { background: #fff; color: #4a574f; }
+.map-toolbar .map-hints-toggle:hover { border-color: #244f3d; }
+.map-toolbar .map-hints-toggle:focus-visible { outline: 2px solid #245d42; outline-offset: 3px; }
+.map-toolbar .map-hints-toggle[hidden] { display: none; }
+.result-node-tooltip-copy { margin: 7px 0 0; white-space: pre-line; }
+@media (max-width: 540px) {
+  .results-tabs [role="tab"] { flex: 0 0 auto; padding: 11px 14px; }
+}
+
+/* BEV result reader */
+.bev-report-entry{margin:.5rem 0 1rem}.bev-report-link{display:inline-block;border:1px solid #86a79a;border-radius:5px;padding:.5rem .85rem;background:#edf5f0;color:#205b46;font-size:1rem;text-decoration:none}.bev-report-link:hover{background:#e0eee5}.bev-result-reader{width:min(1320px,calc(100% - 28px));height:min(92dvh,1000px);max-height:calc(100dvh - 24px);padding:0;border:1px solid #9bb3a5;border-radius:9px;background:#fff;color:#233c32;overflow:hidden}.bev-result-reader[open]{display:flex;flex-direction:column}.bev-result-reader::backdrop{background:rgba(14,31,23,.58)}.bev-reader-header{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 18px;border-bottom:1px solid #d4e0d7}.bev-reader-header h2{font-size:1.125rem;margin:0}.bev-reader-close{font:inherit;font-size:1rem;padding:.4rem .8rem;border:1px solid #9fb6a7;border-radius:5px;color:#205b46;background:#fff;cursor:pointer}.bev-reader-frame{display:block;width:100%;flex:1;min-height:0;border:0}.bev-report-link:focus-visible,.bev-reader-close:focus-visible{outline:3px solid #bc8d36;outline-offset:3px}@media(max-width:650px){.bev-result-reader{width:calc(100% - 12px);height:calc(100dvh - 12px);max-height:calc(100dvh - 12px)}.bev-reader-header{padding:10px 12px}.bev-reader-header h2{font-size:1rem}}

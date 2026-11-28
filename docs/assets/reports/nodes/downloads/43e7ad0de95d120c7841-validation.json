@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "cut": 2021,
+  "period": "before",
+  "path": "years/2021-before",
+  "paragraphs": 14313,
+  "usable_documents": 287,
+  "corpus_sha256": "cc02bcb2d94c7a04dba9fcd111100fff58b2763b6d54a689dc9587e866d2d08f",
+  "source_paragraph_uids_sha256": "e3d7bf8d13a963348eec7883bd747693fdfcace627a7ca6c4bc172b298acd3f1",
+  "parameter_policy": "inherit selected main for all subsets; separate full search for two 2020 subsets"
+}

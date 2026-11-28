@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "config": {
+    "umap_n_neighbors": 5,
+    "umap_n_components": 10,
+    "umap_min_dist": 0.0,
+    "umap_random_state": 42,
+    "hdbscan_min_cluster_size": 50,
+    "hdbscan_min_samples": 5,
+    "hdbscan_cluster_selection_method": "eom",
+    "hdbscan_cluster_selection_epsilon": 0.2
+  },
+  "corpus_sha256": "b748a475ef8aa8a8477bad02f5c8c03e3e5ca3c90553b67fb117639842608d4d",
+  "paragraphs": 21552,
+  "unchanged_source_order": true,
+  "initial_and_reduced_labels_separated": true,
+  "outputs_sha256": {
+    "document_topics.csv": "bae3dbfa862d694a4a3128368f4f896a618a0017e739995d8bedb879d349892d",
+    "final_labels.npy": "0e33c1423ef591357ba8c66f7484dcf09a2867616ba26bd1c7e10e3d507b8efd",
+    "initial_bertopic_labels.npy": "7176e4355c7e6a0d847c11e1b7e255d1cf2436b28fa4e9ac462302dcf21cefb3",
+    "initial_cluster_labels.npy": "cae6c1e93a1c17aa2132d1f7d72c8ca4fcb06dc432990e2b8d99efdf71b8f5a7",
+    "initial_topic_info.csv": "1fb92b72a9d7f88ba56a052e604770a08727587e504ff59901df403d6e605f0b",
+    "representative_docs.csv": "14fe2250fdb168040376b5ee6d5872370601a8b36092c86c322e4f1702bc5ed7",
+    "stopwords_used.txt": "a6702b843046d73da4b7a7d9d00d225eeb9a20476340474f9e9b9508d3b084de",
+    "summary.json": "64f769579d3e725da41c89251d2ef60bb40a46d9b5200e274914da5df1f35dc7",
+    "topic_info.csv": "d032f50eb99351cbb3ec302dc44e2e9b2c04cfc93d8598ee1c1c14b7b9f418a0",
+    "topic_words.csv": "83f7c79010cc5fbfb31756ccef691e9c7c6fb8eb00d2c8caf9d3767ac76664fb",
+    "year_topic_comparison.csv": "e2efd83a221a900f8616aba8eb8b34d5536f1c1e47a60caea96aab2eb5c7118d",
+    "model/config.json": "89d31f409fc0ee314f9a2214ef8b8f662a8999329b6d80799f98d26200e22f34",
+    "model/ctfidf.safetensors": "ce0a3eaab9e0455b18cc04bd25b6e1381a5f5ea099788e837be77ee4967d0d12",
+    "model/ctfidf_config.json": "c908ce21c2889287daf11175f48cdfd637d4e9d28babc49a16b57a2c5792a987",
+    "model/topics.json": "5fe5b2e1726fd2ed439fd732c0b30c929ed79680399e50e12fd60d78cb508136",
+    "model/topic_embeddings.safetensors": "8dee4e625f14e14a30832bc21607c9ecaf3cec6c838fa8e346826cbaed2df987"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "topics": 31,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "naming_validation_sha256": "84fde0271c9b124b1efb1e9c780573bfdf5454bfddbc6bb795f47a2b2fc99a51",
+  "method": "mean cosine across all distinct pairs of 50 naming trials, weighted by label frequencies; lexical and semantic agreement reported separately",
+  "outputs_sha256": {
+    "semantic_naming_consistency.csv": "fb834cd7fb5108a50a60303ee1c22935e77b486a9b666d6afaa558e7f51c09eb"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "cut": 2019,
+  "period": "after",
+  "path": "years/2019-after",
+  "paragraphs": 11430,
+  "usable_documents": 212,
+  "corpus_sha256": "e55a161a224f43b4fb4f189b1c4b6524d3b13a979b2143b8ebcfe991b5ac2f2b",
+  "source_paragraph_uids_sha256": "da9fe83bfe4d8733788c154f5e5022ce7d69e64ed8d6a7e74e278e07ed62fd07",
+  "parameter_policy": "inherit selected main for all subsets; separate full search for two 2020 subsets"
+}

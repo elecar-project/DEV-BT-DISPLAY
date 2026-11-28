@@ -1,0 +1,437 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1654" height="755" viewBox="0 0 1654 755" role="group" aria-label="bev 研究節點地圖"><style>
+    .edge { fill: none; stroke: #a8b1c1; stroke-width: 1.5; stroke-linejoin: round; stroke-linecap: round; }
+    .edge.active { stroke-width: 2.4; stroke-dasharray: 7 5; animation: flow 0.9s linear infinite; }
+    .node rect { stroke-width: 1.1; }
+    .node text { font-family: "Noto Serif TC", "PMingLiU", serif; text-anchor: middle; dominant-baseline: alphabetic; }
+    .dataset-node text { text-anchor: start; }
+    .node.is-empty { filter: grayscale(1); opacity: 0.58; }
+    a .node:hover rect { stroke: #0f766e; stroke-width: 3; }
+    a .node:hover text { fill: #0f766e; font-weight: 700; }
+    .node:hover rect { stroke-width: 2.6; }
+    .node[data-node-note]:focus { outline: none; }
+    .node[data-node-note]:focus-visible rect { stroke: #12665b; stroke-width: 3; }
+    @keyframes flow { to { stroke-dashoffset: -12; } }
+  .node.is-pending {filter:grayscale(1);opacity:1;cursor:help}.node.is-reference,.node.is-stage{cursor:help}.node.is-pending:focus-visible rect{stroke:#525252;stroke-width:3}@media(prefers-reduced-motion:reduce){.edge.active{animation:none}}.node.is-complete{cursor:help}.node.is-complete:focus-visible rect{stroke:#263238;stroke-width:3}[data-result-url]{cursor:pointer!important}</style><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="context-stroke"/></marker></defs><path d="M 277 128.5 L 297 128.5 L 317 128.5" class="edge" data-source="bev-version" data-target="bev-search" data-color="#3399FF" marker-end="url(#arrow)"/><path d="M 399.5 128.5 L 428.2 128.5 L 457 128.5" class="edge" data-source="bev-search" data-target="bev-stop" data-color="#3399FF" marker-end="url(#arrow)"/><path d="M 537 128.5 L 582 128.5 L 627 128.5" class="edge" data-source="bev-stop" data-target="bev-strategies" data-color="#3399FF" marker-end="url(#arrow)"/><path d="M 707 128.5 L 742 128.5 L 777 128.5" class="edge" data-source="bev-strategies" data-target="bev-model" data-color="#3399FF" marker-end="url(#arrow)"/><path d="M 877 128.5 L 977 128.5 L 1077 128.5" class="edge" data-source="bev-model" data-target="bev-comparison" data-color="#3399FF" marker-end="url(#arrow)"/><path d="M 1187 128.5 L 1195 128.5 L 1195 174 L 1187 174" class="edge" data-source="bev-comparison" data-target="bev-naming" data-color="#3399FF" marker-end="url(#arrow)"/><path d="M 1187 128.5 L 1342 128.5 L 1497 128.5" class="edge" data-source="bev-comparison" data-target="bev-other-versions" data-color="#3399FF" marker-end="url(#arrow)"/><path d="M 877 128.5 L 902 128.5 L 902 247.5 L 927 247.5" class="edge" data-source="bev-model" data-target="bev-year-before" data-color="#3399FF" marker-end="url(#arrow)"/><path d="M 877 128.5 L 902 128.5 L 902 294.5 L 927 294.5" class="edge" data-source="bev-model" data-target="bev-year-after" data-color="#3399FF" marker-end="url(#arrow)"/><path d="M 877 128.5 L 915 128.5 L 915 175 L 927 175" class="edge" data-source="bev-model" data-target="bev-independent" data-color="#3399FF" marker-end="url(#arrow)"/><path d="M 207 247 L 262 247 L 262 247.5 L 317 247.5" class="edge" data-source="bev-cut-20-before" data-target="bev-year-params-20-before" data-color="#475569" marker-end="url(#arrow)"/><path d="M 207 293 L 262 293 L 262 293.5 L 317 293.5" class="edge" data-source="bev-cut-20-after" data-target="bev-year-params-20-after" data-color="#475569" marker-end="url(#arrow)"/><path d="M 207 338 L 712 338 L 1217 338" class="edge" data-source="bev-cut-18-before" data-target="bev-validation-18-before" data-color="#475569" marker-end="url(#arrow)"/><path d="M 877 128.5 L 1199 128.5 L 1199 338 L 1217 338" class="edge" data-source="bev-model" data-target="bev-validation-18-before" data-color="#3399FF" marker-end="url(#arrow)"/><path d="M 207 383 L 712 383 L 1217 383" class="edge" data-source="bev-cut-18-after" data-target="bev-validation-18-after" data-color="#475569" marker-end="url(#arrow)"/><path d="M 877 128.5 L 1199 128.5 L 1199 383 L 1217 383" class="edge" data-source="bev-model" data-target="bev-validation-18-after" data-color="#3399FF" marker-end="url(#arrow)"/><path d="M 207 428 L 712 428 L 1217 428" class="edge" data-source="bev-cut-19-before" data-target="bev-validation-19-before" data-color="#475569" marker-end="url(#arrow)"/><path d="M 877 128.5 L 1199 128.5 L 1199 428 L 1217 428" class="edge" data-source="bev-model" data-target="bev-validation-19-before" data-color="#3399FF" marker-end="url(#arrow)"/><path d="M 207 474 L 712 474 L 1217 474" class="edge" data-source="bev-cut-19-after" data-target="bev-validation-19-after" data-color="#475569" marker-end="url(#arrow)"/><path d="M 877 128.5 L 1199 128.5 L 1199 474 L 1217 474" class="edge" data-source="bev-model" data-target="bev-validation-19-after" data-color="#3399FF" marker-end="url(#arrow)"/><path d="M 207 518 L 712 518 L 1217 518" class="edge" data-source="bev-cut-21-before" data-target="bev-validation-21-before" data-color="#475569" marker-end="url(#arrow)"/><path d="M 877 128.5 L 1199 128.5 L 1199 518 L 1217 518" class="edge" data-source="bev-model" data-target="bev-validation-21-before" data-color="#3399FF" marker-end="url(#arrow)"/><path d="M 207 560 L 712 560 L 1217 560" class="edge" data-source="bev-cut-21-after" data-target="bev-validation-21-after" data-color="#475569" marker-end="url(#arrow)"/><path d="M 877 128.5 L 1199 128.5 L 1199 560 L 1217 560" class="edge" data-source="bev-model" data-target="bev-validation-21-after" data-color="#3399FF" marker-end="url(#arrow)"/><path d="M 310 673 L 833.5 673 L 1357 673" class="edge" data-source="bev-input-independent-segments" data-target="bev-test-independent-segments" data-color="#475569" marker-end="url(#arrow)"/><path d="M 877 128.5 L 1340 128.5 L 1340 673 L 1357 673" class="edge" data-source="bev-model" data-target="bev-test-independent-segments" data-color="#3399FF" marker-end="url(#arrow)"/><path d="M 310 719 L 833.5 719 L 1357 719" class="edge" data-source="bev-input-loose" data-target="bev-test-loose" data-color="#475569" marker-end="url(#arrow)"/><path d="M 877 128.5 L 1340 128.5 L 1340 719 L 1357 719" class="edge" data-source="bev-model" data-target="bev-test-loose" data-color="#3399FF" marker-end="url(#arrow)"/><a href="../../results/research-node.html?node=bev-stage-1" target="_top" tabindex="-1"><g class="node dataset-node is-stage" data-id="bev-stage-1" data-label="A03：min_cluster_size" data-node-note="【已確認流程】
+已完成 21 組 min_cluster_size 敏感度；min_samples 明定為 5。
+
+本輪 118 份來源，沿用現有 DB 車型口徑。" data-note-kind="planned" data-note-title="A03：min_cluster_size" data-status="已確認流程" tabindex="0" role="link" aria-label="A03：min_cluster_size，已確認流程" aria-describedby="bev-stage-1-description" data-progress-state="stage" data-result-url="../../results/research-node.html?node=bev-stage-1"><title data-hint-fallback="true">【已確認流程】
+已完成 21 組 min_cluster_size 敏感度；min_samples 明定為 5。
+
+本輪 118 份來源，沿用現有 DB 車型口徑。</title><desc id="bev-stage-1-description">【已確認流程】
+已完成 21 組 min_cluster_size 敏感度；min_samples 明定為 5。
+
+本輪 118 份來源，沿用現有 DB 車型口徑。</desc><rect x="47.0" y="19" width="230.0" height="40.0" fill="#ff4d00" stroke="#FF0000"/><text x="65.0" y="44.425" fill="#ffffff" font-size="15.5"><tspan x="65.0" dy="0">A03：min_cluster_size</tspan></text></g></a><a href="../../results/research-node.html?node=bev-stage-14" target="_top" tabindex="-1"><g class="node is-stage" data-id="bev-stage-14" data-label="A04：UMAP" data-node-note="【已確認流程】
+已完成 2,520＋13,440 組聯合搜尋與 50 次候選種子檢查。
+
+本輪 118 份來源，沿用現有 DB 車型口徑。" data-note-kind="planned" data-note-title="A04：UMAP" data-status="已確認流程" tabindex="0" role="link" aria-label="A04：UMAP，已確認流程" aria-describedby="bev-stage-14-description" data-progress-state="stage" data-result-url="../../results/research-node.html?node=bev-stage-14"><title data-hint-fallback="true">【已確認流程】
+已完成 2,520＋13,440 組聯合搜尋與 50 次候選種子檢查。
+
+本輪 118 份來源，沿用現有 DB 車型口徑。</title><desc id="bev-stage-14-description">【已確認流程】
+已完成 2,520＋13,440 組聯合搜尋與 50 次候選種子檢查。
+
+本輪 118 份來源，沿用現有 DB 車型口徑。</desc><rect x="317.0" y="19" width="100.0" height="40.5" fill="#6a00ff" stroke="#3700CC"/><text x="367.0" y="44.5" fill="#ffffff" font-size="15.0"><tspan x="367.0" dy="0">A04：UMAP</tspan></text></g></a><a href="../../results/research-node.html?node=bev-stage-28" target="_top" tabindex="-1"><g class="node is-stage" data-id="bev-stage-28" data-label="A05：停用詞" data-node-note="【已確認流程】
+共同 170 詞加英文停用詞；repl-y 額外排除 brand、model。
+
+本輪 118 份來源，沿用現有 DB 車型口徑。" data-note-kind="planned" data-note-title="A05：停用詞" data-status="已確認流程" tabindex="0" role="link" aria-label="A05：停用詞，已確認流程" aria-describedby="bev-stage-28-description" data-progress-state="stage" data-result-url="../../results/research-node.html?node=bev-stage-28"><title data-hint-fallback="true">【已確認流程】
+共同 170 詞加英文停用詞；repl-y 額外排除 brand、model。
+
+本輪 118 份來源，沿用現有 DB 車型口徑。</title><desc id="bev-stage-28-description">【已確認流程】
+共同 170 詞加英文停用詞；repl-y 額外排除 brand、model。
+
+本輪 118 份來源，沿用現有 DB 車型口徑。</desc><rect x="457.0" y="20" width="130.0" height="39.5" fill="#0050ef" stroke="#001DBC"/><text x="522.0" y="45.35" fill="#ffffff" font-size="16.0"><tspan x="522.0" dy="0">A05：停用詞</tspan></text></g></a><a href="../../results/research-node.html?node=bev-stage-46" target="_top" tabindex="-1"><g class="node is-stage" data-id="bev-stage-46" data-label="M01：主程式 （三策略）" data-node-note="【已確認流程】
+基準與三策略模型均已完成；策略依初始分群選取，合併後結果另列。
+
+本輪 118 份來源，沿用現有 DB 車型口徑。" data-note-kind="planned" data-note-title="M01：主程式 （三策略）" data-status="已確認流程" tabindex="0" role="link" aria-label="M01：主程式 （三策略），已確認流程" aria-describedby="bev-stage-46-description" data-progress-state="stage" data-result-url="../../results/research-node.html?node=bev-stage-46"><title data-hint-fallback="true">【已確認流程】
+基準與三策略模型均已完成；策略依初始分群選取，合併後結果另列。
+
+本輪 118 份來源，沿用現有 DB 車型口徑。</title><desc id="bev-stage-46-description">【已確認流程】
+基準與三策略模型均已完成；策略依初始分群選取，合併後結果另列。
+
+本輪 118 份來源，沿用現有 DB 車型口徑。</desc><rect x="627.0" y="20" width="120.0" height="59.5" fill="#333333" stroke="#FFFFFF"/><text x="687.0" y="46.07" fill="#FFFFFF" font-size="16.0"><tspan x="687.0" dy="0">M01：主程式</tspan><tspan x="687.0" dy="18.56">（三策略）</tspan></text></g></a><a href="../../results/research-node.html?node=bev-stage-47" target="_top" tabindex="-1"><g class="node is-stage" data-id="bev-stage-47" data-label="M02：主程式 （單一參數）" data-node-note="【已確認流程】
+選定 repl-y／BEV 最佳平衡，31 個合併後主題；每主題 50 次新命名另列。
+
+本輪 118 份來源，沿用現有 DB 車型口徑。" data-note-kind="planned" data-note-title="M02：主程式 （單一參數）" data-status="已確認流程" tabindex="0" role="link" aria-label="M02：主程式 （單一參數），已確認流程" aria-describedby="bev-stage-47-description" data-progress-state="stage" data-result-url="../../results/research-node.html?node=bev-stage-47"><title data-hint-fallback="true">【已確認流程】
+選定 repl-y／BEV 最佳平衡，31 個合併後主題；每主題 50 次新命名另列。
+
+本輪 118 份來源，沿用現有 DB 車型口徑。</title><desc id="bev-stage-47-description">【已確認流程】
+選定 repl-y／BEV 最佳平衡，31 個合併後主題；每主題 50 次新命名另列。
+
+本輪 118 份來源，沿用現有 DB 車型口徑。</desc><rect x="777.0" y="19" width="120.0" height="59.5" fill="#e51400" stroke="#B20000"/><text x="837.0" y="45.07" fill="#FFFFFF" font-size="16.0"><tspan x="837.0" dy="0">M02：主程式</tspan><tspan x="837.0" dy="18.56">（單一參數）</tspan></text></g></a><a href="../../results/research-node.html?node=bev-stage-70" target="_top" tabindex="-1"><g class="node is-stage" data-id="bev-stage-70" data-label="M03：主程式 （年份切分）" data-node-note="【已確認流程】
+同一 BEV 主模型的年份占比為主；八份獨立年代與兩主要年代調參作補驗。
+
+本輪 118 份來源，沿用現有 DB 車型口徑。" data-note-kind="planned" data-note-title="M03：主程式 （年份切分）" data-status="已確認流程" tabindex="0" role="link" aria-label="M03：主程式 （年份切分），已確認流程" aria-describedby="bev-stage-70-description" data-progress-state="stage" data-result-url="../../results/research-node.html?node=bev-stage-70"><title data-hint-fallback="true">【已確認流程】
+同一 BEV 主模型的年份占比為主；八份獨立年代與兩主要年代調參作補驗。
+
+本輪 118 份來源，沿用現有 DB 車型口徑。</title><desc id="bev-stage-70-description">【已確認流程】
+同一 BEV 主模型的年份占比為主；八份獨立年代與兩主要年代調參作補驗。
+
+本輪 118 份來源，沿用現有 DB 車型口徑。</desc><rect x="927.0" y="19" width="120.0" height="59.5" fill="#e51400" stroke="#B20000"/><text x="987.0" y="45.07" fill="#FFFFFF" font-size="16.0"><tspan x="987.0" dy="0">M03：主程式</tspan><tspan x="987.0" dy="18.56">（年份切分）</tspan></text></g></a><a href="../../results/research-node.html?node=bev-stage-84" target="_top" tabindex="-1"><g class="node is-stage" data-id="bev-stage-84" data-label="T01：驗證 （範圍）" data-node-note="【已確認流程】
+與全資料比較範圍，兩組來源重疊，不作獨立樣本或因果解讀。
+
+本輪 118 份來源，沿用現有 DB 車型口徑。" data-note-kind="planned" data-note-title="T01：驗證 （範圍）" data-status="已確認流程" tabindex="0" role="link" aria-label="T01：驗證 （範圍），已確認流程" aria-describedby="bev-stage-84-description" data-progress-state="stage" data-result-url="../../results/research-node.html?node=bev-stage-84"><title data-hint-fallback="true">【已確認流程】
+與全資料比較範圍，兩組來源重疊，不作獨立樣本或因果解讀。
+
+本輪 118 份來源，沿用現有 DB 車型口徑。</title><desc id="bev-stage-84-description">【已確認流程】
+與全資料比較範圍，兩組來源重疊，不作獨立樣本或因果解讀。
+
+本輪 118 份來源，沿用現有 DB 車型口徑。</desc><rect x="1077.0" y="20" width="110.0" height="59.5" fill="#008a00" stroke="#005700"/><text x="1132.0" y="46.07" fill="#ffffff" font-size="16.0"><tspan x="1132.0" dy="0">T01：驗證</tspan><tspan x="1132.0" dy="18.56">（範圍）</tspan></text></g></a><a href="../../results/research-node.html?node=bev-stage-88" target="_top" tabindex="-1"><g class="node is-stage" data-id="bev-stage-88" data-label="T02：驗證 （年份切）" data-node-note="【已確認流程】
+2018／2019／2021 替代切點，各自分割同一嚴格母資料。
+
+本輪 118 份來源，沿用現有 DB 車型口徑。" data-note-kind="planned" data-note-title="T02：驗證 （年份切）" data-status="已確認流程" tabindex="0" role="link" aria-label="T02：驗證 （年份切），已確認流程" aria-describedby="bev-stage-88-description" data-progress-state="stage" data-result-url="../../results/research-node.html?node=bev-stage-88"><title data-hint-fallback="true">【已確認流程】
+2018／2019／2021 替代切點，各自分割同一嚴格母資料。
+
+本輪 118 份來源，沿用現有 DB 車型口徑。</title><desc id="bev-stage-88-description">【已確認流程】
+2018／2019／2021 替代切點，各自分割同一嚴格母資料。
+
+本輪 118 份來源，沿用現有 DB 車型口徑。</desc><rect x="1217.0" y="21" width="110.0" height="59.5" fill="#008a00" stroke="#005700"/><text x="1272.0" y="47.07" fill="#ffffff" font-size="16.0"><tspan x="1272.0" dy="0">T02：驗證</tspan><tspan x="1272.0" dy="18.56">（年份切）</tspan></text></g></a><a href="../../results/research-node.html?node=bev-stage-95" target="_top" tabindex="-1"><g class="node is-stage" data-id="bev-stage-95" data-label="T03：驗證 （分段）" data-node-note="【已確認流程】
+方式二四版嚴格與主版本寬鬆，使用相同原始來源，分開記錄樣本數。
+
+本輪 118 份來源，沿用現有 DB 車型口徑。" data-note-kind="planned" data-note-title="T03：驗證 （分段）" data-status="已確認流程" tabindex="0" role="link" aria-label="T03：驗證 （分段），已確認流程" aria-describedby="bev-stage-95-description" data-progress-state="stage" data-result-url="../../results/research-node.html?node=bev-stage-95"><title data-hint-fallback="true">【已確認流程】
+方式二四版嚴格與主版本寬鬆，使用相同原始來源，分開記錄樣本數。
+
+本輪 118 份來源，沿用現有 DB 車型口徑。</title><desc id="bev-stage-95-description">【已確認流程】
+方式二四版嚴格與主版本寬鬆，使用相同原始來源，分開記錄樣本數。
+
+本輪 118 份來源，沿用現有 DB 車型口徑。</desc><rect x="1357.0" y="20" width="110.0" height="59.5" fill="#008a00" stroke="#005700"/><text x="1412.0" y="46.07" fill="#ffffff" font-size="16.0"><tspan x="1412.0" dy="0">T03：驗證</tspan><tspan x="1412.0" dy="18.56">（分段）</tspan></text></g></a><a href="../../results/research-node.html?node=bev-stage-98" target="_top" tabindex="-1"><g class="node is-stage" data-id="bev-stage-98" data-label="T04：補驗 （版本）" data-node-note="【已確認流程】
+已補方式二四版模型；主版本仍為 repl-y，不另預設其他版完整搜尋。
+
+本輪 118 份來源，沿用現有 DB 車型口徑。" data-note-kind="planned" data-note-title="T04：補驗 （版本）" data-status="已確認流程" tabindex="0" role="link" aria-label="T04：補驗 （版本），已確認流程" aria-describedby="bev-stage-98-description" data-progress-state="stage" data-result-url="../../results/research-node.html?node=bev-stage-98"><title data-hint-fallback="true">【已確認流程】
+已補方式二四版模型；主版本仍為 repl-y，不另預設其他版完整搜尋。
+
+本輪 118 份來源，沿用現有 DB 車型口徑。</title><desc id="bev-stage-98-description">【已確認流程】
+已補方式二四版模型；主版本仍為 repl-y，不另預設其他版完整搜尋。
+
+本輪 118 份來源，沿用現有 DB 車型口徑。</desc><rect x="1497.0" y="21" width="110.0" height="59.5" fill="#008a00" stroke="#005700"/><text x="1552.0" y="47.07" fill="#ffffff" font-size="16.0"><tspan x="1552.0" dy="0">T04：補驗</tspan><tspan x="1552.0" dy="18.56">（版本）</tspan></text></g></a><a href="../../results/research-node.html?node=bev-version" target="_top" tabindex="-1"><g class="node dataset-node is-complete" data-id="bev-version" data-label="(repl-y)_tok(para12-80)" data-node-note="【已完成】
+沿用已選定的 repl-y，以同一批共同嚴格段落與語意向量建立 BEV 模型。
+
+Brand／Model 仍進入向量輸入；主題詞階段額外排除 brand、model。
+沿用已定案的 118 份來源，116 份有模型可用段落，共 6,317 段。名單與車型口徑紀錄保留於此節點的結果細節。" data-note-kind="planned" data-note-title="(repl-y)_tok(para12-80)" data-status="已完成" tabindex="0" role="link" aria-label="(repl-y)_tok(para12-80)，已完成" aria-describedby="bev-version-description" data-progress-state="complete" data-result-url="../../results/research-node.html?node=bev-version"><title data-hint-fallback="true">【已完成】
+沿用已選定的 repl-y，以同一批共同嚴格段落與語意向量建立 BEV 模型。
+
+Brand／Model 仍進入向量輸入；主題詞階段額外排除 brand、model。
+沿用已定案的 118 份來源，116 份有模型可用段落，共 6,317 段。名單與車型口徑紀錄保留於此節點的結果細節。</title><desc id="bev-version-description">【已完成】
+沿用已選定的 repl-y，以同一批共同嚴格段落與語意向量建立 BEV 模型。
+
+Brand／Model 仍進入向量輸入；主題詞階段額外排除 brand、model。
+沿用已定案的 118 份來源，116 份有模型可用段落，共 6,317 段。名單與車型口徑紀錄保留於此節點的結果細節。</desc><rect x="47" y="112.5" width="230" height="32" fill="#fff2cc" stroke="#d6b656"/><text x="65" y="133.05" fill="#263238" font-size="13"><tspan x="65" dy="0">(repl-y)_tok(para12-80)</tspan></text></g></a><a href="../../results/research-node.html?node=bev-search" target="_top" tabindex="-1"><g class="node is-complete" data-id="bev-search" data-label="repl-y" data-node-note="【已完成】
+已完成 2,520＋13,440 組聯合搜尋，以及前十組各五種子，共 50 次檢查。
+
+另完成 A03 的 21 組 min_cluster_size 敏感度；min_samples 明定為 5。模型初始分群與 auto 合併結果分開報告。" data-note-kind="planned" data-note-title="repl-y" data-status="已完成" tabindex="0" role="link" aria-label="repl-y，已完成" aria-describedby="bev-search-description" data-progress-state="complete" data-result-url="../../results/research-node.html?node=bev-search"><title data-hint-fallback="true">【已完成】
+已完成 2,520＋13,440 組聯合搜尋，以及前十組各五種子，共 50 次檢查。
+
+另完成 A03 的 21 組 min_cluster_size 敏感度；min_samples 明定為 5。模型初始分群與 auto 合併結果分開報告。</title><desc id="bev-search-description">【已完成】
+已完成 2,520＋13,440 組聯合搜尋，以及前十組各五種子，共 50 次檢查。
+
+另完成 A03 的 21 組 min_cluster_size 敏感度；min_samples 明定為 5。模型初始分群與 auto 合併結果分開報告。</desc><rect x="317" y="112.5" width="82.5" height="32" fill="#e1d5e7" stroke="#9673a6"/><text x="358.25" y="133.05" fill="#263238" font-size="13"><tspan x="358.25" dy="0">repl-y</tspan></text></g></a><a href="../../results/research-node.html?node=bev-stop" target="_top" tabindex="-1"><g class="node is-complete" data-id="bev-stop" data-label="repl-y" data-node-note="【已完成】
+已套用共同 170 詞、英文停用詞及 brand、model。
+
+其他前處理版本的補驗保留對應停用詞差異。" data-note-kind="planned" data-note-title="repl-y" data-status="已完成" tabindex="0" role="link" aria-label="repl-y，已完成" aria-describedby="bev-stop-description" data-progress-state="complete" data-result-url="../../results/research-node.html?node=bev-stop"><title data-hint-fallback="true">【已完成】
+已套用共同 170 詞、英文停用詞及 brand、model。
+
+其他前處理版本的補驗保留對應停用詞差異。</title><desc id="bev-stop-description">【已完成】
+已套用共同 170 詞、英文停用詞及 brand、model。
+
+其他前處理版本的補驗保留對應停用詞差異。</desc><rect x="457" y="112.5" width="80" height="32" fill="#dae8fc" stroke="#6c8ebf"/><text x="497.0" y="133.05" fill="#263238" font-size="13"><tspan x="497.0" dy="0">repl-y</tspan></text></g></a><a href="../../results/research-node.html?node=bev-strategies" target="_top" tabindex="-1"><g class="node is-complete" data-id="bev-strategies" data-label="repl-y" data-node-note="【已完成】
+三種策略模型與基準模型均已產出並通過核對。
+
+最低雜訊：初始 2／合併後 2 主題；雜訊 0.00%；最大主題 99.11%
+最多主題：初始 43／合併後 8 主題；雜訊 33.34%；最大主題 51.86%
+最佳平衡：初始 38／合併後 31 主題；雜訊 26.63%；最大主題 15.51%" data-note-kind="planned" data-note-title="repl-y" data-status="已完成" tabindex="0" role="link" aria-label="repl-y，已完成" aria-describedby="bev-strategies-description" data-progress-state="complete" data-result-url="../../results/research-node.html?node=bev-strategies"><title data-hint-fallback="true">【已完成】
+三種策略模型與基準模型均已產出並通過核對。
+
+最低雜訊：初始 2／合併後 2 主題；雜訊 0.00%；最大主題 99.11%
+最多主題：初始 43／合併後 8 主題；雜訊 33.34%；最大主題 51.86%
+最佳平衡：初始 38／合併後 31 主題；雜訊 26.63%；最大主題 15.51%</title><desc id="bev-strategies-description">【已完成】
+三種策略模型與基準模型均已產出並通過核對。
+
+最低雜訊：初始 2／合併後 2 主題；雜訊 0.00%；最大主題 99.11%
+最多主題：初始 43／合併後 8 主題；雜訊 33.34%；最大主題 51.86%
+最佳平衡：初始 38／合併後 31 主題；雜訊 26.63%；最大主題 15.51%</desc><rect x="627" y="112.5" width="80" height="32" fill="#d5e8d4" stroke="#82b366"/><text x="667.0" y="133.05" fill="#263238" font-size="13"><tspan x="667.0" dy="0">repl-y</tspan></text></g></a><a href="../../results/research-node.html?node=bev-model" target="_top" tabindex="-1"><g class="node is-complete" data-id="bev-model" data-label="repl-y" data-node-note="【已完成】
+已選用 repl-y／BEV 最佳平衡候選接續後續驗證。
+
+初始主題 38；auto 後 31；noise ratio 26.63%；最大主題比例 15.51%。
+不同模型 topic 編號不直接等同。" data-note-kind="planned" data-note-title="repl-y" data-status="已完成" tabindex="0" role="link" aria-label="repl-y，已完成" aria-describedby="bev-model-description" data-progress-state="complete" data-result-url="../../results/research-node.html?node=bev-model"><title data-hint-fallback="true">【已完成】
+已選用 repl-y／BEV 最佳平衡候選接續後續驗證。
+
+初始主題 38；auto 後 31；noise ratio 26.63%；最大主題比例 15.51%。
+不同模型 topic 編號不直接等同。</title><desc id="bev-model-description">【已完成】
+已選用 repl-y／BEV 最佳平衡候選接續後續驗證。
+
+初始主題 38；auto 後 31；noise ratio 26.63%；最大主題比例 15.51%。
+不同模型 topic 編號不直接等同。</desc><rect x="777" y="112.5" width="100" height="32" fill="#f8cecc" stroke="#b85450"/><text x="827.0" y="133.05" fill="#263238" font-size="13"><tspan x="827.0" dy="0">repl-y</tspan></text></g></a><a href="../../results/research-node.html?node=bev-comparison" target="_top" tabindex="-1"><g class="node is-complete" data-id="bev-comparison" data-label="BEV／全年" data-node-note="【已完成】
+已完成全資料共同主題空間的 BEV 占比，以及 BEV 最佳平衡模型的語意中心對照。
+
+BEV 與全資料樣本重疊；其他來源不等於全數已確認非 BEV。同號 topic 不直接對齊。" data-note-kind="planned" data-note-title="BEV／全年" data-status="已完成" tabindex="0" role="link" aria-label="BEV／全年，已完成" aria-describedby="bev-comparison-description" data-progress-state="complete" data-result-url="../../results/research-node.html?node=bev-comparison"><title data-hint-fallback="true">【已完成】
+已完成全資料共同主題空間的 BEV 占比，以及 BEV 最佳平衡模型的語意中心對照。
+
+BEV 與全資料樣本重疊；其他來源不等於全數已確認非 BEV。同號 topic 不直接對齊。</title><desc id="bev-comparison-description">【已完成】
+已完成全資料共同主題空間的 BEV 占比，以及 BEV 最佳平衡模型的語意中心對照。
+
+BEV 與全資料樣本重疊；其他來源不等於全數已確認非 BEV。同號 topic 不直接對齊。</desc><rect x="1077" y="112.5" width="110" height="32" fill="#d5e8d4" stroke="#82b366"/><text x="1132.0" y="133.05" fill="#263238" font-size="13"><tspan x="1132.0" dy="0">BEV／全年</tspan></text></g></a><a href="../../results/research-node.html?node=bev-naming" target="_top" tabindex="-1"><g class="node is-complete" data-id="bev-naming" data-label="repl-y・LLM50" data-node-note="【已完成】
+31 個主題各完成 50 次新命名，共 1,550 次，詞面與語意一致性分開統計。
+
+沿用 OpenRouter openai/gpt-5.5、相同 Prompt 與代表文本規則。這是命名一致性，不是分群穩定性。" data-note-kind="planned" data-note-title="repl-y・LLM50" data-status="已完成" tabindex="0" role="link" aria-label="repl-y・LLM50，已完成" aria-describedby="bev-naming-description" data-progress-state="complete" data-result-url="../../results/research-node.html?node=bev-naming"><title data-hint-fallback="true">【已完成】
+31 個主題各完成 50 次新命名，共 1,550 次，詞面與語意一致性分開統計。
+
+沿用 OpenRouter openai/gpt-5.5、相同 Prompt 與代表文本規則。這是命名一致性，不是分群穩定性。</title><desc id="bev-naming-description">【已完成】
+31 個主題各完成 50 次新命名，共 1,550 次，詞面與語意一致性分開統計。
+
+沿用 OpenRouter openai/gpt-5.5、相同 Prompt 與代表文本規則。這是命名一致性，不是分群穩定性。</desc><rect x="1077" y="158" width="110" height="32" fill="#d5e8d4" stroke="#82b366"/><text x="1132.0" y="178.375" fill="#263238" font-size="12.5"><tspan x="1132.0" dy="0">repl-y・LLM50</tspan></text></g></a><a href="../../results/research-node.html?node=bev-other-versions" target="_top" tabindex="-1"><g class="node is-complete" data-id="bev-other-versions" data-label="四版" data-node-note="【已完成】
+已完成方式二的 orig／del／repl／repl-y 四版補驗。
+
+主分析仍為 repl-y；其他版本未另外追加完整參數搜尋。" data-note-kind="planned" data-note-title="四版" data-status="已完成" tabindex="0" role="link" aria-label="四版，已完成" aria-describedby="bev-other-versions-description" data-progress-state="complete" data-result-url="../../results/research-node.html?node=bev-other-versions"><title data-hint-fallback="true">【已完成】
+已完成方式二的 orig／del／repl／repl-y 四版補驗。
+
+主分析仍為 repl-y；其他版本未另外追加完整參數搜尋。</title><desc id="bev-other-versions-description">【已完成】
+已完成方式二的 orig／del／repl／repl-y 四版補驗。
+
+主分析仍為 repl-y；其他版本未另外追加完整參數搜尋。</desc><rect x="1497" y="112.5" width="110" height="32" fill="#d5e8d4" stroke="#82b366"/><text x="1552.0" y="133.05" fill="#263238" font-size="13"><tspan x="1552.0" dy="0">四版</tspan></text></g></a><a href="../../results/research-node.html?node=bev-year-before" target="_top" tabindex="-1"><g class="node is-complete" data-id="bev-year-before" data-label="2020 前" data-node-note="【已完成】
+已在選定的 BEV 主模型共同主題空間完成年代占比。
+
+包含 noise 分母與影片等權重；另有此年代獨立模型補驗。" data-note-kind="planned" data-note-title="2020 前" data-status="已完成" tabindex="0" role="link" aria-label="2020 前，已完成" aria-describedby="bev-year-before-description" data-progress-state="complete" data-result-url="../../results/research-node.html?node=bev-year-before"><title data-hint-fallback="true">【已完成】
+已在選定的 BEV 主模型共同主題空間完成年代占比。
+
+包含 noise 分母與影片等權重；另有此年代獨立模型補驗。</title><desc id="bev-year-before-description">【已完成】
+已在選定的 BEV 主模型共同主題空間完成年代占比。
+
+包含 noise 分母與影片等權重；另有此年代獨立模型補驗。</desc><rect x="927" y="231.5" width="100" height="32" fill="#d5e8d4" stroke="#82b366"/><text x="977.0" y="252.05" fill="#263238" font-size="13"><tspan x="977.0" dy="0">2020 前</tspan></text></g></a><a href="../../results/research-node.html?node=bev-year-after" target="_top" tabindex="-1"><g class="node is-complete" data-id="bev-year-after" data-label="2020 後" data-node-note="【已完成】
+已在選定的 BEV 主模型共同主題空間完成年代占比。
+
+包含 noise 分母與影片等權重；另有此年代獨立模型補驗。" data-note-kind="planned" data-note-title="2020 後" data-status="已完成" tabindex="0" role="link" aria-label="2020 後，已完成" aria-describedby="bev-year-after-description" data-progress-state="complete" data-result-url="../../results/research-node.html?node=bev-year-after"><title data-hint-fallback="true">【已完成】
+已在選定的 BEV 主模型共同主題空間完成年代占比。
+
+包含 noise 分母與影片等權重；另有此年代獨立模型補驗。</title><desc id="bev-year-after-description">【已完成】
+已在選定的 BEV 主模型共同主題空間完成年代占比。
+
+包含 noise 分母與影片等權重；另有此年代獨立模型補驗。</desc><rect x="927" y="278.5" width="100" height="32" fill="#d5e8d4" stroke="#82b366"/><text x="977.0" y="299.05" fill="#263238" font-size="13"><tspan x="977.0" dy="0">2020 後</tspan></text></g></a><a href="../../results/research-node.html?node=bev-independent" target="_top" tabindex="-1"><g class="node is-complete" data-id="bev-independent" data-label="獨立建模補驗" data-node-note="【已完成】
+八份年代沿用參數模型、兩主要年代各三份調參模型均已完成。
+
+共 14 份年代模型；語意對照為多對一中心比對，未假定主題編號相同。" data-note-kind="planned" data-note-title="獨立建模補驗" data-status="已完成" tabindex="0" role="link" aria-label="獨立建模補驗，已完成" aria-describedby="bev-independent-description" data-progress-state="complete" data-result-url="../../results/research-node.html?node=bev-independent"><title data-hint-fallback="true">【已完成】
+八份年代沿用參數模型、兩主要年代各三份調參模型均已完成。
+
+共 14 份年代模型；語意對照為多對一中心比對，未假定主題編號相同。</title><desc id="bev-independent-description">【已完成】
+八份年代沿用參數模型、兩主要年代各三份調參模型均已完成。
+
+共 14 份年代模型；語意對照為多對一中心比對，未假定主題編號相同。</desc><rect x="927" y="159" width="120" height="32" fill="#d5e8d4" stroke="#82b366"/><text x="987.0" y="179.55" fill="#263238" font-size="13"><tspan x="987.0" dy="0">獨立建模補驗</tspan></text></g></a><a href="../../results/research-node.html?node=bev-year-datasets" target="_top" tabindex="-1"><g class="node is-complete" data-id="bev-year-datasets" data-label="[C]_min" data-node-note="【已完成】
+已建立四種切點、八份年份分組。
+
+每種切點的兩段均合計 6,317 段，不能跨切點重複加總。" data-note-kind="planned" data-note-title="[C]_min" data-status="已完成" tabindex="0" role="link" aria-label="[C]_min，已完成" aria-describedby="bev-year-datasets-description" data-progress-state="complete" data-result-url="../../results/research-node.html?node=bev-year-datasets"><title data-hint-fallback="true">【已完成】
+已建立四種切點、八份年份分組。
+
+每種切點的兩段均合計 6,317 段，不能跨切點重複加總。</title><desc id="bev-year-datasets-description">【已完成】
+已建立四種切點、八份年份分組。
+
+每種切點的兩段均合計 6,317 段，不能跨切點重複加總。</desc><rect x="47" y="171" width="230" height="40" fill="#fff2cc" stroke="#d6b656"/><text x="162.0" y="195.55" fill="#263238" font-size="13"><tspan x="162.0" dy="0">[C]_min</tspan></text></g></a><a href="../../results/research-node.html?node=bev-cut-20-before" target="_top" tabindex="-1"><g class="node is-complete" data-id="bev-cut-20-before" data-label="2020 前 (08–19)" data-node-note="【已完成】
+2,074 段、48 份有效原文。
+
+沿用原分析年份與既有來源例外。" data-note-kind="planned" data-note-title="2020 前 (08–19)" data-status="已完成" tabindex="0" role="link" aria-label="2020 前 (08–19)，已完成" aria-describedby="bev-cut-20-before-description" data-progress-state="complete" data-result-url="../../results/research-node.html?node=bev-cut-20-before"><title data-hint-fallback="true">【已完成】
+2,074 段、48 份有效原文。
+
+沿用原分析年份與既有來源例外。</title><desc id="bev-cut-20-before-description">【已完成】
+2,074 段、48 份有效原文。
+
+沿用原分析年份與既有來源例外。</desc><rect x="47" y="231" width="160" height="32" fill="#fff2cc" stroke="#d6b656"/><text x="127.0" y="251.55" fill="#263238" font-size="13"><tspan x="127.0" dy="0">2020 前 (08–19)</tspan></text></g></a><a href="../../results/research-node.html?node=bev-year-params-20-before" target="_top" tabindex="-1"><g class="node is-complete" data-id="bev-year-params-20-before" data-label="2020 前" data-node-note="【已完成】
+已完成此年代的 15,960 組搜尋、50 次種子檢查與三策略模型。
+
+沿用參數模型與另外調參模型分開保存。" data-note-kind="planned" data-note-title="2020 前" data-status="已完成" tabindex="0" role="link" aria-label="2020 前，已完成" aria-describedby="bev-year-params-20-before-description" data-progress-state="complete" data-result-url="../../results/research-node.html?node=bev-year-params-20-before"><title data-hint-fallback="true">【已完成】
+已完成此年代的 15,960 組搜尋、50 次種子檢查與三策略模型。
+
+沿用參數模型與另外調參模型分開保存。</title><desc id="bev-year-params-20-before-description">【已完成】
+已完成此年代的 15,960 組搜尋、50 次種子檢查與三策略模型。
+
+沿用參數模型與另外調參模型分開保存。</desc><rect x="317" y="231.5" width="82.5" height="32" fill="#d5e8d4" stroke="#82b366"/><text x="358.25" y="252.05" fill="#263238" font-size="13"><tspan x="358.25" dy="0">2020 前</tspan></text></g></a><a href="../../results/research-node.html?node=bev-cut-20-after" target="_top" tabindex="-1"><g class="node is-complete" data-id="bev-cut-20-after" data-label="2020 後 (20–25)" data-node-note="【已完成】
+4,243 段、68 份有效原文。
+
+沿用原分析年份與既有來源例外。" data-note-kind="planned" data-note-title="2020 後 (20–25)" data-status="已完成" tabindex="0" role="link" aria-label="2020 後 (20–25)，已完成" aria-describedby="bev-cut-20-after-description" data-progress-state="complete" data-result-url="../../results/research-node.html?node=bev-cut-20-after"><title data-hint-fallback="true">【已完成】
+4,243 段、68 份有效原文。
+
+沿用原分析年份與既有來源例外。</title><desc id="bev-cut-20-after-description">【已完成】
+4,243 段、68 份有效原文。
+
+沿用原分析年份與既有來源例外。</desc><rect x="47" y="277" width="160" height="32" fill="#fff2cc" stroke="#d6b656"/><text x="127.0" y="297.55" fill="#263238" font-size="13"><tspan x="127.0" dy="0">2020 後 (20–25)</tspan></text></g></a><a href="../../results/research-node.html?node=bev-year-params-20-after" target="_top" tabindex="-1"><g class="node is-complete" data-id="bev-year-params-20-after" data-label="2020 後" data-node-note="【已完成】
+已完成此年代的 15,960 組搜尋、50 次種子檢查與三策略模型。
+
+沿用參數模型與另外調參模型分開保存。" data-note-kind="planned" data-note-title="2020 後" data-status="已完成" tabindex="0" role="link" aria-label="2020 後，已完成" aria-describedby="bev-year-params-20-after-description" data-progress-state="complete" data-result-url="../../results/research-node.html?node=bev-year-params-20-after"><title data-hint-fallback="true">【已完成】
+已完成此年代的 15,960 組搜尋、50 次種子檢查與三策略模型。
+
+沿用參數模型與另外調參模型分開保存。</title><desc id="bev-year-params-20-after-description">【已完成】
+已完成此年代的 15,960 組搜尋、50 次種子檢查與三策略模型。
+
+沿用參數模型與另外調參模型分開保存。</desc><rect x="317" y="277.5" width="82.5" height="32" fill="#d5e8d4" stroke="#82b366"/><text x="358.25" y="298.05" fill="#263238" font-size="13"><tspan x="358.25" dy="0">2020 後</tspan></text></g></a><a href="../../results/research-node.html?node=bev-cut-18-before" target="_top" tabindex="-1"><g class="node is-complete" data-id="bev-cut-18-before" data-label="2018 前 (08–17)" data-node-note="【已完成】
+1,311 段、36 份有效原文。
+
+沿用原分析年份與既有來源例外。" data-note-kind="planned" data-note-title="2018 前 (08–17)" data-status="已完成" tabindex="0" role="link" aria-label="2018 前 (08–17)，已完成" aria-describedby="bev-cut-18-before-description" data-progress-state="complete" data-result-url="../../results/research-node.html?node=bev-cut-18-before"><title data-hint-fallback="true">【已完成】
+1,311 段、36 份有效原文。
+
+沿用原分析年份與既有來源例外。</title><desc id="bev-cut-18-before-description">【已完成】
+1,311 段、36 份有效原文。
+
+沿用原分析年份與既有來源例外。</desc><rect x="47" y="322" width="160" height="32" fill="#fff2cc" stroke="#d6b656"/><text x="127.0" y="342.55" fill="#263238" font-size="13"><tspan x="127.0" dy="0">2018 前 (08–17)</tspan></text></g></a><a href="../../results/research-node.html?node=bev-validation-18-before" target="_top" tabindex="-1"><g class="node is-complete" data-id="bev-validation-18-before" data-label="2018 前" data-node-note="【已完成】
+已完成此切點的共同主題空間占比與獨立年代模型補驗。
+
+不直接以獨立模型的相同 topic 編號比較年代。" data-note-kind="planned" data-note-title="2018 前" data-status="已完成" tabindex="0" role="link" aria-label="2018 前，已完成" aria-describedby="bev-validation-18-before-description" data-progress-state="complete" data-result-url="../../results/research-node.html?node=bev-validation-18-before"><title data-hint-fallback="true">【已完成】
+已完成此切點的共同主題空間占比與獨立年代模型補驗。
+
+不直接以獨立模型的相同 topic 編號比較年代。</title><desc id="bev-validation-18-before-description">【已完成】
+已完成此切點的共同主題空間占比與獨立年代模型補驗。
+
+不直接以獨立模型的相同 topic 編號比較年代。</desc><rect x="1217" y="322" width="100" height="32" fill="#d5e8d4" stroke="#82b366"/><text x="1267.0" y="342.55" fill="#263238" font-size="13"><tspan x="1267.0" dy="0">2018 前</tspan></text></g></a><a href="../../results/research-node.html?node=bev-cut-18-after" target="_top" tabindex="-1"><g class="node is-complete" data-id="bev-cut-18-after" data-label="2018 後 (18–25)" data-node-note="【已完成】
+5,006 段、80 份有效原文。
+
+沿用原分析年份與既有來源例外。" data-note-kind="planned" data-note-title="2018 後 (18–25)" data-status="已完成" tabindex="0" role="link" aria-label="2018 後 (18–25)，已完成" aria-describedby="bev-cut-18-after-description" data-progress-state="complete" data-result-url="../../results/research-node.html?node=bev-cut-18-after"><title data-hint-fallback="true">【已完成】
+5,006 段、80 份有效原文。
+
+沿用原分析年份與既有來源例外。</title><desc id="bev-cut-18-after-description">【已完成】
+5,006 段、80 份有效原文。
+
+沿用原分析年份與既有來源例外。</desc><rect x="47" y="367" width="160" height="32" fill="#fff2cc" stroke="#d6b656"/><text x="127.0" y="387.55" fill="#263238" font-size="13"><tspan x="127.0" dy="0">2018 後 (18–25)</tspan></text></g></a><a href="../../results/research-node.html?node=bev-validation-18-after" target="_top" tabindex="-1"><g class="node is-complete" data-id="bev-validation-18-after" data-label="2018 後" data-node-note="【已完成】
+已完成此切點的共同主題空間占比與獨立年代模型補驗。
+
+不直接以獨立模型的相同 topic 編號比較年代。" data-note-kind="planned" data-note-title="2018 後" data-status="已完成" tabindex="0" role="link" aria-label="2018 後，已完成" aria-describedby="bev-validation-18-after-description" data-progress-state="complete" data-result-url="../../results/research-node.html?node=bev-validation-18-after"><title data-hint-fallback="true">【已完成】
+已完成此切點的共同主題空間占比與獨立年代模型補驗。
+
+不直接以獨立模型的相同 topic 編號比較年代。</title><desc id="bev-validation-18-after-description">【已完成】
+已完成此切點的共同主題空間占比與獨立年代模型補驗。
+
+不直接以獨立模型的相同 topic 編號比較年代。</desc><rect x="1217" y="367" width="100" height="32" fill="#d5e8d4" stroke="#82b366"/><text x="1267.0" y="387.55" fill="#263238" font-size="13"><tspan x="1267.0" dy="0">2018 後</tspan></text></g></a><a href="../../results/research-node.html?node=bev-cut-19-before" target="_top" tabindex="-1"><g class="node is-complete" data-id="bev-cut-19-before" data-label="2019 前 (08–18)" data-node-note="【已完成】
+1,572 段、41 份有效原文。
+
+沿用原分析年份與既有來源例外。" data-note-kind="planned" data-note-title="2019 前 (08–18)" data-status="已完成" tabindex="0" role="link" aria-label="2019 前 (08–18)，已完成" aria-describedby="bev-cut-19-before-description" data-progress-state="complete" data-result-url="../../results/research-node.html?node=bev-cut-19-before"><title data-hint-fallback="true">【已完成】
+1,572 段、41 份有效原文。
+
+沿用原分析年份與既有來源例外。</title><desc id="bev-cut-19-before-description">【已完成】
+1,572 段、41 份有效原文。
+
+沿用原分析年份與既有來源例外。</desc><rect x="47" y="412" width="160" height="32" fill="#fff2cc" stroke="#d6b656"/><text x="127.0" y="432.55" fill="#263238" font-size="13"><tspan x="127.0" dy="0">2019 前 (08–18)</tspan></text></g></a><a href="../../results/research-node.html?node=bev-validation-19-before" target="_top" tabindex="-1"><g class="node is-complete" data-id="bev-validation-19-before" data-label="2019 前" data-node-note="【已完成】
+已完成此切點的共同主題空間占比與獨立年代模型補驗。
+
+不直接以獨立模型的相同 topic 編號比較年代。" data-note-kind="planned" data-note-title="2019 前" data-status="已完成" tabindex="0" role="link" aria-label="2019 前，已完成" aria-describedby="bev-validation-19-before-description" data-progress-state="complete" data-result-url="../../results/research-node.html?node=bev-validation-19-before"><title data-hint-fallback="true">【已完成】
+已完成此切點的共同主題空間占比與獨立年代模型補驗。
+
+不直接以獨立模型的相同 topic 編號比較年代。</title><desc id="bev-validation-19-before-description">【已完成】
+已完成此切點的共同主題空間占比與獨立年代模型補驗。
+
+不直接以獨立模型的相同 topic 編號比較年代。</desc><rect x="1217" y="412" width="100" height="32" fill="#d5e8d4" stroke="#82b366"/><text x="1267.0" y="432.55" fill="#263238" font-size="13"><tspan x="1267.0" dy="0">2019 前</tspan></text></g></a><a href="../../results/research-node.html?node=bev-cut-19-after" target="_top" tabindex="-1"><g class="node is-complete" data-id="bev-cut-19-after" data-label="2019 後 (19–25)" data-node-note="【已完成】
+4,745 段、75 份有效原文。
+
+沿用原分析年份與既有來源例外。" data-note-kind="planned" data-note-title="2019 後 (19–25)" data-status="已完成" tabindex="0" role="link" aria-label="2019 後 (19–25)，已完成" aria-describedby="bev-cut-19-after-description" data-progress-state="complete" data-result-url="../../results/research-node.html?node=bev-cut-19-after"><title data-hint-fallback="true">【已完成】
+4,745 段、75 份有效原文。
+
+沿用原分析年份與既有來源例外。</title><desc id="bev-cut-19-after-description">【已完成】
+4,745 段、75 份有效原文。
+
+沿用原分析年份與既有來源例外。</desc><rect x="47" y="458" width="160" height="32" fill="#fff2cc" stroke="#d6b656"/><text x="127.0" y="478.55" fill="#263238" font-size="13"><tspan x="127.0" dy="0">2019 後 (19–25)</tspan></text></g></a><a href="../../results/research-node.html?node=bev-validation-19-after" target="_top" tabindex="-1"><g class="node is-complete" data-id="bev-validation-19-after" data-label="2019 後" data-node-note="【已完成】
+已完成此切點的共同主題空間占比與獨立年代模型補驗。
+
+不直接以獨立模型的相同 topic 編號比較年代。" data-note-kind="planned" data-note-title="2019 後" data-status="已完成" tabindex="0" role="link" aria-label="2019 後，已完成" aria-describedby="bev-validation-19-after-description" data-progress-state="complete" data-result-url="../../results/research-node.html?node=bev-validation-19-after"><title data-hint-fallback="true">【已完成】
+已完成此切點的共同主題空間占比與獨立年代模型補驗。
+
+不直接以獨立模型的相同 topic 編號比較年代。</title><desc id="bev-validation-19-after-description">【已完成】
+已完成此切點的共同主題空間占比與獨立年代模型補驗。
+
+不直接以獨立模型的相同 topic 編號比較年代。</desc><rect x="1217" y="458" width="100" height="32" fill="#d5e8d4" stroke="#82b366"/><text x="1267.0" y="478.55" fill="#263238" font-size="13"><tspan x="1267.0" dy="0">2019 後</tspan></text></g></a><a href="../../results/research-node.html?node=bev-cut-21-before" target="_top" tabindex="-1"><g class="node is-complete" data-id="bev-cut-21-before" data-label="2021 前 (08–20)" data-node-note="【已完成】
+3,268 段、61 份有效原文。
+
+沿用原分析年份與既有來源例外。" data-note-kind="planned" data-note-title="2021 前 (08–20)" data-status="已完成" tabindex="0" role="link" aria-label="2021 前 (08–20)，已完成" aria-describedby="bev-cut-21-before-description" data-progress-state="complete" data-result-url="../../results/research-node.html?node=bev-cut-21-before"><title data-hint-fallback="true">【已完成】
+3,268 段、61 份有效原文。
+
+沿用原分析年份與既有來源例外。</title><desc id="bev-cut-21-before-description">【已完成】
+3,268 段、61 份有效原文。
+
+沿用原分析年份與既有來源例外。</desc><rect x="47" y="502" width="160" height="32" fill="#fff2cc" stroke="#d6b656"/><text x="127.0" y="522.55" fill="#263238" font-size="13"><tspan x="127.0" dy="0">2021 前 (08–20)</tspan></text></g></a><a href="../../results/research-node.html?node=bev-validation-21-before" target="_top" tabindex="-1"><g class="node is-complete" data-id="bev-validation-21-before" data-label="2021 前" data-node-note="【已完成】
+已完成此切點的共同主題空間占比與獨立年代模型補驗。
+
+不直接以獨立模型的相同 topic 編號比較年代。" data-note-kind="planned" data-note-title="2021 前" data-status="已完成" tabindex="0" role="link" aria-label="2021 前，已完成" aria-describedby="bev-validation-21-before-description" data-progress-state="complete" data-result-url="../../results/research-node.html?node=bev-validation-21-before"><title data-hint-fallback="true">【已完成】
+已完成此切點的共同主題空間占比與獨立年代模型補驗。
+
+不直接以獨立模型的相同 topic 編號比較年代。</title><desc id="bev-validation-21-before-description">【已完成】
+已完成此切點的共同主題空間占比與獨立年代模型補驗。
+
+不直接以獨立模型的相同 topic 編號比較年代。</desc><rect x="1217" y="502" width="100" height="32" fill="#d5e8d4" stroke="#82b366"/><text x="1267.0" y="522.55" fill="#263238" font-size="13"><tspan x="1267.0" dy="0">2021 前</tspan></text></g></a><a href="../../results/research-node.html?node=bev-cut-21-after" target="_top" tabindex="-1"><g class="node is-complete" data-id="bev-cut-21-after" data-label="2021 後 (21–25)" data-node-note="【已完成】
+3,049 段、55 份有效原文。
+
+沿用原分析年份與既有來源例外。" data-note-kind="planned" data-note-title="2021 後 (21–25)" data-status="已完成" tabindex="0" role="link" aria-label="2021 後 (21–25)，已完成" aria-describedby="bev-cut-21-after-description" data-progress-state="complete" data-result-url="../../results/research-node.html?node=bev-cut-21-after"><title data-hint-fallback="true">【已完成】
+3,049 段、55 份有效原文。
+
+沿用原分析年份與既有來源例外。</title><desc id="bev-cut-21-after-description">【已完成】
+3,049 段、55 份有效原文。
+
+沿用原分析年份與既有來源例外。</desc><rect x="47" y="544" width="160" height="32" fill="#fff2cc" stroke="#d6b656"/><text x="127.0" y="564.55" fill="#263238" font-size="13"><tspan x="127.0" dy="0">2021 後 (21–25)</tspan></text></g></a><a href="../../results/research-node.html?node=bev-validation-21-after" target="_top" tabindex="-1"><g class="node is-complete" data-id="bev-validation-21-after" data-label="2021 後" data-node-note="【已完成】
+已完成此切點的共同主題空間占比與獨立年代模型補驗。
+
+不直接以獨立模型的相同 topic 編號比較年代。" data-note-kind="planned" data-note-title="2021 後" data-status="已完成" tabindex="0" role="link" aria-label="2021 後，已完成" aria-describedby="bev-validation-21-after-description" data-progress-state="complete" data-result-url="../../results/research-node.html?node=bev-validation-21-after"><title data-hint-fallback="true">【已完成】
+已完成此切點的共同主題空間占比與獨立年代模型補驗。
+
+不直接以獨立模型的相同 topic 編號比較年代。</title><desc id="bev-validation-21-after-description">【已完成】
+已完成此切點的共同主題空間占比與獨立年代模型補驗。
+
+不直接以獨立模型的相同 topic 編號比較年代。</desc><rect x="1217" y="544" width="100" height="32" fill="#d5e8d4" stroke="#82b366"/><text x="1267.0" y="564.55" fill="#263238" font-size="13"><tspan x="1267.0" dy="0">2021 後</tspan></text></g></a><a href="../../results/research-node.html?node=bev-segment-datasets" target="_top" tabindex="-1"><g class="node is-complete" data-id="bev-segment-datasets" data-label="[T3]_min" data-node-note="【已完成】
+四版獨立嚴格分段與 repl-y 寬鬆分段皆使用同一 118 份來源。
+
+strict-independent／orig：6,410 段、116 份有效原文
+strict-independent／del：6,335 段、116 份有效原文
+strict-independent／repl：6,418 段、116 份有效原文
+strict-independent／repl-y：6,418 段、116 份有效原文
+loose／repl-y：3,379 段、118 份有效原文" data-note-kind="planned" data-note-title="[T3]_min" data-status="已完成" tabindex="0" role="link" aria-label="[T3]_min，已完成" aria-describedby="bev-segment-datasets-description" data-progress-state="complete" data-result-url="../../results/research-node.html?node=bev-segment-datasets"><title data-hint-fallback="true">【已完成】
+四版獨立嚴格分段與 repl-y 寬鬆分段皆使用同一 118 份來源。
+
+strict-independent／orig：6,410 段、116 份有效原文
+strict-independent／del：6,335 段、116 份有效原文
+strict-independent／repl：6,418 段、116 份有效原文
+strict-independent／repl-y：6,418 段、116 份有效原文
+loose／repl-y：3,379 段、118 份有效原文</title><desc id="bev-segment-datasets-description">【已完成】
+四版獨立嚴格分段與 repl-y 寬鬆分段皆使用同一 118 份來源。
+
+strict-independent／orig：6,410 段、116 份有效原文
+strict-independent／del：6,335 段、116 份有效原文
+strict-independent／repl：6,418 段、116 份有效原文
+strict-independent／repl-y：6,418 段、116 份有效原文
+loose／repl-y：3,379 段、118 份有效原文</desc><rect x="47" y="602" width="230" height="40" fill="#fff2cc" stroke="#d6b656"/><text x="162.0" y="626.55" fill="#263238" font-size="13"><tspan x="162.0" dy="0">[T3]_min</tspan></text></g></a><a href="../../results/research-node.html?node=bev-input-independent-segments" target="_top" tabindex="-1"><g class="node is-complete" data-id="bev-input-independent-segments" data-label="各版嚴格分段" data-node-note="【已完成】
+方式二各版自行從全文轉換與分段，不套用四版共同排除。
+
+strict-independent／orig：6,410 段、116 份有效原文
+strict-independent／del：6,335 段、116 份有效原文
+strict-independent／repl：6,418 段、116 份有效原文
+strict-independent／repl-y：6,418 段、116 份有效原文
+loose／repl-y：3,379 段、118 份有效原文" data-note-kind="planned" data-note-title="各版嚴格分段" data-status="已完成" tabindex="0" role="link" aria-label="各版嚴格分段，已完成" aria-describedby="bev-input-independent-segments-description" data-progress-state="complete" data-result-url="../../results/research-node.html?node=bev-input-independent-segments"><title data-hint-fallback="true">【已完成】
+方式二各版自行從全文轉換與分段，不套用四版共同排除。
+
+strict-independent／orig：6,410 段、116 份有效原文
+strict-independent／del：6,335 段、116 份有效原文
+strict-independent／repl：6,418 段、116 份有效原文
+strict-independent／repl-y：6,418 段、116 份有效原文
+loose／repl-y：3,379 段、118 份有效原文</title><desc id="bev-input-independent-segments-description">【已完成】
+方式二各版自行從全文轉換與分段，不套用四版共同排除。
+
+strict-independent／orig：6,410 段、116 份有效原文
+strict-independent／del：6,335 段、116 份有效原文
+strict-independent／repl：6,418 段、116 份有效原文
+strict-independent／repl-y：6,418 段、116 份有效原文
+loose／repl-y：3,379 段、118 份有效原文</desc><rect x="47" y="657" width="263" height="32" fill="#fff2cc" stroke="#d6b656"/><text x="178.5" y="677.55" fill="#263238" font-size="13"><tspan x="178.5" dy="0">各版嚴格分段</tspan></text></g></a><a href="../../results/research-node.html?node=bev-test-independent-segments" target="_top" tabindex="-1"><g class="node is-complete" data-id="bev-test-independent-segments" data-label="方式二" data-node-note="【已完成】
+orig／del／repl／repl-y 四份獨立分段模型皆完成。
+
+均沿用所選 BEV 主模型參數，以比較完整前處理與分段流程。" data-note-kind="planned" data-note-title="方式二" data-status="已完成" tabindex="0" role="link" aria-label="方式二，已完成" aria-describedby="bev-test-independent-segments-description" data-progress-state="complete" data-result-url="../../results/research-node.html?node=bev-test-independent-segments"><title data-hint-fallback="true">【已完成】
+orig／del／repl／repl-y 四份獨立分段模型皆完成。
+
+均沿用所選 BEV 主模型參數，以比較完整前處理與分段流程。</title><desc id="bev-test-independent-segments-description">【已完成】
+orig／del／repl／repl-y 四份獨立分段模型皆完成。
+
+均沿用所選 BEV 主模型參數，以比較完整前處理與分段流程。</desc><rect x="1357" y="657" width="123" height="32" fill="#d5e8d4" stroke="#82b366"/><text x="1418.5" y="677.55" fill="#263238" font-size="13"><tspan x="1418.5" dy="0">方式二</tspan></text></g></a><a href="../../results/research-node.html?node=bev-input-loose" target="_top" tabindex="-1"><g class="node is-complete" data-id="bev-input-loose" data-label="repl-y_tok（寬鬆段落）" data-node-note="【已完成】
+118 份原文共 3,379 段；含 118 段過短、28 段過長。
+
+保留寬鬆規則允許的短尾段及過長單句，不另套嚴格長度篩選。" data-note-kind="planned" data-note-title="repl-y_tok（寬鬆段落）" data-status="已完成" tabindex="0" role="link" aria-label="repl-y_tok（寬鬆段落），已完成" aria-describedby="bev-input-loose-description" data-progress-state="complete" data-result-url="../../results/research-node.html?node=bev-input-loose"><title data-hint-fallback="true">【已完成】
+118 份原文共 3,379 段；含 118 段過短、28 段過長。
+
+保留寬鬆規則允許的短尾段及過長單句，不另套嚴格長度篩選。</title><desc id="bev-input-loose-description">【已完成】
+118 份原文共 3,379 段；含 118 段過短、28 段過長。
+
+保留寬鬆規則允許的短尾段及過長單句，不另套嚴格長度篩選。</desc><rect x="47" y="703" width="263" height="32" fill="#fff2cc" stroke="#d6b656"/><text x="178.5" y="723.55" fill="#263238" font-size="13"><tspan x="178.5" dy="0">repl-y_tok（寬鬆段落）</tspan></text></g></a><a href="../../results/research-node.html?node=bev-test-loose" target="_top" tabindex="-1"><g class="node is-complete" data-id="bev-test-loose" data-label="寬鬆分段" data-node-note="【已完成】
+已完成同一來源的 repl-y 寬鬆分段模型。
+
+與共同嚴格及方式二嚴格模型分開比較。" data-note-kind="planned" data-note-title="寬鬆分段" data-status="已完成" tabindex="0" role="link" aria-label="寬鬆分段，已完成" aria-describedby="bev-test-loose-description" data-progress-state="complete" data-result-url="../../results/research-node.html?node=bev-test-loose"><title data-hint-fallback="true">【已完成】
+已完成同一來源的 repl-y 寬鬆分段模型。
+
+與共同嚴格及方式二嚴格模型分開比較。</title><desc id="bev-test-loose-description">【已完成】
+已完成同一來源的 repl-y 寬鬆分段模型。
+
+與共同嚴格及方式二嚴格模型分開比較。</desc><rect x="1357" y="703" width="123" height="32" fill="#d5e8d4" stroke="#82b366"/><text x="1418.5" y="723.55" fill="#263238" font-size="13"><tspan x="1418.5" dy="0">寬鬆分段</tspan></text></g></a><script><![CDATA[const edges=[...document.querySelectorAll('.edge')];const incoming=new Map();edges.forEach(e=>incoming.set(e.dataset.target,[...(incoming.get(e.dataset.target)||[]),e]));function clear(){edges.forEach(e=>{e.classList.remove('active');e.style.stroke='';});}function highlight(id){clear();const seen=new Set();function visit(k){(incoming.get(k)||[]).forEach(e=>{if(seen.has(e))return;seen.add(e);e.classList.add('active');e.style.stroke=e.dataset.color;visit(e.dataset.source);});}visit(id);}document.querySelectorAll('.node').forEach(n=>{n.addEventListener('mouseenter',()=>highlight(n.dataset.id));n.addEventListener('mouseleave',clear);n.addEventListener('focus',()=>highlight(n.dataset.id));n.addEventListener('blur',clear);});]]></script></svg>

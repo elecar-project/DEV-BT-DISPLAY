@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Export read-only DB statistics; optional video sizes require video_id,size_bytes.
+"""Export read-only DB records and measured video files as separate inventories.
 
 python3 scripts/build_video_statistics.py --source-root /workspaces/Dev-BT
-No audio-size CSV or guessed media sizes are used.
+The ALL454 CSV supplies file bytes and microsecond duration. DB size overrides
+may use video_id,size_bytes. No audio sizes or aggregate allocations are used.
 """
 from __future__ import annotations
 import argparse
@@ -13,12 +14,16 @@ import json
 from pathlib import Path
 import sqlite3
 from decimal import Decimal
+from video_file_report import load_file_report
+from video_file_inventory import load_video_files
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--source-root', type=Path, required=True)
     parser.add_argument('--video-size-csv', type=Path)
+    parser.add_argument('--file-report-dir', type=Path)
+    parser.add_argument('--video-files-csv', type=Path)
     parser.add_argument('--audit-output', type=Path)
     args = parser.parse_args()
     root = args.source_root.resolve()
@@ -77,6 +82,10 @@ def main():
         group['variants'] = [{**v, 'years': sorted(v['years']), 'energy_codes': sorted(v['energy_codes'])} for v in group['variants'].values()]
         group['variants'].sort(key=lambda v: v['name'].casefold())
         rows.append(group)
+    report_directory = args.file_report_dir or root / '1113_DATA/.影片資料比對與統計表格'
+    file_report = load_file_report(root, report_directory, site, manufacturers, groups, videos)
+    inventory_source = args.video_files_csv or root / '1113_DATA/影片大小與長度統計_ALL454.csv'
+    inventory = load_video_files(root, inventory_source, site, videos, file_report)
     def summary(subset):
         return {'videos': len(subset), 'manufacturers': len({v['manufacturer_id'] for v in subset}), 'groups': len({v['group_id'] for v in subset}), 'duration_known': sum(v['duration_sec'] is not None for v in subset), 'duration_seconds': sum(v['duration_sec'] or 0 for v in subset), 'size_known': sum(v['size_bytes'] is not None for v in subset), 'size_bytes': sum(v['size_bytes'] or 0 for v in subset)}
     scopes = {
@@ -112,8 +121,17 @@ def main():
     assert {r['manufacturer'] for r in report_differences} == {'Hyundai', 'Toyota'}
     data = {'schema_version': 1, 'sources': {'database': {'path': str(database.relative_to(root)), 'sha256': db_hash}, 'media_catalog_sha256': hashlib.sha256((site / 'docs/assets/data/media-catalog.json').read_bytes()).hexdigest(), 'video_sizes': sizes_source}, 'definitions': {'model_unit': 'need_vd group; do not multiply video counts across model years or trim variants', 'hybrid': ['HYBR', 'PHEV'], 'electric': ['ELEC'], 'classification_overlap': 'A group can occur in both classes; total groups and videos always deduplicate IDs.', 'manufacturer_owner': 'Video -> need_vd.man_id; preserve source ownership differences as audit notes.', 'size_unit': 'MB = 1,000,000 bytes', 'missing_values': 'Keep unknown year, duration and size as null; show coverage for partial sums.'}, 'manufacturers': manufacturers, 'groups': rows, 'videos': videos, 'scopes': scopes, 'year_audit': years, 'report_reference': reference, 'audit': {'model_ownership_differences': ownership_differences, 'model_year_rows': 1217, 'video_groups': len({v['group_id'] for v in videos}), 'unclassified_groups': sum(not g['energy_codes'] for g in rows)}}
     output = site / 'docs/assets/data/video-statistics.json'
+    data['schema_version'] = 3
+    data['file_report'] = file_report
+    data['file_inventory'] = inventory
+    data['sources']['video_size_overrides'] = sizes_source
+    data['sources']['video_sizes'] = inventory['source']
+    data['definitions']['file_duration'] = 'CSV file seconds; aggregate integer microseconds before formatting. DB duration remains unchanged.'
     output.write_text(json.dumps(data, ensure_ascii=False, separators=(',', ':')) + '\n')
     audit = {'status': 'passed', 'manufacturers': len(manufacturers), 'db_groups': len(rows), 'scopes': scopes, 'video_size_source': sizes_source, 'missing_size_not_inferred_from_audio': True, 'year_totals_reconcile': True, 'model_ownership_differences': ownership_differences, 'report_reference': {'row_size_sum_mb': reference['row_size_sum_mb'], 'footer_size_mb': reference['footer']['size_mb'], 'footer_minus_row_sum_mb': reference['footer_minus_row_sum_mb'], 'db_retained_differences': report_differences, 'per_video_sizes_inferred': False}}
+    audit['file_report'] = {'manufacturers':len(file_report['manufacturers']), 'models':len(file_report['models']), 'upload_years':len(file_report['years']), 'sources':file_report['sources'], 'totals':file_report['totals'], 'row_sums':file_report['row_sums'], 'db_retained_differences':file_report['db_retained_differences'], 'manufacturer_name_aliases':file_report['manufacturer_name_aliases'], 'per_video_sizes_available':False, 'matrix_counts_reconcile':True}
+    audit['file_inventory'] = {'source':inventory['source'],'scopes':inventory['scopes'],**inventory['audit']}
+    audit['video_size_source'] = inventory['source']
     if args.audit_output: args.audit_output.write_text(json.dumps(audit, ensure_ascii=False, indent=2) + '\n')
     print(json.dumps(audit, ensure_ascii=False, indent=2))
 
