@@ -1,0 +1,32 @@
+﻿topic,trials,mean_pairwise_label_embedding_cosine,modal_label,lexical_modal_share
+0,50,0.780958326690051,driving assistance features,0.3
+1,50,0.902729193239796,electric vehicle models,0.56
+2,50,0.9041121253188775,ev product launches,0.4
+3,50,1,ev charging infrastructure,1.0
+4,50,0.889413763552296,ev interior design,0.68
+5,50,0.8210301737882653,event welcome remarks,0.66
+6,50,0.8302190290178572,ev infotainment displays,0.74
+7,50,0.7899843550701531,convertible soft top operation,0.42
+8,50,0.9559626116071429,ev driving range,0.84
+9,50,0.925051419005102,rear seat cargo space,0.7
+10,50,0.8498907844387755,aerodynamic led lighting design,0.44
+11,50,0.9590847217793367,2025 ev crossover design,0.76
+12,50,0.8171956712372449,electric motor performance,0.56
+13,50,0.9587187101403061,ultra-fast dc charging,0.88
+14,50,0.8832635124362245,ev design development,0.54
+15,50,0.8644048947704082,ev acoustic experience,0.48
+16,50,0.9767910953443878,ev battery pack design,0.96
+17,50,0.994399115114796,one-pedal regenerative braking,0.74
+18,50,0.8914329559948979,climate and emissions reduction,0.52
+19,50,0.6629802594866071,sustainable future innovation,0.26
+20,50,0.8770032485650511,wireless carplay android auto,0.52
+21,50,0.9966527822066327,affordable ev market launch,0.98
+22,50,0.9174942203443878,sustainable intelligent mobility,0.74
+23,50,0.9767448580994897,surround view cameras,0.64
+24,50,0.9680608258928571,indian ev customer marketing,0.76
+25,50,0.973115234375,battery thermal management,0.9
+26,50,0.7553707449776785,nissan ariya smart features,0.66
+27,50,0.759951022401148,ev launch event,0.36
+28,50,0.9761902104591836,ev preorders and deliveries,0.66
+29,50,0.9520992107780613,ev acceleration performance,0.66
+30,50,0.8124565529336735,ford mustang mach-e experience,0.44

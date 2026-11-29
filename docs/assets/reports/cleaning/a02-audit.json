@@ -1,0 +1,325 @@
+{
+  "version": "a02-word-alignment-v1",
+  "scope": "A02 LLM 清理，434 份逐字稿；不含廠商／型號與分段處理",
+  "documents": 434,
+  "statuses": {
+    "success": 434
+  },
+  "settings": {
+    "requested_model": "openai/gpt-5.4-mini",
+    "system_prompt": "You clean Whisper ASR transcripts for research topic modeling.\nReturn only the cleaned transcript. Do not summarize, translate, classify, or add commentary.\nPreserve the original meaning and order.\nRepair missing or awkward punctuation so sentence boundaries are readable.\nRemove repeated sentences, repeated fragments, and meaningless filler loops caused by ASR hallucinations.\nRemove obvious transcription artifacts such as repeated \"uh\", \"um\", \"[Music]\", and duplicated captions when they add no meaning.\nPreserve valid English even if grammar is imperfect, fragmented, or colloquial.\nPreserve vehicle brand and model names in this LLM step; a deterministic dictionary pass will delete or neutralize them after the LLM cleaning.",
+    "user_prompt": "Clean this transcript chunk and return only the cleaned transcript:\n\n{text}",
+    "script_defaults": {
+      "temperature": 0.1,
+      "max_chars": 20000,
+      "max_tokens": 24000,
+      "timeout": 600,
+      "retries": 2,
+      "workers": 4
+    }
+  },
+  "actual_models": [
+    "openai/gpt-5.4-mini-20260317"
+  ],
+  "totals": {
+    "input_words": 483281,
+    "output_words": 478372,
+    "retained_words": 476380,
+    "deleted_words": 4511,
+    "replaced_source_words": 2390,
+    "replacement_output_words": 1712,
+    "foreign_script_input_words": 5,
+    "foreign_script_equal_words": 0,
+    "foreign_script_delete_words": 5,
+    "foreign_script_replace_words": 0,
+    "original_chars": 2784894,
+    "cleaned_chars": 2764083,
+    "recorded_punctuation_changes": 30543,
+    "recorded_repeated_sentences": 210,
+    "recorded_brand_matches": 9685,
+    "brand_deleted_chars": 61255,
+    "inserted_words": 280,
+    "foreign_script_insert_words": 0
+  },
+  "rates": {
+    "retained_words": 0.9857205228428182,
+    "deleted_words": 0.009334114107527505,
+    "replaced_source_words": 0.004945363049654342
+  },
+  "pure_deletion_candidates": {
+    "foreign_script": {
+      "words": 5,
+      "ratio_of_input": 1.0345947802624145e-05,
+      "examples": [
+        {
+          "index": 414,
+          "title": "Volvo  2016 Volvo XC90 Reveal (128kbit AAC) side",
+          "operation": "delete",
+          "input_start": 304,
+          "input_end": 305,
+          "output_start": 246,
+          "output_end": 246,
+          "input_words": 1,
+          "output_words": 0,
+          "before": "엄청",
+          "after": "",
+          "category": "foreign_script"
+        }
+      ]
+    },
+    "artifact": {
+      "words": 0,
+      "ratio_of_input": 0.0,
+      "examples": []
+    },
+    "filler": {
+      "words": 17,
+      "ratio_of_input": 3.51762225289221e-05,
+      "examples": [
+        {
+          "index": 51,
+          "title": "BMW  BMW TODAY – Episode 22; THE 4. (1080p 25fps H264 128kbit AAC)",
+          "operation": "delete",
+          "input_start": 1212,
+          "input_end": 1213,
+          "output_start": 1211,
+          "output_end": 1211,
+          "input_words": 1,
+          "output_words": 0,
+          "before": "um",
+          "after": "",
+          "category": "filler"
+        },
+        {
+          "index": 55,
+          "title": "BMW  BMW i8 top speed run ¦ Car Driving Down The Road ¦ BMW i8 review top gear 2015 (720p 25fps H264 128kbit AAC)",
+          "operation": "delete",
+          "input_start": 8666,
+          "input_end": 8667,
+          "output_start": 8394,
+          "output_end": 8394,
+          "input_words": 1,
+          "output_words": 0,
+          "before": "Um...",
+          "after": "",
+          "category": "filler"
+        },
+        {
+          "index": 73,
+          "title": "Bugatti Rimac  NEVERA REVEALED ¦ Production model of the all electric Rimac hypercar (1080p 25fps H264 128kbit AAC)",
+          "operation": "delete",
+          "input_start": 2683,
+          "input_end": 2684,
+          "output_start": 2665,
+          "output_end": 2665,
+          "input_words": 1,
+          "output_words": 0,
+          "before": "uh",
+          "after": "",
+          "category": "filler"
+        }
+      ]
+    },
+    "repeat": {
+      "words": 207,
+      "ratio_of_input": 0.0004283222390286397,
+      "examples": [
+        {
+          "index": 284,
+          "title": "Mercedes Benz  The New S Class ¦ Engineering the World’s Best Car (1080p 25fps H264 128kbit AAC)",
+          "operation": "delete",
+          "input_start": 620,
+          "input_end": 638,
+          "output_start": 466,
+          "output_end": 466,
+          "input_words": 18,
+          "output_words": 0,
+          "before": "we can use them as a matter of fact, we can use them as a matter of fact,",
+          "after": "",
+          "category": "repeat"
+        },
+        {
+          "index": 49,
+          "title": "BMW  BMW I3, For Owners, BMW USA (720p 30fps H264 128kbit AAC)",
+          "operation": "delete",
+          "input_start": 5308,
+          "input_end": 5324,
+          "output_start": 5250,
+          "output_end": 5250,
+          "input_words": 16,
+          "output_words": 0,
+          "before": "BMW iRemote app allows you to control\nand monitor your BMW iVehicle using your smartphone.\nThe",
+          "after": "",
+          "category": "repeat"
+        },
+        {
+          "index": 55,
+          "title": "BMW  BMW i8 top speed run ¦ Car Driving Down The Road ¦ BMW i8 review top gear 2015 (720p 25fps H264 128kbit AAC)",
+          "operation": "delete",
+          "input_start": 12788,
+          "input_end": 12798,
+          "output_start": 12254,
+          "output_end": 12254,
+          "input_words": 10,
+          "output_words": 0,
+          "before": "it's a 2 plus 2, it's a little bit more,",
+          "after": "",
+          "category": "repeat"
+        }
+      ]
+    },
+    "unclassified": {
+      "words": 4282,
+      "ratio_of_input": 0.00886026969816732,
+      "examples": [
+        {
+          "index": 414,
+          "title": "Volvo  2016 Volvo XC90 Reveal (128kbit AAC) side",
+          "operation": "delete",
+          "input_start": 890,
+          "input_end": 1555,
+          "output_start": 722,
+          "output_end": 722,
+          "input_words": 665,
+          "output_words": 0,
+          "before": "and reposition occupants in their seat, helping to mitigate injury. Two, auto brake at intersections. It alerts and automatically applies the brakes if you inadvertently turn into an oncoming vehicle. The body construction is a new technology. It's a new technology. It's a new technology. The body construction is sophisticated. The safety cell is made up of ultra-high strength steel alloy, 33% boron steel, one of the strongest steels available. That means maximum protection in all types of accidents. Feel safer and less stressed. Harness the option of cross-traffic alert, a series of radars that detect vehicles from 30 meters away. Now you can reverse out of tight spaces with confidence. The all-new XC90. A new safety, a new beginning. Think the all-new XC90. Know the pinnacle of Swedish automotive design and innovation. Notice the striking LED headlights inspired by the hammer of Scandinavian god, Thor. They offer both unsurpassed design and functionality. Attention is in the detail. Interior color combinations. The interior is made of leather upholsteries and decor of carbon fiber, walnut, birch, metal, and aluminum. Remember 1959, the date of Volvo's invention of the three-point seat belt. Never forget Nils Bolin who gifted this invention to the automotive industry. Today, every vehicle in the world has a touch of Swedish safety in it. And tucked into the side, a small Swedish flag, an understated symbol of Sweden's pride in craftsmanship. The all-new XC90. A new design, a new beginning. The all-new XC90 doesn't just think about the driver. It also considers its six additional passengers. Breathe easy with the interior clean zone air quality system. It measures the quality of air coming into the passenger compartments. Its charcoal multi-filter means cleaner, fresher, filtered air inside the car. The all-new XC90. A new design, a new beginning. The all-new XC90. A new design, a new beginning. Gain control of the four-zone electronic climate control. Give passengers in the second and third rows the ability to change their own environment, all without distracting the driver. Convenience can be found in the power-operated tailgate. With hands full it's no fuss. Just one press to open, load, unload, and another to shut. And with keyless entry, one swipe of your foot under the rear bumper will open and close the tailgate. Its seven-seat design has been further refined. The seven-seat design is a new addition to the XC90. The all-new XC90 is a new design. It's a new design. It's a new design. It's a new design. It's a new design. It's a new design. It's a new design. It's a new design. The second row has three individually adjustable seats, for added legroom in the third row. It also includes an in-built child booster cushion. Turn it up, and it'll be all-new. And the XC90 XC90 has a new design. It's a new design. The five-seat it up with the option of premium sound by bowers and wilkins create an astonishing soundscape with 1400 watts to 19 speakers throughout the car the all-new xc90 a new comfort a new beginning my name is andrew vogel i'm here at the museum the claremont collections i'm the vice president of sales and marketing it's a it's a lovely expression of one man's passion for the automobile this museum uh as a small child always enjoyed the automobile and enjoyed it for the uh the the sounds the shapes the smells of it all as i got older i realized it's all really more moving sculpture i like the two tone and the matte finish on the wood well so even even this if i turn it here in theory i could go right into this space right i had to remember to look outside it's so cool it's one of those cars that will go anywhere do anything that that we've come to appreciate and at some level expect in an automobile now all of that wrapped in a volvo safety package right going now so they",
+          "after": "",
+          "category": "unclassified"
+        },
+        {
+          "index": 237,
+          "title": "Maserati  GranTurismo; An Italian Dream – Chap 1 (1080p 25fps H264 128kbit AAC)",
+          "operation": "delete",
+          "input_start": 40,
+          "input_end": 217,
+          "output_start": 40,
+          "output_end": 40,
+          "input_words": 177,
+          "output_words": 0,
+          "before": "of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of",
+          "after": "",
+          "category": "unclassified"
+        },
+        {
+          "index": 114,
+          "title": "Ford  All New Focus reveal   Live Stream (1080p 25fps H264 128kbit AAC)",
+          "operation": "delete",
+          "input_start": 7061,
+          "input_end": 7205,
+          "output_start": 7049,
+          "output_end": 7049,
+          "input_words": 144,
+          "output_words": 0,
+          "before": "I decided to go to Mongolia five times a week. I had the desire to do something that would not be my passion, with the Yutari, or with another, but in regards to what I want, and at a time when I feel the necessity to grow. Let's see if we can find a way to focus on the future.\nOne of the most important things is that we don't have to go to the river. At the end of the day, the only thing I can say is that it's going to be in the direction of the sea, and it's going to be the sea. We've seen so many things in the past, magic. At the end of the day, we don't have to go to the sea because of the events, the libraries, the bamboo, we just go to the sea.",
+          "after": "",
+          "category": "unclassified"
+        }
+      ]
+    }
+  },
+  "foreign_examples": [
+    {
+      "title": "Volvo  2016 Volvo XC90 Reveal (128kbit AAC) side",
+      "before": "reat car for all. Messy... And it's better, compared to old siemprechins. Feeling so compact... And not a rodent right? 엄청 Ganz It's such a great car. Don't forget to order a credit card or think of me, and try me out on all my stories. Like ",
+      "after": "",
+      "operation": "delete"
+    }
+  ],
+  "preservation_examples": [
+    {
+      "title": "Acura  2020 Acura ILX; Exterior & Interior Design Walkaround (1080p 24fps H264 128kbit AAC)",
+      "before": "Hey, I'm Bradley Hasenmaier, and I am thrilled to share a few",
+      "after": "Hey, I'm Bradley Hasenmaier, and I am thrilled to share a few"
+    }
+  ],
+  "review_queue": [
+    {
+      "title": "Volvo  2016 Volvo XC90 Reveal (128kbit AAC) side",
+      "span_words": 1246,
+      "before": "and reposition occupants in their seat, helping to mitigate injury. Two, auto brake at intersections. It alerts and automatically applies the brakes if you inadvertently turn into an oncoming vehicle. The body construction is a new technology. It's a new technology. It's a new technology. The body construction is sophisticated. The safety cell is made up of ultra-high strength steel alloy, 33% boron steel, one of the strongest steels available. That means maximum protection in all types of accidents. Feel safer and less stressed. Harness the option of cross-traffic alert, a series of radars that detect vehicles from 30 meters away. Now you can reverse out of tight spaces with confidence. The all-new XC90. A new safety, a new beginning. Think the all-new XC90. Know the pinnacle of Swedish a…",
+      "after": "",
+      "changed_source_words": 1799,
+      "change_rate": 0.6525208560029017
+    },
+    {
+      "title": "Mitsubishi  Full length profile of the Mitsubishi i MiEV   english (720p 30fps H264 128kbit AAC)",
+      "span_words": 72,
+      "before": "I would like to see a car that has a price, that is in front of the car. I would like to see a car that has a price, that is in front of the car. I would like to see a car that has a price, that is in front of the car. I would like to see a car that has a price, that is in front of the car.",
+      "after": "",
+      "changed_source_words": 72,
+      "change_rate": 0.34782608695652173
+    },
+    {
+      "title": "Maserati  GranTurismo; An Italian Dream – Chap 1 (1080p 25fps H264 128kbit AAC)",
+      "span_words": 177,
+      "before": "of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of a Grand Tour of",
+      "after": "",
+      "changed_source_words": 177,
+      "change_rate": 0.2783018867924528
+    },
+    {
+      "title": "Infiniti  The All New Infiniti Q50   Distinctive Design (800p 25fps H264 128kbit AAC)",
+      "span_words": 56,
+      "before": "I think it's important for us to make sure that our players have the same quality as us. That's why I think it's important for us to make sure that our players have the same quality as us. I think it's important for us to make sure that our players have the same quality as us.",
+      "after": "",
+      "changed_source_words": 57,
+      "change_rate": 0.2727272727272727
+    },
+    {
+      "title": "Ferrari  Ferrari Competizioni GT ¦ Ferrari 296 GT3; Aerodynamics Guided by the Wind (1080p 25fps H264 128kbit AAC)",
+      "span_words": 81,
+      "before": "There is no doubt that you are a student. There is no doubt that you are a student. There is no doubt that you are a student. There is no doubt that you are a student. There is no doubt that you are a student. There is no doubt that you are a student. There is no doubt that you are a student. There is no doubt that you are a student. There is no doubt that you are a student.",
+      "after": "",
+      "changed_source_words": 84,
+      "change_rate": 0.22580645161290322
+    },
+    {
+      "title": "Buick  2011 Buick Regal Reveal (480p 30fps H264 128kbit AAC)",
+      "span_words": 111,
+      "before": "We are. We are. You and I. Let's do it. We are. We are. You and I. Let's do it. We are. We are. We are. We are. We are. We are. We are. We are. We are. We are. We are. We are. We are. We are. We are. We are. We are. We are. We are. We are. We are. We are. We are. We are. We are. We are. We are. We are. We are. We are. We are. We are. We are. We are. We are. We are. We are. We are. We are. We are. We are. We are. We are. We are. We are. We",
+      "after": "",
+      "changed_source_words": 111,
+      "change_rate": 0.21850393700787402
+    }
+  ],
+  "human_review": {
+    "status": "not_recorded",
+    "reviewed_documents": null,
+    "error_rate": null
+  },
+  "sources": [
+    {
+      "path": "Result/06.03_A02/R06.03_A02-openrouter_cache.jsonl",
+      "sha256": "2b0aff6ea8347c6320887db8dce0dee755b9772272cff230aa6456c1fbe617d1"
+    },
+    {
+      "path": "Result/06.03_A02/R06.03_A02-pre_stats.csv",
+      "sha256": "1a13909880c80c4beb67e2e58663265c5157fd6a263bdb5ac853f2d70c62e205"
+    },
+    {
+      "path": "Result/06.03_A02/R06.03_A02-pre-test.py",
+      "sha256": "6c25061550ad4c1f987964a4afe1137366ae6608413b43aa331fa66ec1b42497"
+    },
+    {
+      "path": "Result/06.03_A02/R06.03_A02-pre-LLM-result.md",
+      "sha256": "b6d93a1591efdb15bfa305725ae16648ef1300576d3a9423fadcd083e09f555e"
+    }
+  ],
+  "methods": {
+    "denominator": "原始全文以空白分詞；NFKC、統一大小寫並移除標點與符號，排除空 token。",
+    "alignment": "difflib.SequenceMatcher(autojunk=False)，逐份全文對齊；非語意相似度。",
+    "identities": [
+      "原始詞數＝相符保留＋純刪除＋改寫來源",
+      "輸出詞數＝相符保留＋純新增＋改寫輸出"
+    ],
+    "category_priority": [
+      "foreign_script",
+      "artifact",
+      "filler",
+      "repeat",
+      "unclassified"
+    ],
+    "categories_are_candidates": true,
+    "parameters": "實際模型取自快取，temperature 取自執行報告；其餘為程式預設，快取未保存完整 request。"
+  }
+}

@@ -9,11 +9,12 @@
     <meta name="theme-color" content="#12665b">
     <link rel="stylesheet" href="{{ '/assets/css/style.css?v=20261113-internal' | relative_url }}">
     {% if page.url == '/statistics.html' %}<link rel="stylesheet" href="{{ '/assets/css/iterations.css?v=20261113-reader' | relative_url }}"><link rel="stylesheet" href="{{ '/assets/css/statistics.css?v=20261127-original-count' | relative_url }}"><link rel="stylesheet" href="{{ '/assets/css/media-statistics.css?v=20261126-controls-layout' | relative_url }}">{% endif %}
-    {% if page.url == '/datasets.html' %}<link rel="stylesheet" href="{{ '/assets/css/datasets.css?v=20261117-inventory-last' | relative_url }}">{% endif %}
+    {% if page.url == '/datasets.html' %}<link rel="stylesheet" href="{{ '/assets/css/datasets.css?v=20261129-cleaning' | relative_url }}">{% endif %}
     {% if page.url == '/tools.html' %}<link rel="stylesheet" href="{{ '/assets/css/tools.css?v=20261114-parameters' | relative_url }}"><script defer src="{{ '/assets/js/tools.js?v=20261114-parameters' | relative_url }}"></script>{% endif %}
     {% if page.url == '/results.html' %}<link rel="stylesheet" href="{{ '/assets/css/results.css?v=20261126-direct-click-v3' | relative_url }}"><script defer src="{{ '/assets/js/results.js?v=20261117-original-layout' | relative_url }}"></script><script defer src="{{ '/assets/js/research-node-results.js?v=20261126-unified-results' | relative_url }}"></script><script defer src="{{ '/assets/js/results-hints.js?v=20261126-direct-click-v3' | relative_url }}"></script>{% endif %}
     {% if page.url == '/results/research-node.html' %}<link rel="stylesheet" href="{{ '/assets/reports/nodes/reader.css?v=20261126-unified-results' | relative_url }}"><script defer data-node-reader src="{{ '/assets/reports/nodes/reader.js?v=20261126-unified-results' | relative_url }}"></script>{% endif %}
     {% if page.url == '/method.html' %}<link rel="stylesheet" href="{{ '/assets/css/iterations.css?v=20261113-reader' | relative_url }}"><script defer src="{{ '/assets/js/iterations.js?v=20261113-reader' | relative_url }}"></script>{% endif %}
+    {% if page.url == '/writing-draft.html' %}<link rel="stylesheet" href="{{ '/assets/css/writing-draft.css?v=20261129-draft' | relative_url }}"><script defer src="{{ '/assets/js/writing-draft.js?v=20261129-draft' | relative_url }}"></script>{% endif %}
     <script defer src="{{ '/assets/js/site.js?v=20261117-maps' | relative_url }}"></script>
   </head>
   <body>
@@ -34,6 +35,7 @@
         <a href="{{ '/tools.html' | relative_url }}" {% if page.url == '/tools.html' %}aria-current="page"{% endif %}>工具&amp;參數</a>
         <a href="{{ '/results.html' | relative_url }}" {% if page.url contains '/results' %}aria-current="page"{% endif %}>實驗結果</a>
         <a href="{{ '/method.html' | relative_url }}" {% if page.url == '/method.html' %}aria-current="page"{% endif %}>附錄</a>
+        <a href="{{ '/writing-draft.html' | relative_url }}" {% if page.url == '/writing-draft.html' %}aria-current="page"{% endif %}>撰寫草稿</a>
       </nav>
     </header>
 

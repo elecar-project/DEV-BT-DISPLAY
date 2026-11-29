@@ -1,9 +1,9 @@
 ---
-title: A04-2｜del + tok UMAP 搜尋
+title: A04-2｜UMAP與HDBSCAN｜刪除（僅斷詞）
 description: A04-2｜del + tok 的 UMAP 與 HDBSCAN 聯合參數搜尋。
 ---
 
-# A04-2｜del + tok｜UMAP 搜尋
+# A04-2｜UMAP與HDBSCAN｜刪除（僅斷詞）
 
 <div class="result-detail-layout" markdown="1">
 <aside class="result-settings" markdown="1">

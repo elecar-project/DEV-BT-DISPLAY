@@ -98,3 +98,51 @@
   .dataset-browser { display: block; }
   .transcript-text { max-height: none; overflow: visible; }
 }
+
+/* A02 cleaning audit: offline figures, explicit denominators and review status. */
+.cleaning-panel { min-width: 0; }
+.cleaning-scope { color: #4d6349; font-size: .86rem; margin-top: -10px; }
+.cleaning-jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 28px; }
+.cleaning-jump a { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 13px; border: 1px solid #bdcbbb; border-radius: 5px; background: #f4f7ef; font-size: .78rem; text-decoration: none; }
+.cleaning-jump a:hover { background: #e6eee0; }
+.cleaning-section { margin: 0 0 34px; scroll-margin-top: 20px; min-width: 0; }
+.cleaning-section > h3 { margin: 0 0 16px; color: #234b37; font-size: 1.06rem; text-transform: none; }
+.cleaning-panel p { line-height: 1.95; overflow-wrap: anywhere; }
+.cleaning-panel code { overflow-wrap: anywhere; }
+.cleaning-note { color: #52624f; font-size: .8rem; }
+.cleaning-panel .table-scroll { margin: 14px 0; }
+.cleaning-panel table { width: 100%; font-size: .82rem; }
+.cleaning-panel th, .cleaning-panel td { vertical-align: top; overflow-wrap: anywhere; }
+.cleaning-panel th { white-space: normal; }
+.cleaning-panel td:first-child { min-width: 130px; }
+.cleaning-panel td { max-width: 600px; }
+.cleaning-disclosure, .cleaning-example { border: 1px solid var(--line); border-radius: 5px; background: #fff; margin: 12px 0; overflow: hidden; }
+.cleaning-disclosure > summary, .cleaning-example > summary { min-height: 44px; padding: 12px 16px; font-size: .82rem; color: #284d38; cursor: pointer; overflow-wrap: anywhere; }
+.cleaning-disclosure > summary:hover, .cleaning-example > summary:hover { background: #f2f6ec; }
+.cleaning-disclosure > p, .cleaning-disclosure > ul { margin: 8px 18px 16px; font-size: .82rem; }
+.cleaning-disclosure pre { margin: 0; border-radius: 0; white-space: pre-wrap; overflow-wrap: anywhere; word-break: normal; font-size: .8rem; line-height: 1.85; }
+.cleaning-metrics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 16px 0; }
+.cleaning-metric { padding: 18px; background: #edf3e7; border: 1px solid #bbcbb2; border-radius: 6px; min-width: 0; }
+.cleaning-metric span, .cleaning-metric small { display: block; color: #4c6147; font-size: .78rem; }
+.cleaning-metric strong { display: block; margin: 8px 0; color: #1e523b; font-size: clamp(1.3rem, 2.4vw, 1.9rem); font-weight: 650; font-variant-numeric: tabular-nums; }
+.cleaning-review-status { padding: 16px 20px; background: #faf5e9; border: 1px solid #d8c79e; border-left: 3px solid #92722d; border-radius: 5px; }
+.cleaning-review-status strong { color: #694e1b; }
+.cleaning-review-status p { margin: 8px 0 0; font-size: .82rem; }
+.cleaning-category { margin: 24px 0; padding: 20px; background: #fff; border: 1px solid var(--line); border-radius: 6px; min-width: 0; }
+.cleaning-category h4 { margin: 0 0 10px; color: #254b38; font-size: .96rem; }
+.cleaning-category > p { margin: 10px 0; font-size: .84rem; }
+.cleaning-category-count { font-variant-numeric: tabular-nums; }
+.cleaning-example-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; background: var(--line); border-top: 1px solid var(--line); }
+.cleaning-example-pair > div { padding: 16px; background: #f7f9f3; min-width: 0; }
+.cleaning-example-pair strong { display: block; font-size: .76rem; color: #4a6144; }
+.cleaning-example-pair p { font-size: .84rem; white-space: pre-wrap; margin: 8px 0 0; }
+@media (max-width: 600px) {
+  .cleaning-metrics { grid-template-columns: 1fr; gap: 8px; }
+  .cleaning-metric { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 0 10px; padding: 12px 16px; }
+  .cleaning-metric strong { grid-column: 2; grid-row: 1 / 3; font-size: 1.5rem; margin: 0; }
+  .cleaning-metric small { grid-column: 1; margin-top: 3px; }
+  .cleaning-example-pair { grid-template-columns: 1fr; }
+  .cleaning-category { padding: 16px; }
+  .cleaning-jump { gap: 6px; }
+  .cleaning-jump a { font-size: .76rem; padding: 7px 10px; }
+}

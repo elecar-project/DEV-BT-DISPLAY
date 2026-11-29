@@ -1,0 +1,1098 @@
+{
+  "schema_version": 1,
+  "built_date": "2026-11-29",
+  "draft_is_not_model_selection": true,
+  "no_new_experiments": true,
+  "cleaning": {
+    "audit_version": "a02-word-alignment-v1",
+    "totals": {
+      "input_words": 483281,
+      "output_words": 478372,
+      "retained_words": 476380,
+      "deleted_words": 4511,
+      "replaced_source_words": 2390,
+      "replacement_output_words": 1712,
+      "foreign_script_input_words": 5,
+      "foreign_script_equal_words": 0,
+      "foreign_script_delete_words": 5,
+      "foreign_script_replace_words": 0,
+      "original_chars": 2784894,
+      "cleaned_chars": 2764083,
+      "recorded_punctuation_changes": 30543,
+      "recorded_repeated_sentences": 210,
+      "recorded_brand_matches": 9685,
+      "brand_deleted_chars": 61255,
+      "inserted_words": 280,
+      "foreign_script_insert_words": 0
+    }
+  },
+  "correlations": [
+    {
+      "start": 2014,
+      "end": 2023,
+      "measure": "levels",
+      "infrastructure": "public_ports",
+      "sales": "ev",
+      "sales_label": "BEV（來源 EV）",
+      "n": 10,
+      "pearson_r": 0.9404106118758021,
+      "spearman_rho": 0.9999999999999999
+    },
+    {
+      "start": 2014,
+      "end": 2023,
+      "measure": "levels",
+      "infrastructure": "public_ports",
+      "sales": "plugin",
+      "sales_label": "BEV＋PHEV",
+      "n": 10,
+      "pearson_r": 0.9375137176084718,
+      "spearman_rho": 0.9393939393939393
+    },
+    {
+      "start": 2015,
+      "end": 2023,
+      "measure": "annual_log_difference",
+      "infrastructure": "public_ports",
+      "sales": "plugin",
+      "sales_label": "BEV＋PHEV",
+      "n": 9,
+      "pearson_r": -0.7288851177812993,
+      "spearman_rho": -0.6833333333333333
+    },
+    {
+      "start": 2014,
+      "end": 2023,
+      "measure": "levels",
+      "infrastructure": "public_ports",
+      "sales": "sales",
+      "sales_label": "HEV＋PHEV＋BEV",
+      "n": 10,
+      "pearson_r": 0.928642675393281,
+      "spearman_rho": 0.9272727272727272
+    },
+    {
+      "start": 2014,
+      "end": 2021,
+      "measure": "levels",
+      "infrastructure": "public_ports",
+      "sales": "ev",
+      "sales_label": "BEV（來源 EV）",
+      "n": 8,
+      "pearson_r": 0.9408389783322109,
+      "spearman_rho": 1.0
+    },
+    {
+      "start": 2014,
+      "end": 2021,
+      "measure": "levels",
+      "infrastructure": "public_ports",
+      "sales": "plugin",
+      "sales_label": "BEV＋PHEV",
+      "n": 8,
+      "pearson_r": 0.906423635021609,
+      "spearman_rho": 0.880952380952381
+    },
+    {
+      "start": 2015,
+      "end": 2021,
+      "measure": "annual_log_difference",
+      "infrastructure": "public_ports",
+      "sales": "plugin",
+      "sales_label": "BEV＋PHEV",
+      "n": 7,
+      "pearson_r": -0.7372627243645871,
+      "spearman_rho": -0.7500000000000002
+    },
+    {
+      "start": 2014,
+      "end": 2021,
+      "measure": "levels",
+      "infrastructure": "public_ports",
+      "sales": "sales",
+      "sales_label": "HEV＋PHEV＋BEV",
+      "n": 8,
+      "pearson_r": 0.8488321973457331,
+      "spearman_rho": 0.8571428571428572
+    }
+  ],
+  "fixed_comparison": [
+    {
+      "variant": "orig",
+      "paragraphs": "21460",
+      "usable_documents": "432",
+      "initial_n_clusters": "58",
+      "initial_noise_ratio": "0.19930102516309414",
+      "initial_topic_-1_count": "4277",
+      "initial_topic_0_count": "3252",
+      "initial_topic_1_count": "1511",
+      "initial_largest_topic_count": "3252",
+      "initial_largest_topic_ratio": "0.1515377446411929",
+      "initial_top3_topic_ratio": "0.2845759552656104",
+      "initial_topic_entropy": "0.8162820166815445",
+      "initial_balance_score": "0.8378331780055919",
+      "final_n_clusters": "39",
+      "final_noise_ratio": "0.19930102516309414",
+      "final_topic_-1_count": "4277",
+      "final_topic_0_count": "6889",
+      "final_topic_1_count": "2850",
+      "final_largest_topic_count": "6889",
+      "final_largest_topic_ratio": "0.3210158434296365",
+      "final_top3_topic_ratio": "0.5378844361602982",
+      "final_topic_entropy": "0.6198980775803836",
+      "final_balance_score": "0.7363280521901212"
+    },
+    {
+      "variant": "del",
+      "paragraphs": "21460",
+      "usable_documents": "432",
+      "initial_n_clusters": "40",
+      "initial_noise_ratio": "0.26598322460391427",
+      "initial_topic_-1_count": "5708",
+      "initial_topic_0_count": "4129",
+      "initial_topic_1_count": "3188",
+      "initial_largest_topic_count": "4129",
+      "initial_largest_topic_ratio": "0.1924044734389562",
+      "initial_top3_topic_ratio": "0.43690587138863",
+      "initial_topic_entropy": "0.6987391320714565",
+      "initial_balance_score": "0.775102516309413",
+      "final_n_clusters": "27",
+      "final_noise_ratio": "0.26598322460391427",
+      "final_topic_-1_count": "5708",
+      "final_topic_0_count": "8116",
+      "final_topic_1_count": "3188",
+      "final_largest_topic_count": "8116",
+      "final_largest_topic_ratio": "0.3781919850885368",
+      "final_top3_topic_ratio": "0.5930102516309412",
+      "final_topic_entropy": "0.5256266155407042",
+      "final_balance_score": "0.6881453867660765"
+    },
+    {
+      "variant": "repl",
+      "paragraphs": "21460",
+      "usable_documents": "432",
+      "initial_n_clusters": "34",
+      "initial_noise_ratio": "0.23187325256290772",
+      "initial_topic_-1_count": "4976",
+      "initial_topic_0_count": "6255",
+      "initial_topic_1_count": "1495",
+      "initial_largest_topic_count": "6255",
+      "initial_largest_topic_ratio": "0.29147250698974836",
+      "initial_top3_topic_ratio": "0.4289841565703635",
+      "initial_topic_entropy": "0.6784581277363232",
+      "initial_balance_score": "0.7571994408201306",
+      "final_n_clusters": "29",
+      "final_noise_ratio": "0.23187325256290772",
+      "final_topic_-1_count": "4976",
+      "final_topic_0_count": "6322",
+      "final_topic_1_count": "2322",
+      "final_largest_topic_count": "6322",
+      "final_largest_topic_ratio": "0.2945945945945946",
+      "final_top3_topic_ratio": "0.4706430568499534",
+      "final_topic_entropy": "0.655927985873902",
+      "final_balance_score": "0.7479310344827585"
+    },
+    {
+      "variant": "repl-y",
+      "paragraphs": "21460",
+      "usable_documents": "432",
+      "initial_n_clusters": "34",
+      "initial_noise_ratio": "0.23187325256290772",
+      "initial_topic_-1_count": "4976",
+      "initial_topic_0_count": "6255",
+      "initial_topic_1_count": "1495",
+      "initial_largest_topic_count": "6255",
+      "initial_largest_topic_ratio": "0.29147250698974836",
+      "initial_top3_topic_ratio": "0.4289841565703635",
+      "initial_topic_entropy": "0.6784581277363232",
+      "initial_balance_score": "0.7571994408201306",
+      "final_n_clusters": "29",
+      "final_noise_ratio": "0.23187325256290772",
+      "final_topic_-1_count": "4976",
+      "final_topic_0_count": "6322",
+      "final_topic_1_count": "2322",
+      "final_largest_topic_count": "6322",
+      "final_largest_topic_ratio": "0.2945945945945946",
+      "final_top3_topic_ratio": "0.4706430568499534",
+      "final_topic_entropy": "0.655927985873902",
+      "final_balance_score": "0.7479310344827585"
+    }
+  ],
+  "best_balance_comparison": [
+    {
+      "variant": "orig",
+      "model": "best_balance",
+      "paragraphs": "21460",
+      "usable_documents": "432",
+      "initial_n_clusters": "89",
+      "initial_noise_ratio": "0.2179403541472507",
+      "initial_topic_-1_count": "4677",
+      "initial_topic_0_count": "920",
+      "initial_topic_1_count": "727",
+      "initial_largest_topic_count": "920",
+      "initial_largest_topic_ratio": "0.04287045666356011",
+      "initial_top3_topic_ratio": "0.10890027958993476",
+      "initial_topic_entropy": "0.9218528676481396",
+      "initial_balance_score": "0.8999767008387698",
+      "final_n_clusters": "33",
+      "final_noise_ratio": "0.2179403541472507",
+      "final_topic_-1_count": "4677",
+      "final_topic_0_count": "12074",
+      "final_topic_1_count": "708",
+      "final_largest_topic_count": "12074",
+      "final_largest_topic_ratio": "0.5626281453867661",
+      "final_top3_topic_ratio": "0.6277726001863932",
+      "final_topic_entropy": "0.4227491351685366",
+      "final_balance_score": "0.6402749301025163"
+    },
+    {
+      "variant": "del",
+      "model": "best_balance",
+      "paragraphs": "21460",
+      "usable_documents": "432",
+      "initial_n_clusters": "63",
+      "initial_noise_ratio": "0.2506989748369059",
+      "initial_topic_-1_count": "5380",
+      "initial_topic_0_count": "1402",
+      "initial_topic_1_count": "1072",
+      "initial_largest_topic_count": "1402",
+      "initial_largest_topic_ratio": "0.06533084808946878",
+      "initial_top3_topic_ratio": "0.1630475302889096",
+      "initial_topic_entropy": "0.872223961180524",
+      "initial_balance_score": "0.8725815470643057",
+      "final_n_clusters": "49",
+      "final_noise_ratio": "0.2506989748369059",
+      "final_topic_-1_count": "5380",
+      "final_topic_0_count": "6546",
+      "final_topic_1_count": "1072",
+      "final_largest_topic_count": "6546",
+      "final_largest_topic_ratio": "0.3050326188257223",
+      "final_top3_topic_ratio": "0.4027493010251631",
+      "final_topic_entropy": "0.6810820929687607",
+      "final_balance_score": "0.7527306616961789"
+    },
+    {
+      "variant": "repl",
+      "model": "best_balance",
+      "paragraphs": "21460",
+      "usable_documents": "432",
+      "initial_n_clusters": "59",
+      "initial_noise_ratio": "0.27581547064305684",
+      "initial_topic_-1_count": "5919",
+      "initial_topic_0_count": "1639",
+      "initial_topic_1_count": "1360",
+      "initial_largest_topic_count": "1639",
+      "initial_largest_topic_ratio": "0.07637465051258155",
+      "initial_top3_topic_ratio": "0.19012115563839702",
+      "initial_topic_entropy": "0.8527798369518375",
+      "initial_balance_score": "0.856318732525629",
+      "final_n_clusters": "31",
+      "final_noise_ratio": "0.27581547064305684",
+      "final_topic_-1_count": "5919",
+      "final_topic_0_count": "9589",
+      "final_topic_1_count": "1360",
+      "final_largest_topic_count": "9589",
+      "final_largest_topic_ratio": "0.4468313140726934",
+      "final_top3_topic_ratio": "0.5504659832246039",
+      "final_topic_entropy": "0.5002738725882276",
+      "final_balance_score": "0.6731127679403541"
+    },
+    {
+      "variant": "repl-y",
+      "model": "best_balance",
+      "paragraphs": "21460",
+      "usable_documents": "432",
+      "initial_n_clusters": "59",
+      "initial_noise_ratio": "0.27581547064305684",
+      "initial_topic_-1_count": "5919",
+      "initial_topic_0_count": "1639",
+      "initial_topic_1_count": "1360",
+      "initial_largest_topic_count": "1639",
+      "initial_largest_topic_ratio": "0.07637465051258155",
+      "initial_top3_topic_ratio": "0.19012115563839702",
+      "initial_topic_entropy": "0.8527798369518375",
+      "initial_balance_score": "0.856318732525629",
+      "final_n_clusters": "31",
+      "final_noise_ratio": "0.27581547064305684",
+      "final_topic_-1_count": "5919",
+      "final_topic_0_count": "9589",
+      "final_topic_1_count": "1360",
+      "final_largest_topic_count": "9589",
+      "final_largest_topic_ratio": "0.4468313140726934",
+      "final_top3_topic_ratio": "0.5504659832246039",
+      "final_topic_entropy": "0.5002738725882276",
+      "final_balance_score": "0.6731127679403541"
+    }
+  ],
+  "bev_models": [
+    {
+      "model": "inherited-main",
+      "paragraphs": "6317",
+      "usable_documents": "116",
+      "initial_n_clusters": "37",
+      "initial_noise_ratio": "0.23618806395440875",
+      "initial_topic_-1_count": "1492",
+      "initial_topic_0_count": "696",
+      "initial_topic_1_count": "461",
+      "initial_largest_topic_count": "696",
+      "initial_largest_topic_ratio": "0.110178882380877",
+      "initial_top3_topic_ratio": "0.23191388317239195",
+      "initial_topic_entropy": "0.9187650474365154",
+      "initial_balance_score": "0.8497071394649358",
+      "final_n_clusters": "32",
+      "final_noise_ratio": "0.23618806395440875",
+      "final_topic_-1_count": "1492",
+      "final_topic_0_count": "696",
+      "final_topic_1_count": "583",
+      "final_largest_topic_count": "696",
+      "final_largest_topic_ratio": "0.110178882380877",
+      "final_top3_topic_ratio": "0.2754472059521925",
+      "final_topic_entropy": "0.8961357466170362",
+      "final_balance_score": "0.8410004749089757"
+    },
+    {
+      "model": "lowest_noise",
+      "paragraphs": "6317",
+      "usable_documents": "116",
+      "initial_n_clusters": "2",
+      "initial_noise_ratio": "0.0",
+      "initial_topic_-1_count": "0",
+      "initial_topic_0_count": "6261",
+      "initial_topic_1_count": "56",
+      "initial_largest_topic_count": "6261",
+      "initial_largest_topic_ratio": "0.9911350324521133",
+      "initial_top3_topic_ratio": "1.0",
+      "initial_topic_entropy": "0.07317100131033998",
+      "initial_balance_score": "0.318659490264366",
+      "final_n_clusters": "2",
+      "final_noise_ratio": "0.0",
+      "final_topic_-1_count": "0",
+      "final_topic_0_count": "6261",
+      "final_topic_1_count": "56",
+      "final_largest_topic_count": "6261",
+      "final_largest_topic_ratio": "0.9911350324521133",
+      "final_top3_topic_ratio": "1.0",
+      "final_topic_entropy": "0.07317100131033998",
+      "final_balance_score": "0.318659490264366"
+    },
+    {
+      "model": "most_topics",
+      "paragraphs": "6317",
+      "usable_documents": "116",
+      "initial_n_clusters": "43",
+      "initial_noise_ratio": "0.33338610099730887",
+      "initial_topic_-1_count": "2106",
+      "initial_topic_0_count": "244",
+      "initial_topic_1_count": "210",
+      "initial_largest_topic_count": "244",
+      "initial_largest_topic_ratio": "0.03862593003007757",
+      "initial_top3_topic_ratio": "0.10068070286528416",
+      "initial_topic_entropy": "0.9743660470040947",
+      "initial_balance_score": "0.8682602501187273",
+      "final_n_clusters": "8",
+      "final_noise_ratio": "0.33338610099730887",
+      "final_topic_-1_count": "2106",
+      "final_topic_0_count": "3276",
+      "final_topic_1_count": "288",
+      "final_largest_topic_count": "3276",
+      "final_largest_topic_ratio": "0.5186006015513693",
+      "final_top3_topic_ratio": "0.5920531898052873",
+      "final_topic_entropy": "0.44849048434326827",
+      "final_balance_score": "0.489993351274339"
+    },
+    {
+      "model": "best_balance",
+      "paragraphs": "6317",
+      "usable_documents": "116",
+      "initial_n_clusters": "38",
+      "initial_noise_ratio": "0.26626563242045276",
+      "initial_topic_-1_count": "1682",
+      "initial_topic_0_count": "347",
+      "initial_topic_1_count": "237",
+      "initial_largest_topic_count": "347",
+      "initial_largest_topic_ratio": "0.054931138198511954",
+      "initial_top3_topic_ratio": "0.1264840905493114",
+      "initial_topic_entropy": "0.9643682780386132",
+      "initial_balance_score": "0.8783441507044483",
+      "final_n_clusters": "31",
+      "final_noise_ratio": "0.26626563242045276",
+      "final_topic_-1_count": "1682",
+      "final_topic_0_count": "980",
+      "final_topic_1_count": "455",
+      "final_largest_topic_count": "980",
+      "final_largest_topic_ratio": "0.15513693208801646",
+      "final_top3_topic_ratio": "0.26151654266265634",
+      "final_topic_entropy": "0.8938077195146726",
+      "final_balance_score": "0.821275922114928"
+    }
+  ],
+  "bev_main_counts": {
+    "source_documents": 118,
+    "usable_documents": 116,
+    "paragraphs": 6317,
+    "manufacturers": 25
+  },
+  "bev_naming": {
+    "topics": 31,
+    "trials_per_topic": 50,
+    "modal_share_mean": 0.6374193548387097,
+    "exact_agreement_mean": 0.4973008558262015,
+    "semantic_cosine_mean": 0.8910568267440545
+  },
+  "naming_effective_settings": {
+    "model": "openai/gpt-5.5",
+    "max_tokens": 64,
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "naming_system_prompt": "You label BERTopic topics for an electric vehicle research corpus. Return one concise English topic label, 2 to 6 words. Prefer EV meaning when present. Do not explain.",
+  "figure_sources": "Existing source spreadsheets and completed model outputs; static figures generated with matplotlib.",
+  "references": [
+    {
+      "id": "R1",
+      "title": "Grootendorst（2022），BERTopic: Neural topic modeling with a class-based TF-IDF procedure",
+      "url": "https://arxiv.org/abs/2203.05794",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "R2",
+      "title": "BERTopic 官方文件：以關鍵詞與代表文本產生 LLM 主題標籤",
+      "url": "https://maartengr.github.io/BERTopic/getting_started/representation/llm.html",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "R3",
+      "title": "美國能源部 AFDC：BEV、PHEV 與 HEV 定義",
+      "url": "https://afdc.energy.gov/vehicles/electric",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "sources": [
+    {
+      "path": "Result/2026-11-19_full-corpus_strict-v1/fixed_comparison.csv",
+      "sha256": "51dd3bf397b8e29450cb3f933c1375306ea63caebedd4e5e1806bf10c4b32ff5"
+    },
+    {
+      "path": "Result/2026-11-19_full-corpus_strict-v1/candidate_comparison.csv",
+      "sha256": "cfa3060d255255b29dc79843043f9716403579a9176c3d5199917cb5dbec06ab"
+    },
+    {
+      "path": "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/model_comparison.csv",
+      "sha256": "0338209e5ebe3651564fad6f652b0f7728c8a030a8136816beaf29de0db64fda"
+    },
+    {
+      "path": "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/validation_model_comparison.csv",
+      "sha256": "00ff96aebc3e811c5dc73da056a8442664a95a241e60d6f3ad3e0263c6c95b83"
+    },
+    {
+      "path": "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/search/repl-y/stability.csv",
+      "sha256": "8bfe7be23f98fa15950591267ba61b58f39bc7ee72f8c06a08db96abc86f8f3e"
+    },
+    {
+      "path": "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/search/repl-y/a03_sensitivity.csv",
+      "sha256": "f33a4c118d3536beeec40d8547de3526fbee840540e07181190b4f35ee46b4d2"
+    },
+    {
+      "path": "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/llm50/naming_consistency.csv",
+      "sha256": "584db4bc9987a369d455a4d071f588144f767b9d44ebc5c39b1a8ad425f813a5"
+    },
+    {
+      "path": "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/llm50/semantic_naming_consistency.csv",
+      "sha256": "b5f6e7260071bab0bdd6cb51000a98654c14ca028ca87b16e91f30bd301b7efe"
+    },
+    {
+      "path": "docs/assets/data/charging-national.csv",
+      "sha256": "82bc8582d53138588e493e01883acf69e0d96de0123263ff339cfee4c8aabfef"
+    },
+    {
+      "path": "docs/assets/data/manufacturers-sales.csv",
+      "sha256": "297b5a28655c1226744b473885b94540b5aa9b3aa093cf5ec001dfc3d02d3dc5"
+    },
+    {
+      "path": "Result/2026-11-19_full-corpus_strict-v1/execution_config.json",
+      "sha256": "3702e6a3a8dbdcbd690a6177a90c4ba0c42021b1e6db17bf1e9bf2fc7f70d0da"
+    },
+    {
+      "path": "Result/2026-11-19_full-corpus_strict-v1/llm/effective_request_settings.json",
+      "sha256": "247a20099dd07f8c002398407f5202fe4021d6f7fbb20e14e244ec4421ae6ddd"
+    },
+    {
+      "path": "Result/2026-11-19_full-corpus_strict-v1/BEV/repl-y-reviewed118-v2/selected-main/repl-y-best_balance-v1/validation.json",
+      "sha256": "2dcc78d363227300f87c85ecb50b6f2e2239561b4bb3f13fa759a35800a35e64"
+    }
+  ],
+  "workbook_sources": [
+    {
+      "path": "1113_DATA/廠商數與銷售量圖表.xlsx",
+      "sheet": "工作表1",
+      "sha256": "ed8a6ff14db5f029924818aad760c5745c35ea532622c597c02819f358194cc7",
+      "sales_axis_divisor": 1000,
+      "rows": [
+        {
+          "year": 1991,
+          "sales": 0,
+          "manufacturers": 2,
+          "hev": null,
+          "phev": null,
+          "ev": null,
+          "hybrid": null
+        },
+        {
+          "year": 1992,
+          "sales": 0,
+          "manufacturers": 3,
+          "hev": null,
+          "phev": null,
+          "ev": null,
+          "hybrid": null
+        },
+        {
+          "year": 1993,
+          "sales": 0,
+          "manufacturers": 3,
+          "hev": null,
+          "phev": null,
+          "ev": null,
+          "hybrid": null
+        },
+        {
+          "year": 1994,
+          "sales": 0,
+          "manufacturers": 3,
+          "hev": null,
+          "phev": null,
+          "ev": null,
+          "hybrid": null
+        },
+        {
+          "year": 1995,
+          "sales": 0,
+          "manufacturers": 4,
+          "hev": null,
+          "phev": null,
+          "ev": null,
+          "hybrid": null
+        },
+        {
+          "year": 1996,
+          "sales": 0,
+          "manufacturers": 4,
+          "hev": null,
+          "phev": null,
+          "ev": null,
+          "hybrid": null
+        },
+        {
+          "year": 1997,
+          "sales": 0,
+          "manufacturers": 6,
+          "hev": null,
+          "phev": null,
+          "ev": null,
+          "hybrid": null
+        },
+        {
+          "year": 1998,
+          "sales": 0,
+          "manufacturers": 8,
+          "hev": null,
+          "phev": null,
+          "ev": null,
+          "hybrid": null
+        },
+        {
+          "year": 1999,
+          "sales": 17,
+          "manufacturers": 12,
+          "hev": 17,
+          "phev": 0,
+          "ev": 0,
+          "hybrid": 17
+        },
+        {
+          "year": 2000,
+          "sales": 9350,
+          "manufacturers": 12,
+          "hev": 9350,
+          "phev": 0,
+          "ev": 0,
+          "hybrid": 9350
+        },
+        {
+          "year": 2001,
+          "sales": 20282,
+          "manufacturers": 12,
+          "hev": 20282,
+          "phev": 0,
+          "ev": 0,
+          "hybrid": 20282
+        },
+        {
+          "year": 2002,
+          "sales": 36042,
+          "manufacturers": 13,
+          "hev": 36042,
+          "phev": 0,
+          "ev": 0,
+          "hybrid": 36042
+        },
+        {
+          "year": 2003,
+          "sales": 47566,
+          "manufacturers": 15,
+          "hev": 47566,
+          "phev": 0,
+          "ev": 0,
+          "hybrid": 47566
+        },
+        {
+          "year": 2004,
+          "sales": 84233,
+          "manufacturers": 15,
+          "hev": 84233,
+          "phev": 0,
+          "ev": 0,
+          "hybrid": 84233
+        },
+        {
+          "year": 2005,
+          "sales": 205876,
+          "manufacturers": 15,
+          "hev": 205876,
+          "phev": 0,
+          "ev": 0,
+          "hybrid": 205876
+        },
+        {
+          "year": 2006,
+          "sales": 251864,
+          "manufacturers": 16,
+          "hev": 251864,
+          "phev": 0,
+          "ev": 0,
+          "hybrid": 251864
+        },
+        {
+          "year": 2007,
+          "sales": 351071,
+          "manufacturers": 19,
+          "hev": 351071,
+          "phev": 0,
+          "ev": 0,
+          "hybrid": 351071
+        },
+        {
+          "year": 2008,
+          "sales": 315763,
+          "manufacturers": 19,
+          "hev": 315763,
+          "phev": 0,
+          "ev": 0,
+          "hybrid": 315763
+        },
+        {
+          "year": 2009,
+          "sales": 290273,
+          "manufacturers": 24,
+          "hev": 290273,
+          "phev": 0,
+          "ev": 0,
+          "hybrid": 290273
+        },
+        {
+          "year": 2010,
+          "sales": 274993,
+          "manufacturers": 26,
+          "hev": 274648,
+          "phev": 326,
+          "ev": 19,
+          "hybrid": 274974
+        },
+        {
+          "year": 2011,
+          "sales": 286512,
+          "manufacturers": 30,
+          "hev": 268749,
+          "phev": 7671,
+          "ev": 10092,
+          "hybrid": 276420
+        },
+        {
+          "year": 2012,
+          "sales": 487819,
+          "manufacturers": 37,
+          "hev": 434648,
+          "phev": 38584,
+          "ev": 14587,
+          "hybrid": 473232
+        },
+        {
+          "year": 2013,
+          "sales": 592637,
+          "manufacturers": 42,
+          "hev": 495535,
+          "phev": 49008,
+          "ev": 48094,
+          "hybrid": 544543
+        },
+        {
+          "year": 2014,
+          "sales": 571054,
+          "manufacturers": 46,
+          "hev": 452172,
+          "phev": 55357,
+          "ev": 63525,
+          "hybrid": 507529
+        },
+        {
+          "year": 2015,
+          "sales": 498472,
+          "manufacturers": 46,
+          "hev": 384400,
+          "phev": 43008,
+          "ev": 71064,
+          "hybrid": 427408
+        },
+        {
+          "year": 2016,
+          "sales": 506565,
+          "manufacturers": 47,
+          "hev": 346949,
+          "phev": 72885,
+          "ev": 86731,
+          "hybrid": 419834
+        },
+        {
+          "year": 2017,
+          "sales": 566355,
+          "manufacturers": 49,
+          "hev": 370680,
+          "phev": 91188,
+          "ev": 104487,
+          "hybrid": 461868
+        },
+        {
+          "year": 2018,
+          "sales": 669094,
+          "manufacturers": 51,
+          "hev": 338149,
+          "phev": 123883,
+          "ev": 207062,
+          "hybrid": 462032
+        },
+        {
+          "year": 2019,
+          "sales": 719057,
+          "manufacturers": 51,
+          "hev": 399444,
+          "phev": 85791,
+          "ev": 233822,
+          "hybrid": 485235
+        },
+        {
+          "year": 2020,
+          "sales": 762656,
+          "manufacturers": 52,
+          "hev": 455067,
+          "phev": 69049,
+          "ev": 238540,
+          "hybrid": 524116
+        },
+        {
+          "year": 2021,
+          "sales": 1434637,
+          "manufacturers": 53,
+          "hev": 799046,
+          "phev": 176117,
+          "ev": 459474,
+          "hybrid": 975163
+        },
+        {
+          "year": 2022,
+          "sales": 1697805,
+          "manufacturers": 55,
+          "hev": 766412,
+          "phev": 183411,
+          "ev": 747982,
+          "hybrid": 949823
+        },
+        {
+          "year": 2023,
+          "sales": 2633672,
+          "manufacturers": 59,
+          "hev": 1175456,
+          "phev": 293578,
+          "ev": 1164638,
+          "hybrid": 1469034
+        },
+        {
+          "year": 2024,
+          "sales": 3178465,
+          "manufacturers": 63,
+          "hev": 1609035,
+          "phev": 321774,
+          "ev": 1247656,
+          "hybrid": 1930809
+        }
+      ],
+      "missing": [
+        {
+          "year": 2025,
+          "sales": null,
+          "manufacturers": null
+        }
+      ]
+    },
+    {
+      "path": "1113_DATA/銷售量_1999-2024.xlsx",
+      "sheet": "1-19",
+      "sha256": "e8e3443c8947e3421d707182bdaa93d8418ec6ba419d75afd6a1e9deeb0ebc06",
+      "rows": [
+        {
+          "year": 1999,
+          "hev": 17,
+          "phev": 0,
+          "ev": 0,
+          "sales": 17,
+          "hybrid": 17
+        },
+        {
+          "year": 2000,
+          "hev": 9350,
+          "phev": 0,
+          "ev": 0,
+          "sales": 9350,
+          "hybrid": 9350
+        },
+        {
+          "year": 2001,
+          "hev": 20282,
+          "phev": 0,
+          "ev": 0,
+          "sales": 20282,
+          "hybrid": 20282
+        },
+        {
+          "year": 2002,
+          "hev": 36042,
+          "phev": 0,
+          "ev": 0,
+          "sales": 36042,
+          "hybrid": 36042
+        },
+        {
+          "year": 2003,
+          "hev": 47566,
+          "phev": 0,
+          "ev": 0,
+          "sales": 47566,
+          "hybrid": 47566
+        },
+        {
+          "year": 2004,
+          "hev": 84233,
+          "phev": 0,
+          "ev": 0,
+          "sales": 84233,
+          "hybrid": 84233
+        },
+        {
+          "year": 2005,
+          "hev": 205876,
+          "phev": 0,
+          "ev": 0,
+          "sales": 205876,
+          "hybrid": 205876
+        },
+        {
+          "year": 2006,
+          "hev": 251864,
+          "phev": 0,
+          "ev": 0,
+          "sales": 251864,
+          "hybrid": 251864
+        },
+        {
+          "year": 2007,
+          "hev": 351071,
+          "phev": 0,
+          "ev": 0,
+          "sales": 351071,
+          "hybrid": 351071
+        },
+        {
+          "year": 2008,
+          "hev": 315763,
+          "phev": 0,
+          "ev": 0,
+          "sales": 315763,
+          "hybrid": 315763
+        },
+        {
+          "year": 2009,
+          "hev": 290273,
+          "phev": 0,
+          "ev": 0,
+          "sales": 290273,
+          "hybrid": 290273
+        },
+        {
+          "year": 2010,
+          "hev": 274648,
+          "phev": 326,
+          "ev": 19,
+          "sales": 274993,
+          "hybrid": 274974
+        },
+        {
+          "year": 2011,
+          "hev": 268749,
+          "phev": 7671,
+          "ev": 10092,
+          "sales": 286512,
+          "hybrid": 276420
+        },
+        {
+          "year": 2012,
+          "hev": 434648,
+          "phev": 38584,
+          "ev": 14587,
+          "sales": 487819,
+          "hybrid": 473232
+        },
+        {
+          "year": 2013,
+          "hev": 495535,
+          "phev": 49008,
+          "ev": 48094,
+          "sales": 592637,
+          "hybrid": 544543
+        },
+        {
+          "year": 2014,
+          "hev": 452172,
+          "phev": 55357,
+          "ev": 63525,
+          "sales": 571054,
+          "hybrid": 507529
+        },
+        {
+          "year": 2015,
+          "hev": 384400,
+          "phev": 43008,
+          "ev": 71064,
+          "sales": 498472,
+          "hybrid": 427408
+        },
+        {
+          "year": 2016,
+          "hev": 346949,
+          "phev": 72885,
+          "ev": 86731,
+          "sales": 506565,
+          "hybrid": 419834
+        },
+        {
+          "year": 2017,
+          "hev": 370680,
+          "phev": 91188,
+          "ev": 104487,
+          "sales": 566355,
+          "hybrid": 461868
+        },
+        {
+          "year": 2018,
+          "hev": 338149,
+          "phev": 123883,
+          "ev": 207062,
+          "sales": 669094,
+          "hybrid": 462032
+        },
+        {
+          "year": 2019,
+          "hev": 399444,
+          "phev": 85791,
+          "ev": 233822,
+          "sales": 719057,
+          "hybrid": 485235
+        },
+        {
+          "year": 2020,
+          "hev": 455067,
+          "phev": 69049,
+          "ev": 238540,
+          "sales": 762656,
+          "hybrid": 524116
+        },
+        {
+          "year": 2021,
+          "hev": 799046,
+          "phev": 176117,
+          "ev": 459474,
+          "sales": 1434637,
+          "hybrid": 975163
+        },
+        {
+          "year": 2022,
+          "hev": 766412,
+          "phev": 183411,
+          "ev": 747982,
+          "sales": 1697805,
+          "hybrid": 949823
+        },
+        {
+          "year": 2023,
+          "hev": 1175456,
+          "phev": 293578,
+          "ev": 1164638,
+          "sales": 2633672,
+          "hybrid": 1469034
+        },
+        {
+          "year": 2024,
+          "hev": 1609035,
+          "phev": 321774,
+          "ev": 1247656,
+          "sales": 3178465,
+          "hybrid": 1930809
+        }
+      ],
+      "revised_years": [
+        2023
+      ],
+      "hybrid_definition": "hev + phev",
+      "before_1999": "Category counts are unavailable (null), not zero."
+    },
+    {
+      "path": "1113_DATA/10972_public_ev_charging_infrastructure_4-4-24.xlsx",
+      "sheet": "EV Charging Infrastructure",
+      "coverage": "public",
+      "sha256": "42e332872e11077dae6c52e14747db3673c4aa11905d71d262483f10df27ceb9"
+    },
+    {
+      "path": "1113_DATA/historical-station-counts.xlsx",
+      "sheets": [
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023"
+      ],
+      "coverage": "public and private non-residential",
+      "sha256": "a84ee90ac5b10a394580cd75a4b0f127ad560bfc131ade188e18f4895ae6b0e9"
+    }
+  ]
+}

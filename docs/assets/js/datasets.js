@@ -53,7 +53,7 @@
     try { fragment = decodeURIComponent(location.hash.slice(1)); } catch { fragment = ''; }
     const target = byId(fragment);
     const panel = target?.closest('[data-dataset-panel]');
-    activate(panel?.dataset.datasetPanel || (['videos', 'texts', 'compare'].includes(fragment) ? fragment : 'videos'), false);
+    activate(panel?.dataset.datasetPanel || (['videos', 'texts', 'compare', 'cleaning'].includes(fragment) ? fragment : 'videos'), false);
     if (panel && target !== panel) requestAnimationFrame(() => target.scrollIntoView());
   }
   tablist.hidden = false;

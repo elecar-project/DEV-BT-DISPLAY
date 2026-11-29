@@ -1,9 +1,9 @@
 ---
-title: A03-2｜刪除、僅斷詞｜固定 min_cluster_size 參數掃描
-description: del + tokenizer 資料集的 HDBSCAN min_cluster_size 敏感度分析。
+title: A03-2｜min_cluster_size｜刪除廠&品/斷詞
+description: A03-2｜刪除廠&品/斷詞 的 HDBSCAN min_cluster_size 參數掃描與結果。
 ---
 
-# A03-2｜刪除、僅斷詞｜固定 min_cluster_size 參數掃描
+# A03-2｜min_cluster_size｜刪除廠&品/斷詞
 
 <div class="result-detail-layout" markdown="1">
 <aside class="result-settings" markdown="1">
@@ -14,7 +14,7 @@ description: del + tokenizer 資料集的 HDBSCAN min_cluster_size 敏感度分�
 <table class="settings-table">
   <thead><tr><th>項目</th><th>設定</th></tr></thead>
   <tbody>
-    <tr><td>資料集</td><td><code>pre_LLM(del)_tok_dataset</code>｜刪除、僅斷詞</td></tr>
+    <tr><td>資料集</td><td><code>pre_LLM(del)_tok_dataset</code>｜刪除廠&amp;品/斷詞</td></tr>
     <tr><td>節點路徑</td><td><strong>A03-2</strong> ⇢ A04 ⇢ A05</td></tr>
     <tr><td>使用欄位</td><td><code>sentence</code></td></tr>
     <tr><td>可用句子</td><td>31,474</td></tr>
@@ -41,19 +41,30 @@ description: del + tokenizer 資料集的 HDBSCAN min_cluster_size 敏感度分�
 
 <section markdown="1">
 <div class="run-summary">
-  <div class="run-stat"><strong>21</strong><span>測試參數組數</span></div>
-  <div class="run-stat"><strong>100</strong><span>自動選擇值</span></div>
-  <div class="run-stat"><strong>2.18%</strong><span>該設定 noise ratio</span></div>
-  <div class="run-stat"><strong>2</strong><span>非 noise 主題數</span></div>
+  <div class="run-stat"><strong>100</strong><span>min_cluster_size 最低雜訊選擇值</span></div>
+  <div class="run-stat"><strong>2.18%</strong><span>noise ratio</span></div>
+  <div class="run-stat"><strong>2</strong><span>主題數(除去 noise)</span></div>
+  <div class="run-stat"><strong>97.42%</strong><span>最大主題比率數</span></div>
 </div>
 
 ## 結果摘要
 
-本實驗以固定的 embedding 與 UMAP 結果，測試 21 組 `min_cluster_size`。程式的自動選擇規則為：先保留至少兩個非 noise 主題的結果，再選擇 noise ratio 最低者；若相同，再選擇主題較多、參數較小者。
+固定其他參數，測試 21 組 `min_cluster_size`（50, 75, 100, 125, 150, 175, 200, 225, 250, 275, 300, 325, 350, 375, 400, 500, 600, 700, 800, 900, 1000）。
 
-> **判讀提醒：** `min_cluster_size=100` 雖有最低的 noise ratio（2.18%），但 97.42% 的句子被歸到同一個主題。它應視為「依既定規則選出的候選值」，尚不能當成語意區辨性最佳的最終模型。
+## 自動選擇值的主題分布
 
-### 圖表檢視
+<div class="table-scroll">
+<table class="topic-table">
+  <thead><tr><th>Topic</th><th>句數</th><th>比例</th><th>前十個代表詞</th></tr></thead>
+  <tbody>
+    <tr><td>-1（noise）</td><td>687</td><td>2.18%</td><td>thank, thank thank, absolutely, crown, aria, okay, yeah, google, android, ex90</td></tr>
+    <tr><td>0</td><td>30,663</td><td>97.42%</td><td>car, new, like, just, vehicle, really, electric, design, drive, driving</td></tr>
+    <tr><td>1</td><td>124</td><td>0.39%</td><td>warranty, 000, 000 mile, mile, year, whichever, whichever comes, years, 000 miles, 100 000</td></tr>
+  </tbody>
+</table>
+</div>
+
+## 圖表檢視
 
 <div class="result-figure-scroller" aria-label="A03-2 min_cluster_size 圖表檢視">
   <figure>
@@ -96,27 +107,6 @@ description: del + tokenizer 資料集的 HDBSCAN min_cluster_size 敏感度分�
   </tbody>
 </table>
 </div>
-
-## 自動選擇值的主題分布
-
-<div class="table-scroll">
-<table class="topic-table">
-  <thead><tr><th>Topic</th><th>句數</th><th>比例</th><th>前十個代表詞</th></tr></thead>
-  <tbody>
-    <tr><td>-1（noise）</td><td>687</td><td>2.18%</td><td>thank, thank thank, absolutely, crown, aria, okay, yeah, google, android, ex90</td></tr>
-    <tr><td>0</td><td>30,663</td><td>97.42%</td><td>car, new, like, just, vehicle, really, electric, design, drive, driving</td></tr>
-    <tr><td>1</td><td>124</td><td>0.39%</td><td>warranty, 000, 000 mile, mile, year, whichever, whichever comes, years, 000 miles, 100 000</td></tr>
-  </tbody>
-</table>
-</div>
-
-Topic 0 的代表句同時涵蓋車輛設計、電動車、駕駛感受等多種內容，因此目前較接近「一般汽車產品敘述」的寬泛集合。後續應以代表詞、代表句與主題大小的平衡性，人工比較候選設定，而非只降低離群比例。
-
-## 後續判讀方向
-
-1. 優先人工比較 `50`、`75`、`125`、`150` 的代表詞與代表句，確認多群結果是否具有可解釋性。
-2. 以「最大主題比例、主題數、noise ratio、代表句一致性」建立複合選擇規則。
-3. 另測排除少於 3 或 5 words 的短句，檢查短句是否改變密度分群與離群比例。
 
 ## 來源檔案與下載
 

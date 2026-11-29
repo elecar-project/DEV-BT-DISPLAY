@@ -1,0 +1,9 @@
+﻿start,end,measure,infrastructure,sales,sales_label,n,pearson_r,spearman_rho
+2014,2023,levels,public_ports,ev,BEV（來源 EV）,10,0.9404106118758021,0.9999999999999999
+2014,2023,levels,public_ports,plugin,BEV＋PHEV,10,0.9375137176084718,0.9393939393939393
+2015,2023,annual_log_difference,public_ports,plugin,BEV＋PHEV,9,-0.7288851177812993,-0.6833333333333333
+2014,2023,levels,public_ports,sales,HEV＋PHEV＋BEV,10,0.928642675393281,0.9272727272727272
+2014,2021,levels,public_ports,ev,BEV（來源 EV）,8,0.9408389783322109,1.0
+2014,2021,levels,public_ports,plugin,BEV＋PHEV,8,0.906423635021609,0.880952380952381
+2015,2021,annual_log_difference,public_ports,plugin,BEV＋PHEV,7,-0.7372627243645871,-0.7500000000000002
+2014,2021,levels,public_ports,sales,HEV＋PHEV＋BEV,8,0.8488321973457331,0.8571428571428572

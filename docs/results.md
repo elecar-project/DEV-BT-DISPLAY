@@ -55,7 +55,7 @@ description: 以實驗路徑瀏覽 DEV-BT 的 BERTopic 結果與驗證分支。
 </section>
 
 <section id="results-panel-legacy" class="results-panel" role="tabpanel" aria-labelledby="results-tab-legacy" data-results-panel="legacy" tabindex="0">
-<p class="map-scope">舊節點中除年份切分外的 tok-para12-80 皆為寬鬆。</p>
+<p class="map-scope">舊節點中除年份切分外的 tok-para12-80 皆為<a href="{{ '/statistics.html#segmentation-note' | relative_url }}" aria-label="查看寬鬆與嚴格分段規則註解">*寬鬆</a>斷句規則。</p>
 <div class="map-toolbar">
   <div><label for="map-zoom">地圖大小</label><select id="map-zoom" data-map-zoom><option value="1440">標準檢視</option><option value="2000">放大檢視</option><option value="fit">符合頁面寬度</option></select><button data-map-fit id="map-fit" type="button">縮放至頁寬</button></div>
   <div><button type="button" class="map-hints-toggle" data-node-hints-toggle aria-label="節點提示" aria-pressed="true" hidden>節點提示：<span data-node-hints-state>開啟</span></button><a href="{{ '/#experiment-catalog' | relative_url }}">使用文字索引 →</a></div>
